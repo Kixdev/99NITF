@@ -3579,5 +3579,20 @@
   "Fling Kill": "Ihagis hanggang Mamatay",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "Itutulak ang target pababa hanggang mamatay o umalis. Pindutin ang Stop Fling para huminto.",
   "Stop Fling": "Itigil ang Paghagis",
-  "Stops the current fling and takes you back.": "Hihinto ang fling at babalik ka sa puwesto mo."
+  "Stops the current fling and takes you back.": "Hihinto ang fling at babalik ka sa puwesto mo.",
+  "Chop Radius": "Chop Radius",
+  "How far Chop Aura reaches, in studs.": "Gaano kalayo ang abot ng Chop Aura, in studs.",
+  "Continuing your layout. Only empty spots are planted.": "Tuloy lang sa layout mo. Yung mga bakanteng spot lang ang tatamnan.",
+  "Planting a new layout here.": "Magtatanim ng bagong layout dito.",
+  "Layout changed. Planting the new layout.": "Napalitan ang layout. G na sa bagong layout.",
+  "Character or campfire is not loaded yet. Try again.": "Di pa naglo-load yung character o campfire. Try ulit.",
+  "Saplings": "Punla",
+  "Empty spots": "Bakanteng spot",
+  "All spots planted": "Tanim na lahat ng spot",
+  "Need {count} more": "Kulang pa ng {count}",
+  "Planting Slots": "Planting Slots",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "Pumili ng ready-made na layout. Mag-o-on agad yung preview para kita mo.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "Green = tatamnan pa, blue = may tanim na. Lalabas din saglit yung preview pag binago mo yung layout.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "Nagtatanim ng punla sa layout ng preview. Pag in-on mo ulit sa parehong lugar at parehong settings, yung bakante lang ang pupunuin. Palitan ang settings o lumipat ng lugar para sa bagong layout.",
+  "Loading features...": "Nilo-load ang features..."
 }

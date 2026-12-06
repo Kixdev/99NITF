@@ -3579,5 +3579,20 @@
   "Fling Kill": "القذف حتى الموت",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "ينقلك إلى الهدف ويدفعه عبر الأرض حتى يسقط خارج العالم، ثم يعيدك إلى موقعك. يتكرر حتى يموت الهدف أو يغادر، أو تضغط إيقاف القذف، أو تمر 60 ثانية.",
   "Stop Fling": "إيقاف القذف",
-  "Stops the current fling and takes you back.": "يوقف القذف الحالي ويعيدك إلى موقعك الأصلي."
+  "Stops the current fling and takes you back.": "يوقف القذف الحالي ويعيدك إلى موقعك الأصلي.",
+  "Chop Radius": "نطاق الـ Chop",
+  "How far Chop Aura reaches, in studs.": "لوين يوصل الـ Chop Aura، بالـ studs.",
+  "Continuing your layout. Only empty spots are planted.": "نكمّل الترتيب حقك. بس الأماكن الفاضية تنزرع.",
+  "Planting a new layout here.": "نزرع ترتيب جديد هنا.",
+  "Layout changed. Planting the new layout.": "الترتيب تغيّر. يلا نزرع الجديد!",
+  "Character or campfire is not loaded yet. Try again.": "الشخصية أو نار المخيم لسا ما حمّلت. جرّب مرة ثانية.",
+  "Saplings": "الشتلات",
+  "Empty spots": "أماكن فاضية",
+  "All spots planted": "كل الأماكن انزرعت",
+  "Need {count} more": "ناقصك {count} كمان",
+  "Planting Slots": "خانات الزراعة",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "اختار ترتيب جاهز. المعاينة بتشتغل لحالها عشان تشوفه.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "الأخضر = بينزرع، الأزرق = مزروع من قبل. المعاينة كمان تطلع كم ثانية لما تغيّر الترتيب.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "يزرع الشتلات على ترتيب المعاينة. لو شغّلته مرة ثانية بنفس المكان ونفس الإعدادات، بيعبّي الأماكن الفاضية بس. غيّر الإعدادات أو روح لمكان ثاني عشان تزرع ترتيب جديد.",
+  "Loading features...": "جاري تحميل الميزات..."
 }

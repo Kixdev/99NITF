@@ -3579,5 +3579,20 @@
   "Fling Kill": "เหวี่ยงให้ตาย",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "วาร์ปคุณไปที่เป้าหมายและดันเขาทะลุพื้นจนตกออกจากโลก แล้วพาคุณกลับ ทำซ้ำจนเป้าหมายตาย ออกจากเกม กดหยุด หรือครบ 60 วินาที",
   "Stop Fling": "หยุดการเหวี่ยง",
-  "Stops the current fling and takes you back.": "หยุดการเหวี่ยงปัจจุบันและพาคุณกลับตำแหน่งเดิม"
+  "Stops the current fling and takes you back.": "หยุดการเหวี่ยงปัจจุบันและพาคุณกลับตำแหน่งเดิม",
+  "Chop Radius": "ระยะ Chop",
+  "How far Chop Aura reaches, in studs.": "Chop Aura ฟันได้ไกลแค่ไหน (หน่วย stud)",
+  "Continuing your layout. Only empty spots are planted.": "ปลูกต่อจากเลย์เอาต์เดิมนะ ลงแค่ช่องที่ว่าง",
+  "Planting a new layout here.": "ปลูกเลย์เอาต์ใหม่ตรงนี้เลย",
+  "Layout changed. Planting the new layout.": "เปลี่ยนเลย์เอาต์แล้ว ลุยปลูกอันใหม่เลย!",
+  "Character or campfire is not loaded yet. Try again.": "ตัวละครหรือกองไฟยังโหลดไม่เสร็จ ลองใหม่อีกทีนะ",
+  "Saplings": "ต้นกล้า",
+  "Empty spots": "ช่องว่าง",
+  "All spots planted": "ปลูกครบทุกช่องแล้ว",
+  "Need {count} more": "ขาดอีก {count}",
+  "Planting Slots": "ช่องปลูก",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "เลือกเลย์เอาต์สำเร็จรูป พรีวิวจะเปิดเองให้ดู",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "เขียว = จะปลูก, น้ำเงิน = ปลูกแล้ว พอเปลี่ยนเลย์เอาต์ พรีวิวก็จะโผล่มาแป๊บนึงด้วย",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "ปลูกต้นกล้าตามเลย์เอาต์ในพรีวิว ถ้าเปิดใหม่ที่เดิมด้วยการตั้งค่าเดิม จะเติมแค่ช่องที่ว่าง เปลี่ยนการตั้งค่าหรือย้ายที่เพื่อปลูกเลย์เอาต์ใหม่",
+  "Loading features...": "กำลังโหลดฟีเจอร์..."
 }

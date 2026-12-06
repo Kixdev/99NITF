@@ -3579,5 +3579,20 @@
   "Fling Kill": "Matar com Fling",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "Teleporta tu para o alvo e o empurra através do chão até ele cair para fora do mundo, depois leva tu de volta. Repete até o alvo morrer ou sair, tu apertar Stop Fling ou completar 60 segundos.",
   "Stop Fling": "Parar lançamento",
-  "Stops the current fling and takes you back.": "Para o lançamento atual e leva tu de volta."
+  "Stops the current fling and takes you back.": "Para o lançamento atual e leva tu de volta.",
+  "Chop Radius": "Raio do Chop",
+  "How far Chop Aura reaches, in studs.": "Até onde chega o Chop Aura, em studs.",
+  "Continuing your layout. Only empty spots are planted.": "A continuar o teu layout. Só os espaços vazios é que são plantados.",
+  "Planting a new layout here.": "A plantar um layout novo aqui.",
+  "Layout changed. Planting the new layout.": "O layout mudou. Bora plantar o novo!",
+  "Character or campfire is not loaded yet. Try again.": "A tua personagem ou a fogueira ainda não carregou. Tenta outra vez.",
+  "Saplings": "Mudas",
+  "Empty spots": "Espaços vazios",
+  "All spots planted": "Tudo plantado",
+  "Need {count} more": "Faltam {count}",
+  "Planting Slots": "Espaços de plantação",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "Escolhe um layout já feito. A pré-visualização liga-se para veres.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "Verde = vai ser plantado, azul = já está plantado. A pré-visualização também aparece uns segundos quando mudas o layout.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "Planta mudas no layout da pré-visualização. Se voltares a ligar no mesmo sítio com as mesmas definições, só enche os espaços vazios. Muda as definições ou sai daí para plantar um layout novo.",
+  "Loading features...": "A carregar as funções..."
 }

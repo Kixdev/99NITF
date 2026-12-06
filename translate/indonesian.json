@@ -3580,5 +3580,20 @@
   "Fling Kill": "Fling Sampai Mati",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "Memindahkanmu ke target lalu mendorongnya menembus tanah sampai jatuh keluar dari dunia, setelah itu kamu kembali ke posisi awal. Diulang sampai target mati atau keluar, Stop Fling ditekan, atau 60 detik.",
   "Stop Fling": "Hentikan Fling",
-  "Stops the current fling and takes you back.": "Menghentikan fling yang sedang berjalan dan mengembalikanmu ke posisi awal."
+  "Stops the current fling and takes you back.": "Menghentikan fling yang sedang berjalan dan mengembalikanmu ke posisi awal.",
+  "Chop Radius": "Radius Chop",
+  "How far Chop Aura reaches, in studs.": "Seberapa jauh Chop Aura nyampe, dalam stud.",
+  "Continuing your layout. Only empty spots are planted.": "Lanjutin layout kamu. Cuma spot yang kosong yang ditanem.",
+  "Planting a new layout here.": "Nanem layout baru di sini.",
+  "Layout changed. Planting the new layout.": "Layout-nya ganti. Gas nanem layout yang baru.",
+  "Character or campfire is not loaded yet. Try again.": "Karakter atau api unggun belum ke-load. Coba lagi ya.",
+  "Saplings": "Bibit",
+  "Empty spots": "Spot kosong",
+  "All spots planted": "Semua spot udah ketanem",
+  "Need {count} more": "Kurang {count} lagi",
+  "Planting Slots": "Slot Tanam",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "Pilih layout yang udah jadi. Preview langsung nyala biar keliatan.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "Hijau = bakal ditanem, biru = udah ketanem. Preview juga muncul bentar pas kamu ganti layout.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "Nanem bibit sesuai layout di preview. Nyalain lagi di tempat yang sama pakai setting yang sama = cuma ngisi spot yang kosong. Ganti setting atau pindah tempat buat nanem layout baru.",
+  "Loading features...": "Lagi nyiapin fitur..."
 }

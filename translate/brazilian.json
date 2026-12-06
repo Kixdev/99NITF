@@ -3579,5 +3579,20 @@
   "Fling Kill": "Matar com Fling",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "Teleporta você para o alvo e o empurra através do chão até ele cair para fora do mundo, depois leva você de volta. Repete até o alvo morrer ou sair, você apertar Stop Fling ou completar 60 segundos.",
   "Stop Fling": "Parar lançamento",
-  "Stops the current fling and takes you back.": "Para o lançamento atual e leva você de volta."
+  "Stops the current fling and takes you back.": "Para o lançamento atual e leva você de volta.",
+  "Chop Radius": "Raio do Chop",
+  "How far Chop Aura reaches, in studs.": "Até onde o Chop Aura alcança, em studs.",
+  "Continuing your layout. Only empty spots are planted.": "Continuando seu layout. Só os espaços vazios vão ser plantados.",
+  "Planting a new layout here.": "Plantando um layout novo aqui.",
+  "Layout changed. Planting the new layout.": "O layout mudou. Bora plantar o novo!",
+  "Character or campfire is not loaded yet. Try again.": "Seu personagem ou a fogueira ainda não carregou. Tenta de novo.",
+  "Saplings": "Mudas",
+  "Empty spots": "Espaços vazios",
+  "All spots planted": "Tudo plantado",
+  "Need {count} more": "Faltam {count}",
+  "Planting Slots": "Espaços de plantio",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "Escolhe um layout pronto. A prévia liga sozinha pra você ver.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "Verde = vai ser plantado, azul = já tá plantado. A prévia também aparece uns segundos quando você muda o layout.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "Planta mudas no layout da prévia. Ligou de novo no mesmo lugar com as mesmas configs? Só preenche os espaços vazios. Muda as configs ou sai do lugar pra plantar um layout novo.",
+  "Loading features...": "Carregando as funções..."
 }

@@ -3579,5 +3579,20 @@
   "Fling Kill": "Hất đến chết",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "Dịch chuyển bạn đến mục tiêu và đẩy họ xuyên xuống đất cho đến khi rơi khỏi thế giới, sau đó đưa bạn trở lại. Lặp lại cho đến khi họ chết hoặc rời đi, bạn nhấn Dừng hất văng, hoặc hết 60 giây.",
   "Stop Fling": "Dừng hất văng",
-  "Stops the current fling and takes you back.": "Dừng hất văng hiện tại và đưa bạn trở lại."
+  "Stops the current fling and takes you back.": "Dừng hất văng hiện tại và đưa bạn trở lại.",
+  "Chop Radius": "Bán kính Chop",
+  "How far Chop Aura reaches, in studs.": "Chop Aura chặt xa tới đâu, tính bằng stud.",
+  "Continuing your layout. Only empty spots are planted.": "Trồng tiếp layout cũ nha. Chỉ trồng mấy ô trống thôi.",
+  "Planting a new layout here.": "Trồng layout mới ở đây nè.",
+  "Layout changed. Planting the new layout.": "Đổi layout rồi. Quẩy trồng cái mới thôi!",
+  "Character or campfire is not loaded yet. Try again.": "Nhân vật hoặc lửa trại chưa load xong. Thử lại nha.",
+  "Saplings": "Cây non",
+  "Empty spots": "Ô trống",
+  "All spots planted": "Trồng full hết rồi",
+  "Need {count} more": "Còn thiếu {count}",
+  "Planting Slots": "Ô trồng",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "Chọn layout có sẵn. Preview tự bật lên cho bạn xem.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "Xanh lá = sẽ trồng, xanh dương = trồng rồi. Đổi layout thì preview cũng hiện lên vài giây.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "Trồng cây non theo layout trong preview. Bật lại ở chỗ cũ với cài đặt y chang thì chỉ lấp mấy ô trống. Đổi cài đặt hoặc đi chỗ khác để trồng layout mới.",
+  "Loading features...": "Đang load tính năng..."
 }

@@ -3579,5 +3579,20 @@
   "Fling Kill": "フリングキル",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "対象へテレポートして地面の下へ押し込み、ワールド外へ落とした後、元の位置へ戻ります。対象が死亡または退出するか、Stop Flingを押すか、60秒経過するまで繰り返します。",
   "Stop Fling": "フリングを停止",
-  "Stops the current fling and takes you back.": "現在のフリングを停止し、元の位置へ戻ります。"
+  "Stops the current fling and takes you back.": "現在のフリングを停止し、元の位置へ戻ります。",
+  "Chop Radius": "Chop範囲",
+  "How far Chop Aura reaches, in studs.": "Chop Auraが届く距離（スタッド）",
+  "Continuing your layout. Only empty spots are planted.": "レイアウトの続きやるよ。空いてるとこだけ植える！",
+  "Planting a new layout here.": "ここに新しいレイアウト植えてくよ。",
+  "Layout changed. Planting the new layout.": "レイアウト変わったから、新しいほう植えてくね！",
+  "Character or campfire is not loaded yet. Try again.": "キャラかキャンプファイヤーがまだ読み込めてない。もう一回やってみて！",
+  "Saplings": "苗",
+  "Empty spots": "空きスポット",
+  "All spots planted": "全部植え終わった！",
+  "Need {count} more": "あと{count}個足りない",
+  "Planting Slots": "植えるスロット",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "完成済みのレイアウトを選んでね。プレビューが自動でオンになるよ。",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "緑 = これから植える、青 = もう植えてある。レイアウト変えたときも数秒プレビュー出るよ。",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "プレビューのレイアウトに苗を植えるよ。同じ場所・同じ設定でまたオンにすると、空いてるとこだけ埋める。設定変えるか場所を移動すると新しいレイアウトになるよ。",
+  "Loading features...": "機能を読み込み中..."
 }

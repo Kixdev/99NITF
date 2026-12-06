@@ -3579,5 +3579,20 @@
   "Fling Kill": "Отбросить до смерти",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "Телепортирует вас к цели и проталкивает её сквозь землю, пока она не выпадет за пределы мира, затем возвращает вас обратно. Повторяет это до смерти или выхода цели либо остановки отбрасывания.",
   "Stop Fling": "Остановить отбрасывание",
-  "Stops the current fling and takes you back.": "Останавливает текущее отбрасывание и возвращает вас обратно."
+  "Stops the current fling and takes you back.": "Останавливает текущее отбрасывание и возвращает вас обратно.",
+  "Chop Radius": "Радиус Chop",
+  "How far Chop Aura reaches, in studs.": "Насколько далеко достаёт Chop Aura, в студах.",
+  "Continuing your layout. Only empty spots are planted.": "Продолжаем твою раскладку. Сажаем только в пустые места.",
+  "Planting a new layout here.": "Сажаем новую раскладку тут.",
+  "Layout changed. Planting the new layout.": "Раскладка поменялась. Погнали сажать новую!",
+  "Character or campfire is not loaded yet. Try again.": "Персонаж или костёр ещё не прогрузились. Попробуй ещё раз.",
+  "Saplings": "Саженцы",
+  "Empty spots": "Пустые места",
+  "All spots planted": "Всё засажено",
+  "Need {count} more": "Не хватает ещё {count}",
+  "Planting Slots": "Слоты посадки",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "Выбери готовую раскладку. Превью включится само, чтобы ты видел.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "Зелёный = будет посажено, синий = уже посажено. Превью ещё ненадолго появляется, когда меняешь раскладку.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "Сажает саженцы по раскладке из превью. Включишь снова на том же месте с теми же настройками — заполнит только пустые места. Поменяй настройки или отойди, чтобы посадить новую раскладку.",
+  "Loading features...": "Грузим фичи..."
 }

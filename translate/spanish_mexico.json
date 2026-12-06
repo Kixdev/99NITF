@@ -3579,5 +3579,20 @@
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "Te teletransporta hasta el objetivo y lo empuja bajo tierra hasta que salga del mundo, luego te devuelve. Se repite hasta que muera o se vaya, detengas el lanzamiento o pasen 60 s.",
   "Stop Fling": "Detener lanzamiento",
   "Stops the current fling and takes you back.": "Detiene el lanzamiento actual y te devuelve.",
-  "Fire : ?%\nStatus : Waiting for campfire fuel data": "Fuego: ¿?%\nEstado: esperando los datos de combustible de la fogata"
+  "Fire : ?%\nStatus : Waiting for campfire fuel data": "Fuego: ¿?%\nEstado: esperando los datos de combustible de la fogata",
+  "Chop Radius": "Radio de Chop",
+  "How far Chop Aura reaches, in studs.": "Qué tan lejos llega el Chop Aura, en studs.",
+  "Continuing your layout. Only empty spots are planted.": "Sigues con tu diseño. Nomás se plantan los espacios vacíos.",
+  "Planting a new layout here.": "Plantando un diseño nuevo aquí.",
+  "Layout changed. Planting the new layout.": "Cambiaste el diseño. ¡Va, a plantar el nuevo!",
+  "Character or campfire is not loaded yet. Try again.": "Tu personaje o la fogata todavía no cargan. Inténtale otra vez.",
+  "Saplings": "Arbolitos",
+  "Empty spots": "Espacios vacíos",
+  "All spots planted": "Todo plantado",
+  "Need {count} more": "Te faltan {count}",
+  "Planting Slots": "Espacios de siembra",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "Escoge un diseño ya hecho. La vista previa se prende pa' que lo veas.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "Verde = se va a plantar, azul = ya está plantado. La vista previa también sale unos segundos cuando cambias el diseño.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "Planta arbolitos en el diseño de la vista previa. Si lo vuelves a prender en el mismo lugar con la misma configuración, nomás llena los espacios vacíos. Cambia la configuración o muévete pa' plantar un diseño nuevo.",
+  "Loading features...": "Cargando funciones..."
 }

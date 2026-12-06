@@ -3579,5 +3579,20 @@
   "Fling Kill": "Fling Kill",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "Teleportiert dich zum Ziel und drückt es durch den Boden, bis es aus der Welt fällt. Danach wirst du zurückgebracht. Wiederholt sich, bis das Ziel stirbt oder geht, Stop Fling gedrückt wird oder 60 Sekunden vergangen sind.",
   "Stop Fling": "Fling stoppen",
-  "Stops the current fling and takes you back.": "Stoppt den aktuellen Fling und bringt dich zur Ausgangsposition zurück."
+  "Stops the current fling and takes you back.": "Stoppt den aktuellen Fling und bringt dich zur Ausgangsposition zurück.",
+  "Chop Radius": "Chop-Radius",
+  "How far Chop Aura reaches, in studs.": "Wie weit Chop Aura reicht, in Studs.",
+  "Continuing your layout. Only empty spots are planted.": "Dein Layout geht weiter. Nur leere Spots werden bepflanzt.",
+  "Planting a new layout here.": "Neues Layout wird hier gepflanzt.",
+  "Layout changed. Planting the new layout.": "Layout geändert. Ab geht's mit dem neuen!",
+  "Character or campfire is not loaded yet. Try again.": "Charakter oder Lagerfeuer noch nicht geladen. Probier's nochmal.",
+  "Saplings": "Setzlinge",
+  "Empty spots": "Leere Spots",
+  "All spots planted": "Alle Spots bepflanzt",
+  "Need {count} more": "Noch {count} fehlen",
+  "Planting Slots": "Pflanz-Slots",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "Such dir ein fertiges Layout aus. Die Vorschau geht an, damit du's siehst.",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "Grün = wird gepflanzt, Blau = schon gepflanzt. Die Vorschau taucht auch kurz auf, wenn du das Layout änderst.",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "Pflanzt Setzlinge nach dem Vorschau-Layout. Machst du's am selben Ort mit denselben Einstellungen wieder an, werden nur die leeren Spots gefüllt. Ändere die Einstellungen oder geh woanders hin für ein neues Layout.",
+  "Loading features...": "Features werden geladen..."
 }

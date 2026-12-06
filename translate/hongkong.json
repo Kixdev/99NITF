@@ -3579,5 +3579,20 @@
   "Fling Kill": "甩飛擊殺",
   "Teleports you into the target and pushes them down through the ground until they fall out of the world, then takes you back. Repeats until they die or leave, Stop Fling, or 60 s.": "將你傳送到目標身上並把目標推入地底，直到跌出世界，然後把你送回原位。會持續到目標死亡或離開、按下停止甩飛，或達到 60 秒。",
   "Stop Fling": "停止甩飛",
-  "Stops the current fling and takes you back.": "停止目前的甩飛並將你送回原位。"
+  "Stops the current fling and takes you back.": "停止目前的甩飛並將你送回原位。",
+  "Chop Radius": "斬樹範圍",
+  "How far Chop Aura reaches, in studs.": "Chop Aura 去到幾遠（單位：stud）",
+  "Continuing your layout. Only empty spots are planted.": "繼續種你個布局，淨係補空位。",
+  "Planting a new layout here.": "喺度種新布局喇。",
+  "Layout changed. Planting the new layout.": "布局轉咗，開種新嘅！",
+  "Character or campfire is not loaded yet. Try again.": "角色或者營火仲未load好，再試多次啦。",
+  "Saplings": "樹苗",
+  "Empty spots": "空位",
+  "All spots planted": "全部種晒喇",
+  "Need {count} more": "仲差 {count} 個",
+  "Planting Slots": "種植格",
+  "Pick a ready-made layout. The preview turns on so you can see it.": "揀個現成布局，預覽會自動開俾你睇。",
+  "Green = will be planted, blue = already planted. The preview also shows for a few seconds when you change the layout.": "綠色 = 會種，藍色 = 已經種咗。改布局嗰陣預覽都會出幾秒。",
+  "Plants saplings on the preview layout. Turning it back on with the same settings in the same place fills only the empty spots. Change the settings or move away to plant a new layout.": "跟預覽個布局種樹苗。喺同一個地方、同樣設定再開，就淨係補空位。改設定或者轉個地方就會種新布局。",
+  "Loading features...": "載入緊功能..."
 }
