@@ -497,7 +497,7 @@ local function showIntro(parent)
         task.delay(5, function() if state == "error" then controller:close() end end)
     end
     table.insert(connections, parent.ChildAdded:Connect(function(child)
-        if child.Name == "KixHubLoading" and child:IsA("ScreenGui") then controller:close() end
+        if child.Name == "KixHubStartupProgress" and child:IsA("ScreenGui") then controller:close() end
     end))
     return controller
 end
