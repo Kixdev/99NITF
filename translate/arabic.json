@@ -3696,5 +3696,8 @@
   "🥣 Auto Collect Stew": "🥣 جمع الحساء تلقائيًا",
   "Befriends rescued kids and handles sleepy beds and campfire fuel.": "يصاحب الأطفال اللي أنقذتهم ويهتم بسرير الطفل النعسان ووقود النار.",
   "Feeds and bandages your kids and makes their beds once nothing else is going on.": "يأكّل أطفالك ويضمدهم ويرتب سريرهم لما ما يكون في شي ثاني شغال.",
-  "Befriend Rescued Kids": "صاحب الأطفال اللي أنقذتهم"
+  "Befriend Rescued Kids": "صاحب الأطفال اللي أنقذتهم",
+  "Routes Crystal Skull Keys to empty temple stands.": "يحط مفاتيح جمجمة الكريستال على منصات المعبد الفاضية.",
+  "Teleport Every 3 Days to Jungle Temple": "انتقال كل 3 أيام إلى معبد الأدغال",
+  "Auto teleports to the Jungle Temple every 3 in-game days to keep it rendered.": "ينقلك تلقائيًا لمعبد الأدغال كل 3 أيام داخل اللعبة عشان يظل المعبد محمّل."
 }

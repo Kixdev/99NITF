@@ -3696,5 +3696,8 @@
   "🥣 Auto Collect Stew": "🥣 Coletar ensopado automaticamente",
   "Befriends rescued kids and handles sleepy beds and campfire fuel.": "Faz amizade com as crianças resgatadas e cuida da cama das que tão com sono e do combustível da fogueira.",
   "Feeds and bandages your kids and makes their beds once nothing else is going on.": "Dá comida, faz curativo nas crianças e arruma a cama delas quando não tá rolando mais nada.",
-  "Befriend Rescued Kids": "Fazer amizade com as crianças resgatadas"
+  "Befriend Rescued Kids": "Fazer amizade com as crianças resgatadas",
+  "Routes Crystal Skull Keys to empty temple stands.": "Leva as Chaves de Caveira de Cristal pros pedestais vazios do templo.",
+  "Teleport Every 3 Days to Jungle Temple": "Teleportar pro Templo da Selva a cada 3 dias",
+  "Auto teleports to the Jungle Temple every 3 in-game days to keep it rendered.": "Teleporta sozinho pro Templo da Selva a cada 3 dias no jogo pra ele ficar sempre carregado."
 }

@@ -3696,5 +3696,8 @@
   "🥣 Auto Collect Stew": "🥣 自動收集 Stew",
   "Befriends rescued kids and handles sleepy beds and campfire fuel.": "同救返嚟嘅細路做朋友,仲會打理眼瞓細路嘅床同營火燃料。",
   "Feeds and bandages your kids and makes their beds once nothing else is going on.": "冇其他嘢做緊嘅時候,餵細路食嘢、幫佢哋包紮同整床。",
-  "Befriend Rescued Kids": "同救返嚟嘅細路做朋友"
+  "Befriend Rescued Kids": "同救返嚟嘅細路做朋友",
+  "Routes Crystal Skull Keys to empty temple stands.": "將水晶頭骨鎖匙送去神廟仲係空嘅台座。",
+  "Teleport Every 3 Days to Jungle Temple": "每3日傳送去叢林神廟",
+  "Auto teleports to the Jungle Temple every 3 in-game days to keep it rendered.": "每隔遊戲內3日自動傳送去叢林神廟，等神廟一直保持載入。"
 }

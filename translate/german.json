@@ -3696,5 +3696,8 @@
   "🥣 Auto Collect Stew": "🥣 Auto-Sammler-Eintopf",
   "Befriends rescued kids and handles sleepy beds and campfire fuel.": "Freundet sich mit geretteten Kids an und kümmert sich um müde Kids' Betten und Lagerfeuer-Brennstoff.",
   "Feeds and bandages your kids and makes their beds once nothing else is going on.": "Füttert und verbindet deine Kids und macht ihre Betten, wenn gerade nichts anderes läuft.",
-  "Befriend Rescued Kids": "Freunde mit geretteten Kids werden"
+  "Befriend Rescued Kids": "Freunde mit geretteten Kids werden",
+  "Routes Crystal Skull Keys to empty temple stands.": "Bringt Kristallschädel-Schlüssel zu leeren Tempelsockeln.",
+  "Teleport Every 3 Days to Jungle Temple": "Alle 3 Tage zum Dschungeltempel teleportieren",
+  "Auto teleports to the Jungle Temple every 3 in-game days to keep it rendered.": "Teleportiert dich alle 3 Ingame-Tage automatisch zum Dschungeltempel, damit er geladen bleibt."
 }

@@ -3696,5 +3696,8 @@
   "🥣 Auto Collect Stew": "🥣 オートコレクトスタウ",
   "Befriends rescued kids and handles sleepy beds and campfire fuel.": "助けた子どもと仲良くなって、眠い子のベッドとキャンプファイヤーの燃料も面倒みるよ。",
   "Feeds and bandages your kids and makes their beds once nothing else is going on.": "他に何もしてない時に、子どもにご飯と包帯をあげてベッドも整えるよ。",
-  "Befriend Rescued Kids": "助けた子どもと仲良くなる"
+  "Befriend Rescued Kids": "助けた子どもと仲良くなる",
+  "Routes Crystal Skull Keys to empty temple stands.": "クリスタルスカルの鍵を空いてる神殿の台座に運ぶよ。",
+  "Teleport Every 3 Days to Jungle Temple": "3日ごとにジャングル神殿へテレポート",
+  "Auto teleports to the Jungle Temple every 3 in-game days to keep it rendered.": "ゲーム内3日ごとにジャングル神殿へ自動テレポートして、神殿を常に読み込んでおくよ。"
 }

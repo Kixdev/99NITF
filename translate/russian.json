@@ -3696,5 +3696,8 @@
   "🥣 Auto Collect Stew": "🥣 Автоматически собирать рагу",
   "Befriends rescued kids and handles sleepy beds and campfire fuel.": "Дружит со спасёнными детьми и следит за кроватями сонных детей и топливом для костра.",
   "Feeds and bandages your kids and makes their beds once nothing else is going on.": "Кормит и перевязывает твоих детей и заправляет им кровати, когда больше ничего не происходит.",
-  "Befriend Rescued Kids": "Подружиться со спасёнными детьми"
+  "Befriend Rescued Kids": "Подружиться со спасёнными детьми",
+  "Routes Crystal Skull Keys to empty temple stands.": "Кидает ключи Хрустального Черепа на пустые подставки храма.",
+  "Teleport Every 3 Days to Jungle Temple": "Телепорт в Храм Джунглей каждые 3 дня",
+  "Auto teleports to the Jungle Temple every 3 in-game days to keep it rendered.": "Авто-телепорт в Храм Джунглей каждые 3 игровых дня, чтобы храм всегда прогружался."
 }

@@ -3696,5 +3696,8 @@
   "🥣 Auto Collect Stew": "🥣 เก็บค่าเศษกระดาษอัตโนมัติ",
   "Befriends rescued kids and handles sleepy beds and campfire fuel.": "ผูกมิตรกับเด็กที่ช่วยมาแล้ว และดูแลเตียงเด็กที่ง่วงกับเชื้อเพลิงกองไฟ",
   "Feeds and bandages your kids and makes their beds once nothing else is going on.": "ให้อาหาร ทำแผลให้เด็ก และปูเตียงให้ ตอนที่ไม่มีอย่างอื่นทำอยู่",
-  "Befriend Rescued Kids": "ผูกมิตรกับเด็กที่ช่วยมา"
+  "Befriend Rescued Kids": "ผูกมิตรกับเด็กที่ช่วยมา",
+  "Routes Crystal Skull Keys to empty temple stands.": "ส่งกุญแจกะโหลกคริสตัลไปที่แท่นวัดที่ยังว่างอยู่",
+  "Teleport Every 3 Days to Jungle Temple": "วาร์ปไป Jungle Temple ทุก 3 วัน",
+  "Auto teleports to the Jungle Temple every 3 in-game days to keep it rendered.": "วาร์ปไป Jungle Temple อัตโนมัติทุก 3 วันในเกม ให้วัดโหลดอยู่ตลอด"
 }
