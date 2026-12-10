@@ -3731,5 +3731,7 @@
   "You are in the same server as KIXDEV Owner {name}. It's an honor to play together!": "أنت في نفس السيرفر مع مالك KIXDEV {name}. شرف لك تلعب معه!",
   "KIXDEV Owner has joined": "مالك KIXDEV دخل السيرفر",
   "{name} just entered the server. Welcome the owner with respect.": "{name} دخل السيرفر الحين. رحّب بالمالك باحترام.",
-  "{name} just joined the server. Say hi and have fun playing together!": "{name} دخل السيرفر توه. سلّم عليه واستمتعوا باللعب سوا!"
+  "{name} just joined the server. Say hi and have fun playing together!": "{name} دخل السيرفر توه. سلّم عليه واستمتعوا باللعب سوا!",
+  "You don't own the {name} Blueprint yet. Buy {count} at the Crafting Bench, then press Start Building again.": "ما عندك مخطط {name} لسه. اشترِ {count} من طاولة الصناعة (Crafting Bench)، وبعدين اضغط Start Building مرة ثانية.",
+  "You don't own the {name} Blueprint yet. Buy it at the Crafting Bench, then press Start Building again.": "ما عندك مخطط {name} لسه. اشترِه من طاولة الصناعة (Crafting Bench)، وبعدين اضغط Start Building مرة ثانية."
 }

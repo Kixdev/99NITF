@@ -3731,5 +3731,7 @@
   "You are in the same server as KIXDEV Owner {name}. It's an honor to play together!": "Kau satu server dengan Owner KIXDEV {name}. Satu penghormatan dapat main sama-sama!",
   "KIXDEV Owner has joined": "Owner KIXDEV Dah Masuk",
   "{name} just entered the server. Welcome the owner with respect.": "{name} baru je masuk server. Sambut owner dengan hormat ya.",
-  "{name} just joined the server. Say hi and have fun playing together!": "{name} baru je masuk server. Tegur la, jom main sama-sama dengan seronok!"
+  "{name} just joined the server. Say hi and have fun playing together!": "{name} baru je masuk server. Tegur la, jom main sama-sama dengan seronok!",
+  "You don't own the {name} Blueprint yet. Buy {count} at the Crafting Bench, then press Start Building again.": "Kau belum ada {name} Blueprint lagi. Beli {count} kat Crafting Bench, lepas tu tekan Start Building semula.",
+  "You don't own the {name} Blueprint yet. Buy it at the Crafting Bench, then press Start Building again.": "Kau belum ada {name} Blueprint lagi. Beli kat Crafting Bench, lepas tu tekan Start Building semula."
 }

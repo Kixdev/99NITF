@@ -3731,5 +3731,7 @@
   "You are in the same server as KIXDEV Owner {name}. It's an honor to play together!": "KIXDEVオーナー {name} と同じサーバーにいます。一緒に遊べるなんて光栄です！",
   "KIXDEV Owner has joined": "KIXDEVオーナーが参加しました",
   "{name} just entered the server. Welcome the owner with respect.": "{name} がサーバーに参加しました。敬意をもってオーナーを迎えましょう。",
-  "{name} just joined the server. Say hi and have fun playing together!": "{name} がサーバーに参加しました。気軽にあいさつして一緒に楽しもう！"
+  "{name} just joined the server. Say hi and have fun playing together!": "{name} がサーバーに参加しました。気軽にあいさつして一緒に楽しもう！",
+  "You don't own the {name} Blueprint yet. Buy {count} at the Crafting Bench, then press Start Building again.": "{name} Blueprint をまだ持っていません。Crafting Bench で {count} 個買ってから、もう一度 Start Building を押してね。",
+  "You don't own the {name} Blueprint yet. Buy it at the Crafting Bench, then press Start Building again.": "{name} Blueprint をまだ持っていません。Crafting Bench で買ってから、もう一度 Start Building を押してね。"
 }

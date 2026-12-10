@@ -3731,5 +3731,7 @@
   "You are in the same server as KIXDEV Owner {name}. It's an honor to play together!": "你和 KIXDEV Owner {name} 在同一个服务器。能一起玩是种荣幸！",
   "KIXDEV Owner has joined": "KIXDEV Owner 已加入",
   "{name} just entered the server. Welcome the owner with respect.": "{name} 刚刚进入服务器。请礼貌地欢迎 Owner。",
-  "{name} just joined the server. Say hi and have fun playing together!": "{name} 刚刚进入服务器。打个招呼，一起开心玩吧！"
+  "{name} just joined the server. Say hi and have fun playing together!": "{name} 刚刚进入服务器。打个招呼，一起开心玩吧！",
+  "You don't own the {name} Blueprint yet. Buy {count} at the Crafting Bench, then press Start Building again.": "你还没有 {name} Blueprint。去 Crafting Bench 买 {count} 个，然后再按一次 Start Building。",
+  "You don't own the {name} Blueprint yet. Buy it at the Crafting Bench, then press Start Building again.": "你还没有 {name} Blueprint。先去 Crafting Bench 买，然后再按一次 Start Building。"
 }

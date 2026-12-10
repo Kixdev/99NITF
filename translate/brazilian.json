@@ -3731,5 +3731,7 @@
   "You are in the same server as KIXDEV Owner {name}. It's an honor to play together!": "Você está no mesmo servidor que o Dono da KIXDEV {name}. É uma honra jogar junto!",
   "KIXDEV Owner has joined": "O Dono da KIXDEV entrou",
   "{name} just entered the server. Welcome the owner with respect.": "{name} acabou de entrar no servidor. Receba o dono com respeito.",
-  "{name} just joined the server. Say hi and have fun playing together!": "{name} acabou de entrar no servidor. Dá um oi e bora se divertir junto!"
+  "{name} just joined the server. Say hi and have fun playing together!": "{name} acabou de entrar no servidor. Dá um oi e bora se divertir junto!",
+  "You don't own the {name} Blueprint yet. Buy {count} at the Crafting Bench, then press Start Building again.": "Você ainda não tem o {name} Blueprint. Compra {count} na Crafting Bench e aperta Start Building de novo.",
+  "You don't own the {name} Blueprint yet. Buy it at the Crafting Bench, then press Start Building again.": "Você ainda não tem o {name} Blueprint. Compra na Crafting Bench e aperta Start Building de novo."
 }

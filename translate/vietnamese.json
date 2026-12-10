@@ -3731,5 +3731,7 @@
   "You are in the same server as KIXDEV Owner {name}. It's an honor to play together!": "Bạn đang chung server với Owner KIXDEV {name}. Thật vinh dự khi được chơi cùng!",
   "KIXDEV Owner has joined": "Owner KIXDEV đã tham gia",
   "{name} just entered the server. Welcome the owner with respect.": "{name} vừa vào server. Hãy chào đón owner thật lịch sự nhé.",
-  "{name} just joined the server. Say hi and have fun playing together!": "{name} vừa vào server. Chào một tiếng rồi cùng chơi vui nhé!"
+  "{name} just joined the server. Say hi and have fun playing together!": "{name} vừa vào server. Chào một tiếng rồi cùng chơi vui nhé!",
+  "You don't own the {name} Blueprint yet. Buy {count} at the Crafting Bench, then press Start Building again.": "Bạn chưa có {name} Blueprint. Mua {count} cái ở Crafting Bench rồi bấm Start Building lại nhé.",
+  "You don't own the {name} Blueprint yet. Buy it at the Crafting Bench, then press Start Building again.": "Bạn chưa có {name} Blueprint. Mua ở Crafting Bench rồi bấm Start Building lại nhé."
 }

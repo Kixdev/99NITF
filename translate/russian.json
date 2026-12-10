@@ -3731,5 +3731,7 @@
   "You are in the same server as KIXDEV Owner {name}. It's an honor to play together!": "Ты на одном сервере с владельцем KIXDEV {name}. Играть вместе — это честь!",
   "KIXDEV Owner has joined": "Владелец KIXDEV зашёл",
   "{name} just entered the server. Welcome the owner with respect.": "{name} только что зашёл на сервер. Поприветствуй владельца с уважением.",
-  "{name} just joined the server. Say hi and have fun playing together!": "{name} только что зашёл на сервер. Скажи привет и играйте вместе с удовольствием!"
+  "{name} just joined the server. Say hi and have fun playing together!": "{name} только что зашёл на сервер. Скажи привет и играйте вместе с удовольствием!",
+  "You don't own the {name} Blueprint yet. Buy {count} at the Crafting Bench, then press Start Building again.": "У тебя ещё нет {name} Blueprint. Купи {count} шт. в Crafting Bench и снова нажми Start Building.",
+  "You don't own the {name} Blueprint yet. Buy it at the Crafting Bench, then press Start Building again.": "У тебя ещё нет {name} Blueprint. Купи его в Crafting Bench и снова нажми Start Building."
 }
