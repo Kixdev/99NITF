@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 去 Crafting Bench 再買 {count} 個。",
   "✅ You have enough. Press Start Building!": "✅ 夠晒數。撳「開始建樓」啦！",
   "🎉 Everything is built!": "🎉 全部起晒喇！",
-  "👆 Pick a template first.": "👆 揀個範本先。"
+  "👆 Pick a template first.": "👆 揀個範本先。",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "已經起咗一部分,而家補返未起嘅。想起過個新嘅,先撳「重置內存」。",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ 擺咗 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ 撳「開始建樓」!你有嘅會全部擺晒。",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 先搵啲 Stakes 或 Barbed Wire。",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ 遊戲唔俾擺剩低嘅。喺營火範圍內換個位啦。",
+  "🔒 Lock": "🔒 鎖定",
+  "Keeps the preview where it is when Center Mode is Player.": "「居中模式」揀「玩家」嗰陣,預覽會定喺原位唔郁。"
 }

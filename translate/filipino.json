@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 Bumili pa ng {count} sa Crafting Bench.",
   "✅ You have enough. Press Start Building!": "✅ Sapat na ang meron ka. Pindutin ang \"Magsimulang Pagtatayo\"!",
   "🎉 Everything is built!": "🎉 Kumpleto na lahat!",
-  "👆 Pick a template first.": "👆 Pumili muna ng template."
+  "👆 Pick a template first.": "👆 Pumili muna ng template.",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "May nagawa na rito, kaya pupunan lang ang kulang. Gusto mo ng bago? Pindutin muna ang \"Muling Ilagay na Alaala\".",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ Nalagay Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ Pindutin ang \"Magsimulang Pagtatayo\"! Malalagay lahat ng meron ka.",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 Kumuha muna ng Stakes o Barbed Wire.",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ Ayaw na ng game sa natira. Lumipat sa ibang pwesto sa loob ng area ng apoy.",
+  "🔒 Lock": "🔒 I-lock",
+  "Keeps the preview where it is when Center Mode is Player.": "Hindi gagalaw ang preview kapag \"Player\" ang \"Center Mode\"."
 }

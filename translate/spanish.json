@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 Compra {count} más en la Crafting Bench.",
   "✅ You have enough. Press Start Building!": "✅ Tienes suficientes. ¡Pulsa \"Empezar a construir\"!",
   "🎉 Everything is built!": "🎉 ¡Todo está construido!",
-  "👆 Pick a template first.": "👆 Elige una plantilla primero."
+  "👆 Pick a template first.": "👆 Elige una plantilla primero.",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "Ya hay una parte construida, así que completo lo que falta. ¿Quieres uno nuevo? Pulsa antes \"Reiniciar memoria\".",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ Colocados: Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ ¡Pulsa \"Empezar a construir\"! Se coloca todo lo que tengas.",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 Consigue antes Stakes o Barbed Wire.",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ El juego rechazó el resto. Muévete a otro sitio dentro de la zona de la hoguera.",
+  "🔒 Lock": "🔒 Bloquear",
+  "Keeps the preview where it is when Center Mode is Player.": "La vista previa se queda en su sitio cuando \"Modo de centro\" está en \"Jugador\"."
 }

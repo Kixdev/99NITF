@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 Crafting Bench であと {count} 個買ってね。",
   "✅ You have enough. Press Start Building!": "✅ 足りています。「スタートビル」を押そう！",
   "🎉 Everything is built!": "🎉 全部完成！",
-  "👆 Pick a template first.": "👆 まずテンプレートを選んでね。"
+  "👆 Pick a template first.": "👆 まずテンプレートを選んでね。",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "もう途中まで建ってるから、足りないところを埋めるよ。新しく建てるなら先に「リセットメモリ」を押してね。",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ 設置 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ 「スタートビル」を押してね!持ってる分を全部置くよ。",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 先に Stakes か Barbed Wire を用意してね。",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ 残りはゲームに断られたよ。焚き火の範囲内で別の場所に移動してね。",
+  "🔒 Lock": "🔒 ロック",
+  "Keeps the preview where it is when Center Mode is Player.": "「センターモード」が「プレイヤー」のとき、プレビューをその場に固定するよ。"
 }

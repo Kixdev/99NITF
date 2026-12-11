@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 Tuku {count} maneh neng Crafting Bench.",
   "✅ You have enough. Press Start Building!": "✅ Wis cukup. Pencet \"Wiwiti Mbangun\"!",
   "🎉 Everything is built!": "🎉 Kabeh wis rampung!",
-  "👆 Pick a template first.": "👆 Pilih template dhisik."
+  "👆 Pick a template first.": "👆 Pilih template dhisik.",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "Wis kebangun separo, dadi diterusake ngisi sing kosong. Pengin gawe anyar? Pencet \"Reset Memori\" dhisik.",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ Kepasang Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ Pencet \"Wiwiti Mbangun\"! Kabeh sing mbok duwe langsung dipasang.",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 Golek Stakes utawa Barbed Wire dhisik.",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ Sisane ditolak game. Pindhah nggon liya sing isih ning area geni.",
+  "🔒 Lock": "🔒 Kunci",
+  "Keeps the preview where it is when Center Mode is Player.": "Preview-ne meneng ing panggonane yen \"Mode Tengah\" disetel \"Pemain\"."
 }

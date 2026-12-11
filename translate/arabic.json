@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 اشترِ {count} زيادة من Crafting Bench.",
   "✅ You have enough. Press Start Building!": "✅ عندك اللي يكفي. اضغط \"بدء البناء\"!",
   "🎉 Everything is built!": "🎉 كل شي انبنى!",
-  "👆 Pick a template first.": "👆 اختار قالب أول."
+  "👆 Pick a template first.": "👆 اختار قالب أول.",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "مبني جزء منه أصلًا، فنكمل الناقص. تبي واحد جديد؟ اضغط «مسح الذاكرة» أول.",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ انحط Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ اضغط «بدء البناء» وكل اللي عندك ينحط!",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 جيب لك Stakes أو Barbed Wire أول.",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ اللعبة ما قبلت الباقي. روح مكان ثاني داخل منطقة النار.",
+  "🔒 Lock": "🔒 قفل",
+  "Keeps the preview where it is when Center Mode is Player.": "يثبّت المعاينة مكانها لما يكون «مركز موديل» على «لاعب»."
 }

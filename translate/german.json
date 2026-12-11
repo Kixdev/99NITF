@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 Kauf noch {count} an der Crafting Bench.",
   "✅ You have enough. Press Start Building!": "✅ Du hast genug. Drück \"Beginn des Baus\"!",
   "🎉 Everything is built!": "🎉 Alles ist gebaut!",
-  "👆 Pick a template first.": "👆 Wähl zuerst eine Vorlage."
+  "👆 Pick a template first.": "👆 Wähl zuerst eine Vorlage.",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "Ein Teil steht schon, also kommt nur der Rest dazu. Willst du was Neues? Drück erst \"Speicher zurücksetzen\".",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ Gesetzt: Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ Drück \"Beginn des Baus\"! Alles, was du hast, wird gesetzt.",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 Hol dir erst Stakes oder Barbed Wire.",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ Den Rest lässt das Spiel nicht zu. Geh an eine andere Stelle im Feuerbereich.",
+  "🔒 Lock": "🔒 Sperren",
+  "Keeps the preview where it is when Center Mode is Player.": "Die Vorschau bleibt an Ort und Stelle, wenn \"Mittelmodus\" auf \"Spieler\" steht."
 }

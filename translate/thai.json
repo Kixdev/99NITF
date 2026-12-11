@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 ซื้อเพิ่มอีก {count} ชิ้นที่ Crafting Bench",
   "✅ You have enough. Press Start Building!": "✅ มีพอแล้ว กด \"เริ่มการสร้าง\" เลย!",
   "🎉 Everything is built!": "🎉 สร้างครบแล้ว!",
-  "👆 Pick a template first.": "👆 เลือกเทมเพลตก่อน"
+  "👆 Pick a template first.": "👆 เลือกเทมเพลตก่อน",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "สร้างไปแล้วบางส่วน เลยเติมส่วนที่ขาดให้ อยากสร้างอันใหม่ กด \"ตั้งค่าหน่วยความจําใหม่\" ก่อนนะ",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ วางแล้ว Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ กด \"เริ่มการสร้าง\" เลย! มีเท่าไหร่วางหมด",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 หา Stakes หรือ Barbed Wire มาก่อนนะ",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ ที่เหลือเกมไม่ยอมให้วาง ย้ายไปที่อื่นในเขตกองไฟ",
+  "🔒 Lock": "🔒 ล็อก",
+  "Keeps the preview where it is when Center Mode is Player.": "ให้พรีวิวอยู่กับที่ เมื่อ \"โหมดกลาง\" ตั้งเป็น \"ผู้เล่น\""
 }

@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 Mua thêm {count} cái ở Crafting Bench.",
   "✅ You have enough. Press Start Building!": "✅ Đủ rồi. Bấm \"Bắt đầu xây dựng\" thôi!",
   "🎉 Everything is built!": "🎉 Xây xong hết rồi!",
-  "👆 Pick a template first.": "👆 Chọn mẫu trước đã."
+  "👆 Pick a template first.": "👆 Chọn mẫu trước đã.",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "Đã xây được một phần rồi nên giờ lấp chỗ còn thiếu. Muốn xây cái mới? Bấm \"Đặt lại bộ nhớ\" trước nhé.",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ Đã đặt Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ Bấm \"Bắt đầu xây dựng\" đi! Có bao nhiêu đặt hết bấy nhiêu.",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 Kiếm Stakes hoặc Barbed Wire trước đã.",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ Phần còn lại game không cho đặt. Qua chỗ khác trong vùng lửa nhé.",
+  "🔒 Lock": "🔒 Khóa",
+  "Keeps the preview where it is when Center Mode is Player.": "Giữ bản xem trước đứng yên khi \"Chế độ giữa\" đặt là \"Người chơi\"."
 }

@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 Beli {count} lagi kat Crafting Bench.",
   "✅ You have enough. Press Start Building!": "✅ Dah cukup. Tekan \"Bangunan Mula\"!",
   "🎉 Everything is built!": "🎉 Semua dah siap!",
-  "👆 Pick a template first.": "👆 Pilih templat dulu."
+  "👆 Pick a template first.": "👆 Pilih templat dulu.",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "Dah siap sebahagian, jadi sambung isi yang kosong. Nak buat baru? Tekan \"Memori Teratur Ulang Andodo\" dulu.",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ Dah pasang Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ Tekan \"Bangunan Mula\"! Semua yang kau ada terus dipasang.",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 Cari Stakes atau Barbed Wire dulu.",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ Yang lain game tolak. Pindah tempat lain dalam kawasan api.",
+  "🔒 Lock": "🔒 Kunci",
+  "Keeps the preview where it is when Center Mode is Player.": "Preview kekal di tempatnya bila \"Pusat Mode\" diset ke \"Pemain\"."
 }

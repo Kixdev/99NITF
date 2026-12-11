@@ -3755,5 +3755,13 @@
   "🛒 Buy {count} more at the Crafting Bench.": "🛒 Купи ещё {count} в Crafting Bench.",
   "✅ You have enough. Press Start Building!": "✅ Хватает. Нажми «Начало строительства»!",
   "🎉 Everything is built!": "🎉 Всё построено!",
-  "👆 Pick a template first.": "👆 Сначала выбери шаблон."
+  "👆 Pick a template first.": "👆 Сначала выбери шаблон.",
+  "Already partly built: filling in the missing parts. For a new one, press Reset Memory first.": "Часть уже стоит, достраиваю недостающее. Хочешь новую? Сначала нажми «Сброс памяти».",
+  "🎒 Stakes: {stakes} | Barbed Wire: {wire}": "🎒 Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Placed Stakes: {stakes} | Barbed Wire: {wire}": "✅ Поставлено: Stakes: {stakes} | Barbed Wire: {wire}",
+  "✅ Press Start Building! Everything you have gets placed.": "✅ Жми «Начало строительства»! Поставится всё, что у тебя есть.",
+  "🛒 Get some Stakes or Barbed Wire first.": "🛒 Сначала раздобудь Stakes или Barbed Wire.",
+  "⚠️ The game refused the rest. Move to another spot inside the fire area.": "⚠️ Остальное игра не даёт поставить. Перейди на другое место в зоне костра.",
+  "🔒 Lock": "🔒 Закрепить",
+  "Keeps the preview where it is when Center Mode is Player.": "Предпросмотр стоит на месте, если «Режим центра» — «Игрок»."
 }
