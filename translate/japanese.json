@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "配信者向け：このメニューのプロフィールカードの名前だけ変えるよ。空欄なら自分の名前。",
   "Display name": "表示名",
   "Apply": "適用",
-  "Applies the name and refreshes the profile picture.": "名前を適用してプロフィール画像を更新するよ。"
+  "Applies the name and refreshes the profile picture.": "名前を適用してプロフィール画像を更新するよ。",
+  "Auto Save": "オートセーブ",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "設定を保存して、次に実行したとき元に戻すよ。Auto Restart at Day 99 は常に保存。"
 }

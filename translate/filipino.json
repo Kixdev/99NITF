@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "Visual para sa streamer: pangalan lang sa profile card ng menu na ito ang papalitan. Iwanang blangko para sarili mong pangalan.",
   "Display name": "Display name",
   "Apply": "I-apply",
-  "Applies the name and refreshes the profile picture.": "Ina-apply ang pangalan at nire-refresh ang profile picture."
+  "Applies the name and refreshes the profile picture.": "Ina-apply ang pangalan at nire-refresh ang profile picture.",
+  "Auto Save": "Auto Save",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Sine-save settings mo at ibabalik sa susunod na execute. Laging nagse-save ang Auto Restart at Day 99."
 }

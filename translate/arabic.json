@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "مظهر للستريمرز: يغيّر الاسم في بطاقة الملف بهذه القائمة بس. خلّه فاضي عشان يطلع اسمك.",
   "Display name": "اسم العرض",
   "Apply": "تطبيق",
-  "Applies the name and refreshes the profile picture.": "يطبّق الاسم ويحدّث صورة الملف."
+  "Applies the name and refreshes the profile picture.": "يطبّق الاسم ويحدّث صورة الملف.",
+  "Auto Save": "حفظ تلقائي",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "يحفظ إعداداتك ويرجعها في التشغيل الجاي. Auto Restart at Day 99 يحفظ دايمًا."
 }

@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "Visual kanggo streamer: mung ngganti jeneng ing kertu profil menu iki. Kosongke yen arep nganggo jenengmu dhewe.",
   "Display name": "Display name",
   "Apply": "Terapke",
-  "Applies the name and refreshes the profile picture.": "Masang jenenge sekalian refresh foto profil."
+  "Applies the name and refreshes the profile picture.": "Masang jenenge sekalian refresh foto profil.",
+  "Auto Save": "Simpen Otomatis",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Nyimpen setelanmu terus dibalèkké manèh pas execute sakbanjuré. Auto Restart at Day 99 mesthi nyimpen."
 }

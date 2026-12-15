@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "Visual pra streamer: muda só o nome no cartão de perfil deste menu. Deixa vazio pra mostrar seu próprio nome.",
   "Display name": "Nome de exibição",
   "Apply": "Aplicar",
-  "Applies the name and refreshes the profile picture.": "Aplica o nome e atualiza a foto do perfil."
+  "Applies the name and refreshes the profile picture.": "Aplica o nome e atualiza a foto do perfil.",
+  "Auto Save": "Salvar Auto",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Salva tuas configs e devolve tudo na próxima vez que executar. Auto Restart at Day 99 sempre salva."
 }

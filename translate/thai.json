@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "สำหรับสตรีมเมอร์: เปลี่ยนแค่ชื่อบนการ์ดโปรไฟล์ของเมนูนี้ ปล่อยว่างไว้เพื่อแสดงชื่อตัวเอง",
   "Display name": "ชื่อที่แสดง",
   "Apply": "ใช้",
-  "Applies the name and refreshes the profile picture.": "ใช้ชื่อนี้และรีเฟรชรูปโปรไฟล์"
+  "Applies the name and refreshes the profile picture.": "ใช้ชื่อนี้และรีเฟรชรูปโปรไฟล์",
+  "Auto Save": "เซฟอัตโนมัติ",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "เซฟการตั้งค่าไว้แล้วคืนให้ตอนรันครั้งหน้า Auto Restart at Day 99 เซฟเสมอ"
 }

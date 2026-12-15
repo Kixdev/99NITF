@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "主播用：只改这个菜单资料卡上的名字。留空就显示你自己的名字。",
   "Display name": "显示名称",
   "Apply": "应用",
-  "Applies the name and refreshes the profile picture.": "应用名字并刷新头像。"
+  "Applies the name and refreshes the profile picture.": "应用名字并刷新头像。",
+  "Auto Save": "自动保存",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "保存你的设置，下次执行时自动恢复。Auto Restart at Day 99 一直会保存。"
 }

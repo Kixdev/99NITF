@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "Hiển thị cho streamer: chỉ đổi tên trên thẻ hồ sơ của menu này. Để trống để hiện tên của bạn.",
   "Display name": "Tên hiển thị",
   "Apply": "Áp dụng",
-  "Applies the name and refreshes the profile picture.": "Áp dụng tên và làm mới ảnh hồ sơ."
+  "Applies the name and refreshes the profile picture.": "Áp dụng tên và làm mới ảnh hồ sơ.",
+  "Auto Save": "Tự Lưu",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Lưu cài đặt của bạn và trả lại khi chạy lần sau. Auto Restart at Day 99 luôn tự lưu."
 }

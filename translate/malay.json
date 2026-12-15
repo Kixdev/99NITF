@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "Visual untuk streamer: cuma tukar nama dekat kad profil menu ni. Biar kosong kalau nak guna nama sendiri.",
   "Display name": "Display name",
   "Apply": "Guna",
-  "Applies the name and refreshes the profile picture.": "Pasang nama dan segarkan gambar profil."
+  "Applies the name and refreshes the profile picture.": "Pasang nama dan segarkan gambar profil.",
+  "Auto Save": "Simpan Auto",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Simpan setting kau dan pulangkan balik masa execute lepas ni. Auto Restart at Day 99 sentiasa simpan."
 }

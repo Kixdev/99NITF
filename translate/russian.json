@@ -3855,5 +3855,7 @@
   "Streamer visual: changes the name on this menu's profile card only. Leave it empty to show your own name.": "Для стримеров: меняет только имя на карточке профиля в этом меню. Оставь пустым, чтобы показать своё имя.",
   "Display name": "Отображаемое имя",
   "Apply": "Применить",
-  "Applies the name and refreshes the profile picture.": "Применяет имя и обновляет фото профиля."
+  "Applies the name and refreshes the profile picture.": "Применяет имя и обновляет фото профиля.",
+  "Auto Save": "Автосохранение",
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Сохраняет твои настройки и возвращает их при следующем запуске. Auto Restart at Day 99 сохраняет всегда."
 }
