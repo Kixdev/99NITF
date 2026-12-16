@@ -3857,5 +3857,16 @@
   "Apply": "Terapkan",
   "Applies the name and refreshes the profile picture.": "Pasang namanya sekalian refresh foto profil.",
   "Auto Save": "Simpan Otomatis",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Nyimpen setinganmu terus dibalikin lagi pas execute berikutnya. Auto Restart at Day 99 selalu nyimpen."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Nyimpen setinganmu terus dibalikin lagi pas execute berikutnya. Auto Restart at Day 99 selalu nyimpen.",
+  "Not enough coins: Auto Collect Coin is now on.": "Koin kurang: Auto Collect Coin sekarang nyala.",
+  "Chop Status": "Status Tebang",
+  "Pick Missions": "Pilih Misi",
+  "Picked missions are done.": "Misi yang dipilih bakal dikerjain.",
+  "Only unpicked missions left": "Tinggal misi yang gak dipilih",
+  "Selected missions will run. Unselected missions are skipped.": "Misi yang dipilih bakal dijalanin. Yang gak dipilih bakal dilewatin.",
+  "Hide Far Mobs": "Sembunyiin Mob Jauh",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Mob di luar radius disembunyiin dan animasinya dijeda. Bakal muncul lagi pas udah deket. Default: OFF.",
+  "Hide Mobs Radius": "Radius Sembunyiin Mob",
+  "Mobs farther than this many studs are hidden.": "Mob yang lebih jauh dari jumlah studs ini bakal disembunyiin.",
+  "🛍️ Open Christmas Shop": "🛍️ Buka Toko Natal"
 }

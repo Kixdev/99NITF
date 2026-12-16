@@ -3857,5 +3857,16 @@
   "Apply": "套用",
   "Applies the name and refreshes the profile picture.": "套用個名同刷新頭像。",
   "Auto Save": "自動儲存",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "幫你儲存設定，下次 execute 嘅時候自動還原。Auto Restart at Day 99 一定會儲存。"
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "幫你儲存設定，下次 execute 嘅時候自動還原。Auto Restart at Day 99 一定會儲存。",
+  "Not enough coins: Auto Collect Coin is now on.": "金幣唔夠：Auto Collect Coin 已經開咗。",
+  "Chop Status": "斬樹狀態",
+  "Pick Missions": "揀任務",
+  "Picked missions are done.": "揀咗嘅任務會做。",
+  "Only unpicked missions left": "淨低冇揀嘅任務",
+  "Selected missions will run. Unselected missions are skipped.": "揀咗嘅任務會做，冇揀嘅會跳過。",
+  "Hide Far Mobs": "收埋遠處嘅怪",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "收埋範圍外嘅怪同暫停佢哋嘅動畫，行近咗就會再出現。預設：關。",
+  "Hide Mobs Radius": "收怪範圍",
+  "Mobs farther than this many studs are hidden.": "比呢個 studs 數更遠嘅怪會收埋。",
+  "🛍️ Open Christmas Shop": "🛍️ 打開聖誕商店"
 }

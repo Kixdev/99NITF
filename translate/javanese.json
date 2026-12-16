@@ -3857,5 +3857,16 @@
   "Apply": "Terapke",
   "Applies the name and refreshes the profile picture.": "Masang jenenge sekalian refresh foto profil.",
   "Auto Save": "Simpen Otomatis",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Nyimpen setelanmu terus dibalèkké manèh pas execute sakbanjuré. Auto Restart at Day 99 mesthi nyimpen."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Nyimpen setelanmu terus dibalèkké manèh pas execute sakbanjuré. Auto Restart at Day 99 mesthi nyimpen.",
+  "Not enough coins: Auto Collect Coin is now on.": "Koin kurang: Auto Collect Coin saiki urip.",
+  "Chop Status": "Status Negor",
+  "Pick Missions": "Pilih Misi",
+  "Picked missions are done.": "Misi sing dipilih bakal digarap.",
+  "Only unpicked missions left": "Kari misi sing ora dipilih",
+  "Selected missions will run. Unselected missions are skipped.": "Misi sing dipilih bakal digarap. Sing ora dipilih diliwati.",
+  "Hide Far Mobs": "Delikke Mob Adoh",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Mob ing njaba radius didelikke lan animasine dilerenke. Bakal katon maneh yen wis cedhak. Default: OFF.",
+  "Hide Mobs Radius": "Radius Delikke Mob",
+  "Mobs farther than this many studs are hidden.": "Mob sing luwih adoh saka jumlah studs iki bakal didelikke.",
+  "🛍️ Open Christmas Shop": "🛍️ Bukak Toko Natal"
 }

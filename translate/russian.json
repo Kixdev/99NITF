@@ -3857,5 +3857,16 @@
   "Apply": "Применить",
   "Applies the name and refreshes the profile picture.": "Применяет имя и обновляет фото профиля.",
   "Auto Save": "Автосохранение",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Сохраняет твои настройки и возвращает их при следующем запуске. Auto Restart at Day 99 сохраняет всегда."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Сохраняет твои настройки и возвращает их при следующем запуске. Auto Restart at Day 99 сохраняет всегда.",
+  "Not enough coins: Auto Collect Coin is now on.": "Не хватает монет: Auto Collect Coin включён.",
+  "Chop Status": "Статус рубки",
+  "Pick Missions": "Выбор миссий",
+  "Picked missions are done.": "Выбранные миссии выполняются.",
+  "Only unpicked missions left": "Остались только невыбранные миссии",
+  "Selected missions will run. Unselected missions are skipped.": "Выбранные миссии выполняются. Невыбранные пропускаются.",
+  "Hide Far Mobs": "Скрыть дальних мобов",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Скрывает мобов за радиусом и ставит их анимации на паузу. Они появятся снова, когда подойдут ближе. По умолчанию: ВЫКЛ.",
+  "Hide Mobs Radius": "Радиус скрытия мобов",
+  "Mobs farther than this many studs are hidden.": "Мобы дальше этого числа studs скрываются.",
+  "🛍️ Open Christmas Shop": "🛍️ Открыть рождественский магазин"
 }

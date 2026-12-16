@@ -3857,5 +3857,16 @@
   "Apply": "Áp dụng",
   "Applies the name and refreshes the profile picture.": "Áp dụng tên và làm mới ảnh hồ sơ.",
   "Auto Save": "Tự Lưu",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Lưu cài đặt của bạn và trả lại khi chạy lần sau. Auto Restart at Day 99 luôn tự lưu."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Lưu cài đặt của bạn và trả lại khi chạy lần sau. Auto Restart at Day 99 luôn tự lưu.",
+  "Not enough coins: Auto Collect Coin is now on.": "Không đủ xu: Auto Collect Coin đã bật.",
+  "Chop Status": "Trạng thái chặt cây",
+  "Pick Missions": "Chọn Nhiệm Vụ",
+  "Picked missions are done.": "Nhiệm vụ được chọn sẽ làm.",
+  "Only unpicked missions left": "Chỉ còn nhiệm vụ không chọn",
+  "Selected missions will run. Unselected missions are skipped.": "Nhiệm vụ được chọn sẽ làm. Nhiệm vụ không chọn sẽ bỏ qua.",
+  "Hide Far Mobs": "Ẩn Quái Ở Xa",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Ẩn quái ngoài bán kính và dừng hoạt ảnh của chúng. Lại gần thì hiện lại. Mặc định: TẮT.",
+  "Hide Mobs Radius": "Bán Kính Ẩn Quái",
+  "Mobs farther than this many studs are hidden.": "Quái xa hơn số studs này sẽ bị ẩn.",
+  "🛍️ Open Christmas Shop": "🛍️ Mở cửa hàng Giáng Sinh"
 }

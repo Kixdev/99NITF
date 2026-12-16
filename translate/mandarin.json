@@ -3857,5 +3857,16 @@
   "Apply": "应用",
   "Applies the name and refreshes the profile picture.": "应用名字并刷新头像。",
   "Auto Save": "自动保存",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "保存你的设置，下次执行时自动恢复。Auto Restart at Day 99 一直会保存。"
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "保存你的设置，下次执行时自动恢复。Auto Restart at Day 99 一直会保存。",
+  "Not enough coins: Auto Collect Coin is now on.": "金币不够：Auto Collect Coin 已开启。",
+  "Chop Status": "砍树状态",
+  "Pick Missions": "选择任务",
+  "Picked missions are done.": "选中的任务会去做。",
+  "Only unpicked missions left": "只剩没选的任务了",
+  "Selected missions will run. Unselected missions are skipped.": "选中的任务会去做，没选的会跳过。",
+  "Hide Far Mobs": "隐藏远处的怪",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "隐藏范围外的怪并暂停它们的动画，靠近了会重新出现。默认：关。",
+  "Hide Mobs Radius": "隐藏怪物范围",
+  "Mobs farther than this many studs are hidden.": "比这个 studs 数更远的怪会被隐藏。",
+  "🛍️ Open Christmas Shop": "🛍️ 打开圣诞商店"
 }

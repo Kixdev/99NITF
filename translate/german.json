@@ -3857,5 +3857,16 @@
   "Apply": "Übernehmen",
   "Applies the name and refreshes the profile picture.": "Übernimmt den Namen und aktualisiert das Profilbild.",
   "Auto Save": "Auto-Speichern",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Speichert deine Settings und lädt sie beim nächsten Execute wieder. Auto Restart at Day 99 speichert immer."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Speichert deine Settings und lädt sie beim nächsten Execute wieder. Auto Restart at Day 99 speichert immer.",
+  "Not enough coins: Auto Collect Coin is now on.": "Nicht genug Coins: Auto Collect Coin ist jetzt an.",
+  "Chop Status": "Hack-Status",
+  "Pick Missions": "Missionen wählen",
+  "Picked missions are done.": "Ausgewählte Missionen werden gemacht.",
+  "Only unpicked missions left": "Nur noch nicht gewählte Missionen übrig",
+  "Selected missions will run. Unselected missions are skipped.": "Ausgewählte Missionen werden gemacht. Nicht ausgewählte werden übersprungen.",
+  "Hide Far Mobs": "Ferne Mobs verstecken",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Versteckt Mobs außerhalb des Radius und pausiert ihre Animationen. Sie tauchen wieder auf, wenn sie nah kommen. Standard: AUS.",
+  "Hide Mobs Radius": "Radius zum Verstecken",
+  "Mobs farther than this many studs are hidden.": "Mobs, die weiter weg sind als so viele Studs, werden versteckt.",
+  "🛍️ Open Christmas Shop": "🛍️ Weihnachtsladen öffnen"
 }

@@ -3857,5 +3857,16 @@
   "Apply": "تطبيق",
   "Applies the name and refreshes the profile picture.": "يطبّق الاسم ويحدّث صورة الملف.",
   "Auto Save": "حفظ تلقائي",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "يحفظ إعداداتك ويرجعها في التشغيل الجاي. Auto Restart at Day 99 يحفظ دايمًا."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "يحفظ إعداداتك ويرجعها في التشغيل الجاي. Auto Restart at Day 99 يحفظ دايمًا.",
+  "Not enough coins: Auto Collect Coin is now on.": "العملات ما تكفي: Auto Collect Coin اشتغل الحين.",
+  "Chop Status": "حالة التقطيع",
+  "Pick Missions": "اختار المهمات",
+  "Picked missions are done.": "المهمات اللي تختارها تنعمل.",
+  "Only unpicked missions left": "ما بقى إلا مهمات مو مختارة",
+  "Selected missions will run. Unselected missions are skipped.": "المهمات اللي تختارها راح تنعمل. اللي ما تختارها يتم تخطيها.",
+  "Hide Far Mobs": "إخفاء الوحوش البعيدة",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "يخفي الوحوش اللي برا النطاق ويوقف حركتها. ترجع تبان لما تقرب. الافتراضي: مطفي.",
+  "Hide Mobs Radius": "نطاق إخفاء الوحوش",
+  "Mobs farther than this many studs are hidden.": "الوحوش اللي أبعد من هالعدد من الـ studs تنخفى.",
+  "🛍️ Open Christmas Shop": "🛍️ افتح متجر الكريسمس"
 }

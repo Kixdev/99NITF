@@ -3857,5 +3857,16 @@
   "Apply": "適用",
   "Applies the name and refreshes the profile picture.": "名前を適用してプロフィール画像を更新するよ。",
   "Auto Save": "オートセーブ",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "設定を保存して、次に実行したとき元に戻すよ。Auto Restart at Day 99 は常に保存。"
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "設定を保存して、次に実行したとき元に戻すよ。Auto Restart at Day 99 は常に保存。",
+  "Not enough coins: Auto Collect Coin is now on.": "コインが足りない：Auto Collect Coin をオンにしたよ。",
+  "Chop Status": "伐採ステータス",
+  "Pick Missions": "ミッション選択",
+  "Picked missions are done.": "選んだミッションをやるよ。",
+  "Only unpicked missions left": "選んでないミッションだけ残ってる",
+  "Selected missions will run. Unselected missions are skipped.": "選んだミッションはやるよ。選んでないのはスキップ。",
+  "Hide Far Mobs": "遠くのMobを隠す",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "範囲外のMobを隠してアニメも止めるよ。近づいたらまた表示される。デフォルト：OFF。",
+  "Hide Mobs Radius": "Mobを隠す範囲",
+  "Mobs farther than this many studs are hidden.": "このstuds数より遠いMobは隠れるよ。",
+  "🛍️ Open Christmas Shop": "🛍️ クリスマスショップを開く"
 }

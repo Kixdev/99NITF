@@ -3857,5 +3857,16 @@
   "Apply": "Guna",
   "Applies the name and refreshes the profile picture.": "Pasang nama dan segarkan gambar profil.",
   "Auto Save": "Simpan Auto",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Simpan setting kau dan pulangkan balik masa execute lepas ni. Auto Restart at Day 99 sentiasa simpan."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Simpan setting kau dan pulangkan balik masa execute lepas ni. Auto Restart at Day 99 sentiasa simpan.",
+  "Not enough coins: Auto Collect Coin is now on.": "Coin tak cukup: Auto Collect Coin dah on.",
+  "Chop Status": "Status Tebang",
+  "Pick Missions": "Pilih Misi",
+  "Picked missions are done.": "Misi yang dipilih akan dibuat.",
+  "Only unpicked missions left": "Tinggal misi yang tak dipilih",
+  "Selected missions will run. Unselected missions are skipped.": "Misi yang dipilih akan dibuat. Yang tak dipilih akan dilangkau.",
+  "Hide Far Mobs": "Sorok Mob Jauh",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Sorok mob di luar radius dan hentikan animasi diorang. Akan muncul balik bila dah dekat. Default: OFF.",
+  "Hide Mobs Radius": "Radius Sorok Mob",
+  "Mobs farther than this many studs are hidden.": "Mob yang lebih jauh dari jumlah studs ni akan disorok.",
+  "🛍️ Open Christmas Shop": "🛍️ Buka Kedai Krismas"
 }

@@ -3857,5 +3857,16 @@
   "Apply": "Aplicar",
   "Applies the name and refreshes the profile picture.": "Aplica el nombre y actualiza la foto de perfil.",
   "Auto Save": "Autoguardado",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Guarda tus ajustes y los devuelve la próxima vez que ejecutes. Auto Restart at Day 99 siempre guarda."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Guarda tus ajustes y los devuelve la próxima vez que ejecutes. Auto Restart at Day 99 siempre guarda.",
+  "Not enough coins: Auto Collect Coin is now on.": "No hay monedas suficientes: Auto Collect Coin está activado.",
+  "Chop Status": "Estado de Tala",
+  "Pick Missions": "Elegir Misiones",
+  "Picked missions are done.": "Las misiones marcadas se hacen.",
+  "Only unpicked missions left": "Solo quedan misiones sin marcar",
+  "Selected missions will run. Unselected missions are skipped.": "Las misiones marcadas se hacen. Las no marcadas se saltan.",
+  "Hide Far Mobs": "Ocultar Mobs Lejanos",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Oculta los mobs fuera del radio y pausa sus animaciones. Vuelven a verse cuando se acercan. Por defecto: OFF.",
+  "Hide Mobs Radius": "Radio para Ocultar Mobs",
+  "Mobs farther than this many studs are hidden.": "Los mobs más lejos de estos studs se ocultan.",
+  "🛍️ Open Christmas Shop": "🛍️ Abrir Tienda de Navidad"
 }

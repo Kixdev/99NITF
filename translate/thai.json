@@ -3857,5 +3857,16 @@
   "Apply": "ใช้",
   "Applies the name and refreshes the profile picture.": "ใช้ชื่อนี้และรีเฟรชรูปโปรไฟล์",
   "Auto Save": "เซฟอัตโนมัติ",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "เซฟการตั้งค่าไว้แล้วคืนให้ตอนรันครั้งหน้า Auto Restart at Day 99 เซฟเสมอ"
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "เซฟการตั้งค่าไว้แล้วคืนให้ตอนรันครั้งหน้า Auto Restart at Day 99 เซฟเสมอ",
+  "Not enough coins: Auto Collect Coin is now on.": "เหรียญไม่พอ: เปิด Auto Collect Coin ให้แล้ว",
+  "Chop Status": "สถานะการตัดไม้",
+  "Pick Missions": "เลือกภารกิจ",
+  "Picked missions are done.": "ภารกิจที่เลือกจะทำให้เลย",
+  "Only unpicked missions left": "เหลือแต่ภารกิจที่ไม่ได้เลือก",
+  "Selected missions will run. Unselected missions are skipped.": "ภารกิจที่เลือกจะทำ ส่วนที่ไม่ได้เลือกจะข้ามไป",
+  "Hide Far Mobs": "ซ่อนมอนที่อยู่ไกล",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "ซ่อนมอนที่อยู่นอกรัศมีและหยุดแอนิเมชันไว้ พอเข้ามาใกล้จะโผล่มาอีก ค่าเริ่มต้น: ปิด",
+  "Hide Mobs Radius": "รัศมีซ่อนมอน",
+  "Mobs farther than this many studs are hidden.": "มอนที่ไกลกว่าจำนวน studs นี้จะถูกซ่อน",
+  "🛍️ Open Christmas Shop": "🛍️ เปิดร้านคริสต์มาส"
 }

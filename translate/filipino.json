@@ -3857,5 +3857,16 @@
   "Apply": "I-apply",
   "Applies the name and refreshes the profile picture.": "Ina-apply ang pangalan at nire-refresh ang profile picture.",
   "Auto Save": "Auto Save",
-  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Sine-save settings mo at ibabalik sa susunod na execute. Laging nagse-save ang Auto Restart at Day 99."
+  "Saves your settings and puts them back the next time you execute. Auto Restart at Day 99 always saves.": "Sine-save settings mo at ibabalik sa susunod na execute. Laging nagse-save ang Auto Restart at Day 99.",
+  "Not enough coins: Auto Collect Coin is now on.": "Kulang ang coins: naka-on na ang Auto Collect Coin.",
+  "Chop Status": "Status ng Pagputol",
+  "Pick Missions": "Piliin ang Missions",
+  "Picked missions are done.": "Gagawin ang mga napiling mission.",
+  "Only unpicked missions left": "Puro hindi napiling mission na lang",
+  "Selected missions will run. Unselected missions are skipped.": "Gagawin ang mga napiling mission. Lalaktawan ang hindi napili.",
+  "Hide Far Mobs": "Itago ang Malalayong Mob",
+  "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Tinatago ang mga mob sa labas ng radius at hinihinto ang animation nila. Lalabas ulit pag lumapit. Default: OFF.",
+  "Hide Mobs Radius": "Radius ng Pagtago ng Mob",
+  "Mobs farther than this many studs are hidden.": "Itatago ang mga mob na mas malayo sa ganitong dami ng studs.",
+  "🛍️ Open Christmas Shop": "🛍️ Buksan ang Christmas Shop"
 }
