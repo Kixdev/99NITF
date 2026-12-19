@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Скрывает мобов за радиусом и ставит их анимации на паузу. Они появятся снова, когда подойдут ближе. По умолчанию: ВЫКЛ.",
   "Hide Mobs Radius": "Радиус скрытия мобов",
   "Mobs farther than this many studs are hidden.": "Мобы дальше этого числа studs скрываются.",
-  "🛍️ Open Christmas Shop": "🛍️ Открыть рождественский магазин"
+  "🛍️ Open Christmas Shop": "🛍️ Открыть рождественский магазин",
+  "Owner Kill Target": "Цель убийства (владелец)",
+  "All kills every player except other admins.": "All убивает всех игроков, кроме других админов.",
+  "Owner Kill Player": "Убить игрока (владелец)",
+  "No players to kill right now.": "Сейчас некого убивать.",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "Показываются только пользователи KIXDEV. All убивает всех пользователей KIXDEV, кроме других админов.",
+  "No KIXDEV users to kill right now.": "Сейчас нет пользователей KIXDEV для убийства.",
+  "KIXDEV Owner trolled you": "Владелец KIXDEV тебя затроллил",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "Просто шутка, без обид. Скоро вернёшься!",
+  "Troll sent 🗿": "Тролль отправлен 🗿",
+  "Could not send the troll: no character yet.": "Не удалось отправить тролля: ещё нет персонажа.",
+  "Follow for More Information": "Подпишись, чтобы узнать больше"
 }

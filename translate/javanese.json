@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Mob ing njaba radius didelikke lan animasine dilerenke. Bakal katon maneh yen wis cedhak. Default: OFF.",
   "Hide Mobs Radius": "Radius Delikke Mob",
   "Mobs farther than this many studs are hidden.": "Mob sing luwih adoh saka jumlah studs iki bakal didelikke.",
-  "🛍️ Open Christmas Shop": "🛍️ Bukak Toko Natal"
+  "🛍️ Open Christmas Shop": "🛍️ Bukak Toko Natal",
+  "Owner Kill Target": "Target Kill Owner",
+  "All kills every player except other admins.": "All bakal kill kabeh player kajaba admin liyane.",
+  "Owner Kill Player": "Kill Player (Owner)",
+  "No players to kill right now.": "Saiki ora ana player sing iso di-kill.",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "Mung user KIXDEV sing katon. All bakal kill kabeh user KIXDEV kajaba admin liyane.",
+  "No KIXDEV users to kill right now.": "Saiki ora ana user KIXDEV sing iso di-kill.",
+  "KIXDEV Owner trolled you": "Owner KIXDEV nge-troll kowe",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "Mung guyon, ojo baper. Sedhela engkas bali kok!",
+  "Troll sent 🗿": "Troll kekirim 🗿",
+  "Could not send the troll: no character yet.": "Troll gagal dikirim: karakter durung ana.",
+  "Follow for More Information": "Follow yo ben ngerti info liyane"
 }

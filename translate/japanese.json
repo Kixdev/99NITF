@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "範囲外のMobを隠してアニメも止めるよ。近づいたらまた表示される。デフォルト：OFF。",
   "Hide Mobs Radius": "Mobを隠す範囲",
   "Mobs farther than this many studs are hidden.": "このstuds数より遠いMobは隠れるよ。",
-  "🛍️ Open Christmas Shop": "🛍️ クリスマスショップを開く"
+  "🛍️ Open Christmas Shop": "🛍️ クリスマスショップを開く",
+  "Owner Kill Target": "オーナーKillの対象",
+  "All kills every player except other admins.": "Allは他の管理者以外の全プレイヤーをKillするよ。",
+  "Owner Kill Player": "オーナーKill",
+  "No players to kill right now.": "今Killできるプレイヤーはいないよ。",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "KIXDEVユーザーだけ表示されるよ。Allは他の管理者以外のKIXDEVユーザー全員をKillするよ。",
+  "No KIXDEV users to kill right now.": "今KillできるKIXDEVユーザーはいないよ。",
+  "KIXDEV Owner trolled you": "KIXDEVオーナーにトロールされたよ",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "ただのお遊びだから気にしないで。すぐ戻れるよ！",
+  "Troll sent 🗿": "トロール送信 🗿",
+  "Could not send the troll: no character yet.": "トロールを送れなかったよ：キャラがまだいない。",
+  "Follow for More Information": "フォローして最新情報をチェック"
 }

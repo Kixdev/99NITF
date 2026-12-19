@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Tinatago ang mga mob sa labas ng radius at hinihinto ang animation nila. Lalabas ulit pag lumapit. Default: OFF.",
   "Hide Mobs Radius": "Radius ng Pagtago ng Mob",
   "Mobs farther than this many studs are hidden.": "Itatago ang mga mob na mas malayo sa ganitong dami ng studs.",
-  "🛍️ Open Christmas Shop": "🛍️ Buksan ang Christmas Shop"
+  "🛍️ Open Christmas Shop": "🛍️ Buksan ang Christmas Shop",
+  "Owner Kill Target": "Target ng Owner Kill",
+  "All kills every player except other admins.": "All = papatayin lahat ng player maliban sa ibang admin.",
+  "Owner Kill Player": "Owner Kill Player",
+  "No players to kill right now.": "Walang player na mapapatay ngayon.",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "KIXDEV users lang ang nakalista. All = papatayin lahat ng KIXDEV user maliban sa ibang admin.",
+  "No KIXDEV users to kill right now.": "Walang KIXDEV user na mapapatay ngayon.",
+  "KIXDEV Owner trolled you": "Tinrol ka ng KIXDEV Owner",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "Biro lang, walang personalan. Babalik ka rin agad!",
+  "Troll sent 🗿": "Naipadala ang troll 🗿",
+  "Could not send the troll: no character yet.": "Hindi naipadala ang troll: wala pang character.",
+  "Follow for More Information": "I-follow mo para sa iba pang info"
 }

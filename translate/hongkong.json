@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "收埋範圍外嘅怪同暫停佢哋嘅動畫，行近咗就會再出現。預設：關。",
   "Hide Mobs Radius": "收怪範圍",
   "Mobs farther than this many studs are hidden.": "比呢個 studs 數更遠嘅怪會收埋。",
-  "🛍️ Open Christmas Shop": "🛍️ 打開聖誕商店"
+  "🛍️ Open Christmas Shop": "🛍️ 打開聖誕商店",
+  "Owner Kill Target": "Owner 殺人目標",
+  "All kills every player except other admins.": "All 會殺晒所有玩家，其他管理員除外。",
+  "Owner Kill Player": "Owner 殺玩家",
+  "No players to kill right now.": "而家冇玩家可以殺。",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "只會列出 KIXDEV 用戶。All 會殺晒所有 KIXDEV 用戶，其他管理員除外。",
+  "No KIXDEV users to kill right now.": "而家冇 KIXDEV 用戶可以殺。",
+  "KIXDEV Owner trolled you": "KIXDEV Owner 玩咗你一鑊",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "玩吓啫，唔好嬲。一陣就返嚟！",
+  "Troll sent 🗿": "已送出整蠱 🗿",
+  "Could not send the troll: no character yet.": "送唔到整蠱：未有角色。",
+  "Follow for More Information": "Follow 我睇多啲資訊"
 }

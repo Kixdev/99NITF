@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Sorok mob di luar radius dan hentikan animasi diorang. Akan muncul balik bila dah dekat. Default: OFF.",
   "Hide Mobs Radius": "Radius Sorok Mob",
   "Mobs farther than this many studs are hidden.": "Mob yang lebih jauh dari jumlah studs ni akan disorok.",
-  "🛍️ Open Christmas Shop": "🛍️ Buka Kedai Krismas"
+  "🛍️ Open Christmas Shop": "🛍️ Buka Kedai Krismas",
+  "Owner Kill Target": "Sasaran Kill Owner",
+  "All kills every player except other admins.": "All akan kill semua player kecuali admin lain.",
+  "Owner Kill Player": "Kill Player (Owner)",
+  "No players to kill right now.": "Takde player nak kill sekarang.",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "Hanya user KIXDEV yang disenaraikan. All akan kill semua user KIXDEV kecuali admin lain.",
+  "No KIXDEV users to kill right now.": "Takde user KIXDEV nak kill sekarang.",
+  "KIXDEV Owner trolled you": "Owner KIXDEV troll kau",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "Saja suka-suka, jangan ambil hati. Kejap lagi kau balik!",
+  "Troll sent 🗿": "Troll dihantar 🗿",
+  "Could not send the troll: no character yet.": "Tak dapat hantar troll: belum ada karakter.",
+  "Follow for More Information": "Follow untuk info lanjut"
 }

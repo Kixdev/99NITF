@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "Oculta los mobs fuera del radio y pausa sus animaciones. Vuelven a verse cuando se acercan. Por defecto: OFF.",
   "Hide Mobs Radius": "Radio para Ocultar Mobs",
   "Mobs farther than this many studs are hidden.": "Los mobs más lejos de estos studs se ocultan.",
-  "🛍️ Open Christmas Shop": "🛍️ Abrir Tienda de Navidad"
+  "🛍️ Open Christmas Shop": "🛍️ Abrir Tienda de Navidad",
+  "Owner Kill Target": "Objetivo del Kill (Dueño)",
+  "All kills every player except other admins.": "All mata a todos los jugadores menos a otros admins.",
+  "Owner Kill Player": "Kill Player (Dueño)",
+  "No players to kill right now.": "No hay jugadores para matar ahora.",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "Solo salen usuarios de KIXDEV. All mata a todos los usuarios de KIXDEV menos a otros admins.",
+  "No KIXDEV users to kill right now.": "No hay usuarios de KIXDEV para matar ahora.",
+  "KIXDEV Owner trolled you": "El dueño de KIXDEV te ha troleado",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "Es solo por diversión, sin rencores. ¡Vuelves enseguida!",
+  "Troll sent 🗿": "Troll enviado 🗿",
+  "Could not send the troll: no character yet.": "No se pudo enviar el troll: aún no hay personaje.",
+  "Follow for More Information": "Sígueme para más info"
 }

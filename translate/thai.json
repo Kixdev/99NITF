@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "ซ่อนมอนที่อยู่นอกรัศมีและหยุดแอนิเมชันไว้ พอเข้ามาใกล้จะโผล่มาอีก ค่าเริ่มต้น: ปิด",
   "Hide Mobs Radius": "รัศมีซ่อนมอน",
   "Mobs farther than this many studs are hidden.": "มอนที่ไกลกว่าจำนวน studs นี้จะถูกซ่อน",
-  "🛍️ Open Christmas Shop": "🛍️ เปิดร้านคริสต์มาส"
+  "🛍️ Open Christmas Shop": "🛍️ เปิดร้านคริสต์มาส",
+  "Owner Kill Target": "เป้าหมาย Kill ของเจ้าของ",
+  "All kills every player except other admins.": "All จะฆ่าผู้เล่นทุกคนยกเว้นแอดมินคนอื่น",
+  "Owner Kill Player": "Kill ผู้เล่น (เจ้าของ)",
+  "No players to kill right now.": "ตอนนี้ไม่มีผู้เล่นให้ฆ่า",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "แสดงเฉพาะผู้ใช้ KIXDEV เท่านั้น All จะฆ่าผู้ใช้ KIXDEV ทุกคนยกเว้นแอดมินคนอื่น",
+  "No KIXDEV users to kill right now.": "ตอนนี้ไม่มีผู้ใช้ KIXDEV ให้ฆ่า",
+  "KIXDEV Owner trolled you": "เจ้าของ KIXDEV แกล้งคุณ",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "แค่ขำๆ อย่าคิดมากนะ เดี๋ยวก็กลับมาแล้ว!",
+  "Troll sent 🗿": "ส่งการแกล้งแล้ว 🗿",
+  "Could not send the troll: no character yet.": "ส่งการแกล้งไม่ได้: ยังไม่มีตัวละคร",
+  "Follow for More Information": "ฟอลไว้ จะได้ไม่พลาดข่าวสาร"
 }

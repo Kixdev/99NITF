@@ -3868,5 +3868,16 @@
   "Hides mobs outside the radius and pauses their animations. They show again when they come close. Default: OFF.": "يخفي الوحوش اللي برا النطاق ويوقف حركتها. ترجع تبان لما تقرب. الافتراضي: مطفي.",
   "Hide Mobs Radius": "نطاق إخفاء الوحوش",
   "Mobs farther than this many studs are hidden.": "الوحوش اللي أبعد من هالعدد من الـ studs تنخفى.",
-  "🛍️ Open Christmas Shop": "🛍️ افتح متجر الكريسمس"
+  "🛍️ Open Christmas Shop": "🛍️ افتح متجر الكريسمس",
+  "Owner Kill Target": "هدف قتل المالك",
+  "All kills every player except other admins.": "All يقتل كل اللاعبين ما عدا الأدمن الثانيين.",
+  "Owner Kill Player": "قتل لاعب (للمالك)",
+  "No players to kill right now.": "ما في لاعبين تقتلهم الحين.",
+  "Only KIXDEV users are listed. All kills every KIXDEV user except other admins.": "يظهر بس مستخدمين KIXDEV. All يقتل كل مستخدمي KIXDEV ما عدا الأدمن الثانيين.",
+  "No KIXDEV users to kill right now.": "ما في مستخدمين KIXDEV تقتلهم الحين.",
+  "KIXDEV Owner trolled you": "مالك KIXDEV سوّى فيك مقلب",
+  "Just for fun, no hard feelings. You'll be back in a moment!": "بس للضحك، لا تزعل. بترجع بعد شوي!",
+  "Troll sent 🗿": "تم إرسال المقلب 🗿",
+  "Could not send the troll: no character yet.": "ما قدرنا نرسل المقلب: ما عندك شخصية للحين.",
+  "Follow for More Information": "تابعنا عشان تعرف أكثر"
 }
