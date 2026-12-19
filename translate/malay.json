@@ -3879,5 +3879,8 @@
   "Just for fun, no hard feelings. You'll be back in a moment!": "Saja suka-suka, jangan ambil hati. Kejap lagi kau balik!",
   "Troll sent 🗿": "Troll dihantar 🗿",
   "Could not send the troll: no character yet.": "Tak dapat hantar troll: belum ada karakter.",
-  "Follow for More Information": "Follow untuk info lanjut"
+  "Follow for More Information": "Follow untuk info lanjut",
+  "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Pilih nak susun berapa lapis jadi menara. Game cuma boleh bina sampai lebih kurang 19 stud atas tanah, jadi jarak antara lapis dirapatkan bila perlu.",
+  "Speed of map reveal flight.": "Kelajuan terbang masa reveal map.",
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Bawa mayat yang belum terbakar ke unggun api di map tanpa Volcano. Di map Volcano, mayat sentiasa dibawa ke Volcano."
 }

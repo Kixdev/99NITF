@@ -3879,5 +3879,8 @@
   "Just for fun, no hard feelings. You'll be back in a moment!": "Biro lang, walang personalan. Babalik ka rin agad!",
   "Troll sent 🗿": "Naipadala ang troll 🗿",
   "Could not send the troll: no character yet.": "Hindi naipadala ang troll: wala pang character.",
-  "Follow for More Information": "I-follow mo para sa iba pang info"
+  "Follow for More Information": "I-follow mo para sa iba pang info",
+  "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Piliin kung ilang layer ang isasalansan sa tower. Hanggang mga 19 studs lang sa taas ng lupa ang kaya ng game, kaya maglalapit ang mga layer kapag kailangan.",
+  "Speed of map reveal flight.": "Bilis ng lipad habang nire-reveal ang mapa.",
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Inihuhulog ang mga bangkay na di pa nasusunog sa campfire sa mga mapang walang Volcano. Sa Volcano map, laging sa Volcano sila dinadala."
 }

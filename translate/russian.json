@@ -3879,5 +3879,8 @@
   "Just for fun, no hard feelings. You'll be back in a moment!": "Просто шутка, без обид. Скоро вернёшься!",
   "Troll sent 🗿": "Тролль отправлен 🗿",
   "Could not send the troll: no character yet.": "Не удалось отправить тролля: ещё нет персонажа.",
-  "Follow for More Information": "Подпишись, чтобы узнать больше"
+  "Follow for More Information": "Подпишись, чтобы узнать больше",
+  "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Выбери, сколько слоёв сложить в башню. Игра строит только примерно до 19 стадов над землёй, поэтому слои при необходимости сдвигаются ближе.",
+  "Speed of map reveal flight.": "Скорость полёта при открытии карты.",
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "На картах без вулкана бросает несгоревшие трупы в костёр. На карте с вулканом они всегда идут в вулкан."
 }

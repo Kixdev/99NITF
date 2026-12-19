@@ -3879,5 +3879,8 @@
   "Just for fun, no hard feelings. You'll be back in a moment!": "بس للضحك، لا تزعل. بترجع بعد شوي!",
   "Troll sent 🗿": "تم إرسال المقلب 🗿",
   "Could not send the troll: no character yet.": "ما قدرنا نرسل المقلب: ما عندك شخصية للحين.",
-  "Follow for More Information": "تابعنا عشان تعرف أكثر"
+  "Follow for More Information": "تابعنا عشان تعرف أكثر",
+  "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "اختار كم طبقة تكدّسها في البرج. اللعبة تبني لين حوالي 19 ستَد فوق الأرض بس، فالطبقات تتقارب إذا احتاج الأمر.",
+  "Speed of map reveal flight.": "سرعة الطيران أثناء كشف الخريطة.",
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "يرمي الجثث اللي ما احترقت في نار المخيم بالخرائط اللي ما فيها بركان. في خريطة البركان تروح دايمًا للبركان."
 }

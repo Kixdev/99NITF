@@ -3879,5 +3879,8 @@
   "Just for fun, no hard feelings. You'll be back in a moment!": "Nur Spaß, nichts für ungut. Du bist gleich wieder da!",
   "Troll sent 🗿": "Troll gesendet 🗿",
   "Could not send the troll: no character yet.": "Troll konnte nicht gesendet werden: noch kein Charakter.",
-  "Follow for More Information": "Folg mir für mehr Infos"
+  "Follow for More Information": "Folg mir für mehr Infos",
+  "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Wähl, wie viele Schichten du zu einem Turm stapelst. Das Spiel baut nur bis etwa 19 Studs über dem Boden, deshalb rücken die Schichten bei Bedarf enger zusammen.",
+  "Speed of map reveal flight.": "Fluggeschwindigkeit beim Aufdecken der Karte.",
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Wirft unverbrannte Leichen auf Karten ohne Vulkan ins Lagerfeuer. Auf einer Vulkan-Karte gehen sie immer in den Vulkan."
 }

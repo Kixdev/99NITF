@@ -3879,5 +3879,8 @@
   "Just for fun, no hard feelings. You'll be back in a moment!": "Chỉ cho vui thôi, đừng giận nha. Lát nữa là quay lại!",
   "Troll sent 🗿": "Đã gửi troll 🗿",
   "Could not send the troll: no character yet.": "Không gửi được troll: chưa có nhân vật.",
-  "Follow for More Information": "Follow để biết thêm thông tin nha"
+  "Follow for More Information": "Follow để biết thêm thông tin nha",
+  "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Chọn số tầng muốn chồng thành tháp. Game chỉ cho xây cao khoảng 19 stud so với mặt đất, nên các tầng sẽ tự sát lại khi cần.",
+  "Speed of map reveal flight.": "Tốc độ bay khi mở bản đồ.",
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Ném xác chưa cháy vào lửa trại ở map không có Núi lửa. Ở map Núi lửa thì xác luôn được đưa vào Núi lửa."
 }

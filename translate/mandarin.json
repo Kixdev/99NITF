@@ -3879,5 +3879,8 @@
   "Just for fun, no hard feelings. You'll be back in a moment!": "只是开个玩笑，别介意。马上就回来！",
   "Troll sent 🗿": "整蛊已发送 🗿",
   "Could not send the troll: no character yet.": "整蛊发送失败：还没有角色。",
-  "Follow for More Information": "关注我获取更多信息"
+  "Follow for More Information": "关注我获取更多信息",
+  "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "选择要叠多少层做成塔。游戏最多只能在离地面约 19 studs 的高度建造，所以需要时各层会自动靠近一点。",
+  "Speed of map reveal flight.": "揭示地图时的飞行速度。",
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "在没有火山的地图上，把未烧掉的尸体丢进营火。在火山地图上一律送去火山。"
 }
