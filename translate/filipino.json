@@ -3882,5 +3882,7 @@
   "Follow for More Information": "I-follow mo para sa iba pang info",
   "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Piliin kung ilang layer ang isasalansan sa tower. Hanggang mga 19 studs lang sa taas ng lupa ang kaya ng game, kaya maglalapit ang mga layer kapag kailangan.",
   "Speed of map reveal flight.": "Bilis ng lipad habang nire-reveal ang mapa.",
-  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Inihuhulog ang mga bangkay na di pa nasusunog sa campfire sa mga mapang walang Volcano. Sa Volcano map, laging sa Volcano sila dinadala."
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Inihuhulog ang mga bangkay na di pa nasusunog sa campfire sa mga mapang walang Volcano. Sa Volcano map, laging sa Volcano sila dinadala.",
+  "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "Na-trigger ang Auto Raid! Maghihintay ng 3 segundo...",
+  "Stronghold out of render; going to its saved position...": "Hindi nakikita ang Stronghold; pupunta sa naka-save na puwesto nito..."
 }

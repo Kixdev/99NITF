@@ -3882,5 +3882,7 @@
   "Follow for More Information": "フォローして最新情報をチェック",
   "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "タワーに積む段数を選んでね。ゲームは地面から約19スタッドまでしか建てられないから、必要なら段の間隔を自動で詰めるよ。",
   "Speed of map reveal flight.": "マップ開放のときの飛行スピード。",
-  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "火山がないマップでは、燃えてない死体をキャンプファイアに落とすよ。火山マップでは必ず火山に送るよ。"
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "火山がないマップでは、燃えてない死体をキャンプファイアに落とすよ。火山マップでは必ず火山に送るよ。",
+  "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "カウントダウンでトリガーされたオートレイド! 3秒待って...",
+  "Stronghold out of render; going to its saved position...": "ストロングホールドが表示されてないから、保存した位置に移動するよ..."
 }

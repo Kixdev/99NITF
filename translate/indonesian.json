@@ -3882,5 +3882,7 @@
   "Follow for More Information": "Follow buat info lebih lanjut",
   "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Pilih mau numpuk berapa lapis jadi tower. Game cuma bisa bangun sampai sekitar 19 stud di atas tanah, jadi jarak antar lapis otomatis dirapetin kalau perlu.",
   "Speed of map reveal flight.": "Kecepatan terbang pas reveal map.",
-  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Bawa mayat yang belum kebakar ke api unggun di map tanpa Volcano. Di map Volcano, mayatnya selalu dibawa ke Volcano."
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Bawa mayat yang belum kebakar ke api unggun di map tanpa Volcano. Di map Volcano, mayatnya selalu dibawa ke Volcano.",
+  "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "Auto Raid dimulai karena hitung mundur. Menunggu 3 detik...",
+  "Stronghold out of render; going to its saved position...": "Stronghold kejauhan & ga ke-render; otw ke posisi yang udah kesimpen..."
 }

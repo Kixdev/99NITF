@@ -3882,5 +3882,7 @@
   "Follow for More Information": "Sígueme para más info",
   "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Elige cuántas capas apilar en la torre. El juego solo construye hasta unos 19 studs sobre el suelo, así que las capas se juntan cuando hace falta.",
   "Speed of map reveal flight.": "Velocidad de vuelo al revelar el mapa.",
-  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Tira los cadáveres sin quemar a la fogata en mapas sin Volcán. En un mapa con Volcán siempre van al Volcán."
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Tira los cadáveres sin quemar a la fogata en mapas sin Volcán. En un mapa con Volcán siempre van al Volcán.",
+  "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "¡Asalto automático activado por la cuenta atrás! Esperando 3 segundos...",
+  "Stronghold out of render; going to its saved position...": "Fortaleza fuera de rango; yendo a su posición guardada..."
 }

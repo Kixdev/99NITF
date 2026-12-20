@@ -3882,5 +3882,7 @@
   "Follow for More Information": "Follow để biết thêm thông tin nha",
   "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "Chọn số tầng muốn chồng thành tháp. Game chỉ cho xây cao khoảng 19 stud so với mặt đất, nên các tầng sẽ tự sát lại khi cần.",
   "Speed of map reveal flight.": "Tốc độ bay khi mở bản đồ.",
-  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Ném xác chưa cháy vào lửa trại ở map không có Núi lửa. Ở map Núi lửa thì xác luôn được đưa vào Núi lửa."
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Ném xác chưa cháy vào lửa trại ở map không có Núi lửa. Ở map Núi lửa thì xác luôn được đưa vào Núi lửa.",
+  "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "Auto Raid bắt đầu theo đếm ngược! Chờ 3 giây...",
+  "Stronghold out of render; going to its saved position...": "Stronghold ở xa không hiển thị; đang tới vị trí đã lưu..."
 }

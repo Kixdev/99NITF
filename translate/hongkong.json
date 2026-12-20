@@ -3882,5 +3882,7 @@
   "Follow for More Information": "Follow 我睇多啲資訊",
   "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "揀要疊幾多層做塔。遊戲最多只可以喺地面上大約 19 studs 起嘢，所以有需要時每層會自動靠埋啲。",
   "Speed of map reveal flight.": "開地圖飛行嘅速度。",
-  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "冇火山嘅地圖會將未燒嘅屍體掉落營火。有火山嘅地圖一定會送去火山。"
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "冇火山嘅地圖會將未燒嘅屍體掉落營火。有火山嘅地圖一定會送去火山。",
+  "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "自動突襲被倒計時觸發 等待3秒...",
+  "Stronghold out of render; going to its saved position...": "Stronghold 太遠冇載入，去返記低咗嘅位置..."
 }

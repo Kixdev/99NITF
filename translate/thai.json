@@ -3882,5 +3882,7 @@
   "Follow for More Information": "ฟอลไว้ จะได้ไม่พลาดข่าวสาร",
   "Choose how many layers to stack into a tower. The game only builds up to about 19 studs above the ground, so layers move closer together when needed.": "เลือกว่าจะซ้อนกี่ชั้นเป็นหอคอย เกมสร้างได้สูงสุดแค่ราว 19 สตั๊ดเหนือพื้น เลยจะขยับชั้นให้ชิดกันเองถ้าจำเป็น",
   "Speed of map reveal flight.": "ความเร็วบินตอนเปิดแผนที่",
-  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "ทิ้งศพที่ยังไม่ไหม้ลงกองไฟในแมพที่ไม่มีภูเขาไฟ ถ้าเป็นแมพภูเขาไฟจะส่งไปภูเขาไฟเสมอ"
+  "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "ทิ้งศพที่ยังไม่ไหม้ลงกองไฟในแมพที่ไม่มีภูเขาไฟ ถ้าเป็นแมพภูเขาไฟจะส่งไปภูเขาไฟเสมอ",
+  "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "อัตโนมัติ Rad เปิดใช้งานโดยนับดาวน์! รอ 3 วินาที ...",
+  "Stronghold out of render; going to its saved position...": "สตรองโฮลด์อยู่ไกลจนไม่แสดง กำลังไปตำแหน่งที่บันทึกไว้..."
 }
