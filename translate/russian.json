@@ -3884,5 +3884,14 @@
   "Speed of map reveal flight.": "Скорость полёта при открытии карты.",
   "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "На картах без вулкана бросает несгоревшие трупы в костёр. На карте с вулканом они всегда идут в вулкан.",
   "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "Автоштурм запущен обратным отсчётом! Ожидание 3 секунд...",
-  "Stronghold out of render; going to its saved position...": "Крепость не прогружена; летим к сохранённой позиции..."
+  "Stronghold out of render; going to its saved position...": "Крепость не прогружена; летим к сохранённой позиции...",
+  "Snowy Sapling": "Снежный саженец",
+  "Kill Aura is paused while you hold a sack or Taming Flute.": "Kill Aura на паузе, пока ты держишь мешок или флейту приручения.",
+  "Bringing a sled": "Подгоняю сани",
+  "Kill Status": "Статус Kill",
+  "HUD Clear": "ЧИСТО",
+  "HUD Ready": "ГОТОВО",
+  "HUD Raiding": "ШТУРМ",
+  "HUD {m}m {s}s": "{m}м {s}с",
+  "Picks up Stew after five seconds. Stew you drop waits 3 minutes for others": "Подбирает Stew через 5 секунд. Что ты выбросил, 3 минуты лежит для других"
 }

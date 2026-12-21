@@ -3884,5 +3884,14 @@
   "Speed of map reveal flight.": "Bilis ng lipad habang nire-reveal ang mapa.",
   "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Inihuhulog ang mga bangkay na di pa nasusunog sa campfire sa mga mapang walang Volcano. Sa Volcano map, laging sa Volcano sila dinadala.",
   "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "Na-trigger ang Auto Raid! Maghihintay ng 3 segundo...",
-  "Stronghold out of render; going to its saved position...": "Hindi nakikita ang Stronghold; pupunta sa naka-save na puwesto nito..."
+  "Stronghold out of render; going to its saved position...": "Hindi nakikita ang Stronghold; pupunta sa naka-save na puwesto nito...",
+  "Snowy Sapling": "Punlang Maniyebe",
+  "Kill Aura is paused while you hold a sack or Taming Flute.": "Naka-pause ang Kill Aura habang may hawak kang sako o Taming Flute.",
+  "Bringing a sled": "Dinadala ang sled",
+  "Kill Status": "Status ng Kill",
+  "HUD Clear": "TAPOS NA",
+  "HUD Ready": "HANDA NA",
+  "HUD Raiding": "SUMUSUGOD",
+  "HUD {m}m {s}s": "{m}m {s}s",
+  "Picks up Stew after five seconds. Stew you drop waits 3 minutes for others": "Kinukuha ang Stew after 5 seconds. Yung binitawan mo, 3 minutes muna para sa iba"
 }

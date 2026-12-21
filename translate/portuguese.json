@@ -3884,5 +3884,14 @@
   "Speed of map reveal flight.": "Velocidade do voo ao revelar o mapa.",
   "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Atira os corpos não queimados para a fogueira em mapas sem Vulcão. Num mapa com Vulcão vão sempre para o Vulcão.",
   "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "Auto Raid Triggered by Countdown! Esperando 3 segundos...",
-  "Stronghold out of render; going to its saved position...": "Stronghold fora do alcance; a ir para a posição guardada..."
+  "Stronghold out of render; going to its saved position...": "Stronghold fora do alcance; a ir para a posição guardada...",
+  "Snowy Sapling": "Brotinho Nevado",
+  "Kill Aura is paused while you hold a sack or Taming Flute.": "Kill Aura em pausa enquanto seguras um saco ou Flauta de Domar.",
+  "Bringing a sled": "A trazer um trenó",
+  "Kill Status": "Estado do Kill",
+  "HUD Clear": "LIMPO",
+  "HUD Ready": "PRONTO",
+  "HUD Raiding": "A INVADIR",
+  "HUD {m}m {s}s": "{m}m {s}s",
+  "Picks up Stew after five seconds. Stew you drop waits 3 minutes for others": "Apanha o Stew após 5 segundos. O que largares fica 3 minutos para os outros"
 }

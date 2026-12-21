@@ -3884,5 +3884,14 @@
   "Speed of map reveal flight.": "Tốc độ bay khi mở bản đồ.",
   "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Ném xác chưa cháy vào lửa trại ở map không có Núi lửa. Ở map Núi lửa thì xác luôn được đưa vào Núi lửa.",
   "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "Auto Raid bắt đầu theo đếm ngược! Chờ 3 giây...",
-  "Stronghold out of render; going to its saved position...": "Stronghold ở xa không hiển thị; đang tới vị trí đã lưu..."
+  "Stronghold out of render; going to its saved position...": "Stronghold ở xa không hiển thị; đang tới vị trí đã lưu...",
+  "Snowy Sapling": "Cây non tuyết",
+  "Kill Aura is paused while you hold a sack or Taming Flute.": "Kill Aura tạm dừng khi bạn đang cầm bao hoặc Sáo Thuần Hóa.",
+  "Bringing a sled": "Đang mang xe trượt tới",
+  "Kill Status": "Trạng thái Kill",
+  "HUD Clear": "XONG",
+  "HUD Ready": "SẴN SÀNG",
+  "HUD Raiding": "ĐANG ĐÁNH",
+  "HUD {m}m {s}s": "{m}p {s}s",
+  "Picks up Stew after five seconds. Stew you drop waits 3 minutes for others": "Nhặt Stew sau 5 giây. Stew bạn thả sẽ để 3 phút cho người khác lấy"
 }

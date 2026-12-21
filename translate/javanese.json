@@ -3884,5 +3884,14 @@
   "Speed of map reveal flight.": "Kacepetan mabur pas reveal map.",
   "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "Nggawa mayat sing durung kobong menyang geni unggun ing map tanpa Volcano. Ing map Volcano, mayate mesthi digawa menyang Volcano.",
   "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "Auto Raid diwiwiti amarga hitung mundur. Ngenteni 3 detik...",
-  "Stronghold out of render; going to its saved position...": "Stronghold adoh ora ke-render; mangkat menyang posisi sing wis disimpen..."
+  "Stronghold out of render; going to its saved position...": "Stronghold adoh ora ke-render; mangkat menyang posisi sing wis disimpen...",
+  "Snowy Sapling": "Wiji Salju",
+  "Kill Aura is paused while you hold a sack or Taming Flute.": "Kill Aura lagi mandheg sementara kowe nyekel karung utawa Taming Flute.",
+  "Bringing a sled": "Nggawa kreta salju",
+  "Kill Status": "Status Kill",
+  "HUD Clear": "RAMPUNG",
+  "HUD Ready": "SIAP",
+  "HUD Raiding": "NYERBU",
+  "HUD {m}m {s}s": "{m}m {s}d",
+  "Picks up Stew after five seconds. Stew you drop waits 3 minutes for others": "Njupuk Stew sawise 5 detik. Stew sing mbok drop dienteni 3 menit dhisik kanggo wong liya"
 }

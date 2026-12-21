@@ -3884,5 +3884,14 @@
   "Speed of map reveal flight.": "سرعة الطيران أثناء كشف الخريطة.",
   "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "يرمي الجثث اللي ما احترقت في نار المخيم بالخرائط اللي ما فيها بركان. في خريطة البركان تروح دايمًا للبركان.",
   "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "(أوتو رايد) تم تهريبه بالعد التنازلي انتظر 3 ثواني",
-  "Stronghold out of render; going to its saved position...": "الستронгهولد بعيد ومو ظاهر، رايحين لمكانه المحفوظ..."
+  "Stronghold out of render; going to its saved position...": "الستронгهولد بعيد ومو ظاهر، رايحين لمكانه المحفوظ...",
+  "Snowy Sapling": "شتلة ثلجية",
+  "Kill Aura is paused while you hold a sack or Taming Flute.": "الـ Kill Aura متوقف وأنت ماسك كيس أو ناي الترويض.",
+  "Bringing a sled": "جاري جلب الزلاجة",
+  "Kill Status": "حالة القتل",
+  "HUD Clear": "خلصت",
+  "HUD Ready": "جاهزة",
+  "HUD Raiding": "نهجم",
+  "HUD {m}m {s}s": "{m}د {s}ث",
+  "Picks up Stew after five seconds. Stew you drop waits 3 minutes for others": "بياخد الـ Stew بعد 5 ثواني. اللي ترميه إنت يستنى 3 دقايق عشان غيرك ياخده"
 }

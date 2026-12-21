@@ -3884,5 +3884,14 @@
   "Speed of map reveal flight.": "マップ開放のときの飛行スピード。",
   "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "火山がないマップでは、燃えてない死体をキャンプファイアに落とすよ。火山マップでは必ず火山に送るよ。",
   "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "カウントダウンでトリガーされたオートレイド! 3秒待って...",
-  "Stronghold out of render; going to its saved position...": "ストロングホールドが表示されてないから、保存した位置に移動するよ..."
+  "Stronghold out of render; going to its saved position...": "ストロングホールドが表示されてないから、保存した位置に移動するよ...",
+  "Snowy Sapling": "雪のサプリング",
+  "Kill Aura is paused while you hold a sack or Taming Flute.": "袋かテイミングフルートを持ってる間はKill Auraが一時停止するよ。",
+  "Bringing a sled": "ソリを持ってきてる",
+  "Kill Status": "キルステータス",
+  "HUD Clear": "クリア",
+  "HUD Ready": "準備OK",
+  "HUD Raiding": "襲撃中",
+  "HUD {m}m {s}s": "{m}分 {s}秒",
+  "Picks up Stew after five seconds. Stew you drop waits 3 minutes for others": "5秒後にStewを回収。自分で落としたStewは3分間ほかの人のために残すよ"
 }

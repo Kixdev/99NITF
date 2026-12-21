@@ -3884,5 +3884,14 @@
   "Speed of map reveal flight.": "揭示地图时的飞行速度。",
   "Drops unburned corpses into the campfire on maps without a Volcano. On a Volcano map they always go to the Volcano.": "在没有火山的地图上，把未烧掉的尸体丢进营火。在火山地图上一律送去火山。",
   "Auto Raid Triggered by Countdown! Waiting 3 seconds...": "自动突袭被倒计时触发 等待3秒...",
-  "Stronghold out of render; going to its saved position...": "据点不在渲染范围内，正前往已保存的位置..."
+  "Stronghold out of render; going to its saved position...": "据点不在渲染范围内，正前往已保存的位置...",
+  "Snowy Sapling": "雪树苗",
+  "Kill Aura is paused while you hold a sack or Taming Flute.": "拿着袋子或驯服笛时，Kill Aura 会暂停。",
+  "Bringing a sled": "正在把雪橇开过来",
+  "Kill Status": "击杀状态",
+  "HUD Clear": "搞定",
+  "HUD Ready": "可进攻",
+  "HUD Raiding": "进攻中",
+  "HUD {m}m {s}s": "{m}分 {s}秒",
+  "Picks up Stew after five seconds. Stew you drop waits 3 minutes for others": "5秒后捡起Stew。你自己丢的会留3分钟给别人拿"
 }
