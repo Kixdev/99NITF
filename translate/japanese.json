@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "道具用のコインを集め中",
   "Opening chests for coins": "コイン狙いでチェスト開け中",
   "Opening the map for coins": "コイン狙いでマップ開放中",
-  "Fighting cultists for coins": "コイン狙いでカルティスト討伐中"
+  "Fighting cultists for coins": "コイン狙いでカルティスト討伐中",
+  "Hotbar": "ホットバー",
+  "Scrollable Hotbar": "スクロールできるホットバー",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "アイテムが画面からはみ出さないよ。ホットバーを左右にスワイプするか、上でホイールを回してね。長押しでアイテムを移動できる。数字は隠れてるアイテムの数。",
+  "The server did not revive you yet. Press it once more.": "まだサーバーが蘇生してくれてないよ。もう一回押してね。"
 }

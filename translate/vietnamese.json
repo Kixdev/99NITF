@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "Đang gom xu mua đồ nghề",
   "Opening chests for coins": "Đang mở rương kiếm xu",
   "Opening the map for coins": "Đang mở map kiếm xu",
-  "Fighting cultists for coins": "Đang đánh cultist kiếm xu"
+  "Fighting cultists for coins": "Đang đánh cultist kiếm xu",
+  "Hotbar": "Hotbar",
+  "Scrollable Hotbar": "Hotbar cuộn được",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "Mọi món đồ đều nằm gọn trong màn hình. Vuốt hotbar sang trái hoặc phải, hoặc lăn chuột trên đó. Giữ một món để đổi chỗ. Con số cho biết còn bao nhiêu món đang bị ẩn.",
+  "The server did not revive you yet. Press it once more.": "Server chưa hồi sinh bạn. Bấm lại lần nữa nhé."
 }

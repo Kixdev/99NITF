@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "Nag-iipon ng coins para sa gamit",
   "Opening chests for coins": "Nagbubukas ng chest para sa coins",
   "Opening the map for coins": "Binubuksan ang mapa para sa coins",
-  "Fighting cultists for coins": "Nilalabanan ang mga cultist para sa coins"
+  "Fighting cultists for coins": "Nilalabanan ang mga cultist para sa coins",
+  "Hotbar": "Hotbar",
+  "Scrollable Hotbar": "Nai-scroll na Hotbar",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "Kasya lahat ng item sa screen. I-swipe ang hotbar pakaliwa o pakanan, o gamitin ang mouse wheel dito. I-hold ang item para ilipat. Yung numero ang bilang ng nakatagong item.",
+  "The server did not revive you yet. Press it once more.": "Di ka pa na-revive ng server. Pindutin mo ulit."
 }

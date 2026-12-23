@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "儲緊金幣買工具",
   "Opening chests for coins": "開緊箱搵金幣",
   "Opening the map for coins": "開緊地圖搵金幣",
-  "Fighting cultists for coins": "打緊邪教徒搵金幣"
+  "Fighting cultists for coins": "打緊邪教徒搵金幣",
+  "Hotbar": "快捷欄",
+  "Scrollable Hotbar": "可捲動快捷欄",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "所有物品都留喺畫面入面。左右掃快捷欄，或者喺上面碌滑鼠。㩒住件物品就可以搬位。數字即係仲有幾多件收埋咗。",
+  "The server did not revive you yet. Press it once more.": "伺服器仲未復活到你,再撳多次啦。"
 }

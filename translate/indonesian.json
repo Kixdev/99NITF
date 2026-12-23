@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "Ngumpulin koin buat beli alat",
   "Opening chests for coins": "Buka chest dulu nyari koin",
   "Opening the map for coins": "Buka map dulu nyari koin",
-  "Fighting cultists for coins": "Lawan cultist dulu nyari koin"
+  "Fighting cultists for coins": "Lawan cultist dulu nyari koin",
+  "Hotbar": "Hotbar",
+  "Scrollable Hotbar": "Hotbar Bisa Digeser",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "Semua item tetap muat di layar. Geser hotbar ke kiri atau kanan, atau scroll mouse di atasnya. Tahan item kalau mau mindahin. Angkanya nunjukin berapa item yang masih ketutup.",
+  "The server did not revive you yet. Press it once more.": "Server belum nge-revive kamu. Pencet sekali lagi ya."
 }

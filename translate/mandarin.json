@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "正在攒金币买工具",
   "Opening chests for coins": "先开箱子找金币",
   "Opening the map for coins": "先开地图找金币",
-  "Fighting cultists for coins": "先打邪教徒刷金币"
+  "Fighting cultists for coins": "先打邪教徒刷金币",
+  "Hotbar": "快捷栏",
+  "Scrollable Hotbar": "可滚动快捷栏",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "所有物品都留在屏幕里。左右滑动快捷栏，或者在上面滚动鼠标滚轮。长按物品可以挪位置。数字就是还藏着几个物品。",
+  "The server did not revive you yet. Press it once more.": "服务器还没把你复活,再按一次吧。"
 }

@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "نجمع عملات عشان أداة",
   "Opening chests for coins": "نفتح الصناديق ندور عملات",
   "Opening the map for coins": "نفتح الماب ندور عملات",
-  "Fighting cultists for coins": "نقاتل الكلتست عشان العملات"
+  "Fighting cultists for coins": "نقاتل الكلتست عشان العملات",
+  "Hotbar": "الهوتبار",
+  "Scrollable Hotbar": "هوتبار قابل للتمرير",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "كل أغراضك تبقى على الشاشة. اسحب الهوتبار يمين أو يسار، أو استخدم عجلة الماوس فوقه. ثبّت على الغرض عشان تنقله. الأرقام تبيّن كم غرض مخفي.",
+  "The server did not revive you yet. Press it once more.": "السيرفر لسا ما أحياك. اضغط مرة ثانية."
 }

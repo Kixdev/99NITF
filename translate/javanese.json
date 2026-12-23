@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "Nglumpukke koin nggo tuku alat",
   "Opening chests for coins": "Mbukak chest dhisik nggoleki koin",
   "Opening the map for coins": "Mbukak map dhisik nggoleki koin",
-  "Fighting cultists for coins": "Nglawan cultist dhisik nggoleki koin"
+  "Fighting cultists for coins": "Nglawan cultist dhisik nggoleki koin",
+  "Hotbar": "Hotbar",
+  "Scrollable Hotbar": "Hotbar Iso Digeser",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "Kabeh item tetep muat neng layar. Geser hotbar ngiwa utawa nengen, utawa scroll mouse neng ndhuwure. Tahan item yen arep mindhah. Angkane nuduhake pira item sing isih ketutup.",
+  "The server did not revive you yet. Press it once more.": "Server durung nge-revive kowe. Pencet sepisan maneh."
 }

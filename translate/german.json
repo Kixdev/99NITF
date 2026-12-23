@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "Sammelt Münzen für ein Werkzeug",
   "Opening chests for coins": "Öffnet Kisten für Münzen",
   "Opening the map for coins": "Deckt die Map für Münzen auf",
-  "Fighting cultists for coins": "Bekämpft Kultisten für Münzen"
+  "Fighting cultists for coins": "Bekämpft Kultisten für Münzen",
+  "Hotbar": "Hotbar",
+  "Scrollable Hotbar": "Scrollbare Hotbar",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "Alle Items bleiben auf dem Bildschirm. Wisch die Hotbar nach links oder rechts oder nutz das Mausrad darüber. Halt ein Item gedrückt, um es zu verschieben. Die Zahlen zeigen, wie viele Items versteckt sind.",
+  "The server did not revive you yet. Press it once more.": "Der Server hat dich noch nicht wiederbelebt. Drück nochmal."
 }

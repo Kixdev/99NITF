@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "เก็บเหรียญไว้ซื้ออุปกรณ์",
   "Opening chests for coins": "เปิดหีบหาเหรียญก่อน",
   "Opening the map for coins": "เปิดแมพหาเหรียญก่อน",
-  "Fighting cultists for coins": "สู้กับลัทธิหาเหรียญก่อน"
+  "Fighting cultists for coins": "สู้กับลัทธิหาเหรียญก่อน",
+  "Hotbar": "ฮอตบาร์",
+  "Scrollable Hotbar": "ฮอตบาร์เลื่อนได้",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "ไอเทมทุกชิ้นอยู่ในจอครบ ปัดฮอตบาร์ไปซ้ายหรือขวา หรือหมุนล้อเมาส์บนนั้น กดค้างที่ไอเทมเพื่อย้ายที่ ตัวเลขบอกว่ายังซ่อนอยู่กี่ชิ้น",
+  "The server did not revive you yet. Press it once more.": "เซิร์ฟยังไม่ชุบให้เลย กดอีกทีนะ"
 }

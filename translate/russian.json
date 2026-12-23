@@ -3944,5 +3944,9 @@
   "Collecting coins for a tool": "Копим монеты на инструмент",
   "Opening chests for coins": "Открываем сундуки, ищем монеты",
   "Opening the map for coins": "Открываем карту, ищем монеты",
-  "Fighting cultists for coins": "Бьём культистов ради монет"
+  "Fighting cultists for coins": "Бьём культистов ради монет",
+  "Hotbar": "Хотбар",
+  "Scrollable Hotbar": "Хотбар с прокруткой",
+  "Keeps every item on screen. Swipe the hotbar left or right, or use the mouse wheel over it. Hold an item to move it. The numbers show how many items are hidden.": "Все предметы помещаются на экране. Листай хотбар влево-вправо или крути над ним колёсико мыши. Зажми предмет, чтобы переставить. Цифры показывают, сколько предметов скрыто.",
+  "The server did not revive you yet. Press it once more.": "Сервер тебя ещё не воскресил. Нажми ещё раз."
 }
