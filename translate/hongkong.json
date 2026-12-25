@@ -4036,5 +4036,10 @@
   "HARD MODE": "困難模式",
   "Plain Background": "純色背景",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "淨係顯示純色：冇圖冇動畫，低配手機行得順啲。",
-  "Changes the colours and the background of this menu.": "轉呢個選單嘅顏色同背景。"
+  "Changes the colours and the background of this menu.": "轉呢個選單嘅顏色同背景。",
+  "Text Size": "字體大細",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "將呢個選單啲字縮細或者放大。睇得辛苦就揀大。",
+  "Small": "細",
+  "Large": "大",
+  "Extra Large": "特大"
 }

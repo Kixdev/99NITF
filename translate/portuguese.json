@@ -4036,5 +4036,10 @@
   "HARD MODE": "MODO DIFÍCIL",
   "Plain Background": "Fundo Liso",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "Mostra só uma cor lisa: sem imagens e sem animação. Mais leve para telemóveis fracos.",
-  "Changes the colours and the background of this menu.": "Muda as cores e o fundo deste menu."
+  "Changes the colours and the background of this menu.": "Muda as cores e o fundo deste menu.",
+  "Text Size": "Tamanho do Texto",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Deixa o texto do menu mais pequeno ou maior. Escolhe Grande se te custa a ler.",
+  "Small": "Pequeno",
+  "Large": "Grande",
+  "Extra Large": "Extra Grande"
 }

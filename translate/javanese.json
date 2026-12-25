@@ -4036,5 +4036,10 @@
   "HARD MODE": "MODE HARD",
   "Plain Background": "Background Polos",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "Mung nampilake warna polos: ora ana gambar karo animasi. Luwih entheng kanggo HP kentang.",
-  "Changes the colours and the background of this menu.": "Ganti warna karo background menu iki."
+  "Changes the colours and the background of this menu.": "Ganti warna karo background menu iki.",
+  "Text Size": "Ukuran Teks",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Nyilikke utawa nggedhekke teks ning menu iki. Pilih Gedhe nek angel diwaca.",
+  "Small": "Cilik",
+  "Large": "Gedhe",
+  "Extra Large": "Gedhe Banget"
 }

@@ -4036,5 +4036,10 @@
   "HARD MODE": "MOD HARD",
   "Plain Background": "Latar Kosong",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "Tunjuk warna kosong je: takde gambar, takde animasi. Lagi ringan untuk phone lemah.",
-  "Changes the colours and the background of this menu.": "Tukar warna dan latar menu ni."
+  "Changes the colours and the background of this menu.": "Tukar warna dan latar menu ni.",
+  "Text Size": "Saiz Teks",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Kecilkan atau besarkan teks dalam menu ni. Pilih Besar kalau susah nak baca.",
+  "Small": "Kecil",
+  "Large": "Besar",
+  "Extra Large": "Besar Gila"
 }

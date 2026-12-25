@@ -4036,5 +4036,10 @@
   "HARD MODE": "SCHWERER MODUS",
   "Plain Background": "Schlichter Hintergrund",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "Nur eine schlichte Farbe: keine Bilder, keine Animation. Läuft leichter auf schwachen Handys.",
-  "Changes the colours and the background of this menu.": "Ändert die Farben und den Hintergrund von diesem Menü."
+  "Changes the colours and the background of this menu.": "Ändert die Farben und den Hintergrund von diesem Menü.",
+  "Text Size": "Textgröße",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Macht die Schrift im Menü kleiner oder größer. Nimm Groß, wenn du sie schlecht lesen kannst.",
+  "Small": "Klein",
+  "Large": "Groß",
+  "Extra Large": "Extra groß"
 }

@@ -4036,5 +4036,10 @@
   "HARD MODE": "โหมดยาก",
   "Plain Background": "พื้นหลังเรียบ",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "โชว์แค่สีพื้นเรียบๆ ไม่มีรูป ไม่มีแอนิเมชัน เบากว่าสำหรับมือถือสเปกต่ำ",
-  "Changes the colours and the background of this menu.": "เปลี่ยนสีและพื้นหลังของเมนูนี้"
+  "Changes the colours and the background of this menu.": "เปลี่ยนสีและพื้นหลังของเมนูนี้",
+  "Text Size": "ขนาดตัวอักษร",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "ย่อหรือขยายตัวหนังสือในเมนูนี้ ถ้าอ่านยากก็เลือก ใหญ่ เลย",
+  "Small": "เล็ก",
+  "Large": "ใหญ่",
+  "Extra Large": "ใหญ่มาก"
 }

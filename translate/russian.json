@@ -4036,5 +4036,10 @@
   "HARD MODE": "СЛОЖНЫЙ РЕЖИМ",
   "Plain Background": "Простой фон",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "Только однотонный цвет: без картинок и анимации. Легче для слабых телефонов.",
-  "Changes the colours and the background of this menu.": "Меняет цвета и фон этого меню."
+  "Changes the colours and the background of this menu.": "Меняет цвета и фон этого меню.",
+  "Text Size": "Размер текста",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Делает текст в меню меньше или больше. Бери Крупный, если плохо видно.",
+  "Small": "Мелкий",
+  "Large": "Крупный",
+  "Extra Large": "Очень крупный"
 }

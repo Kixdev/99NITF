@@ -4036,5 +4036,10 @@
   "HARD MODE": "HARD MODE",
   "Plain Background": "Plain na Background",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "Plain na kulay lang: walang picture, walang animation. Mas magaan sa mahinang phone.",
-  "Changes the colours and the background of this menu.": "Pinapalitan ang kulay at background ng menu na ’to."
+  "Changes the colours and the background of this menu.": "Pinapalitan ang kulay at background ng menu na ’to.",
+  "Text Size": "Laki ng Text",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Pinapaliit o pinapalaki ang text sa menu na 'to. Piliin ang Malaki kung hirap kang magbasa.",
+  "Small": "Maliit",
+  "Large": "Malaki",
+  "Extra Large": "Sobrang Laki"
 }

@@ -4036,5 +4036,10 @@
   "HARD MODE": "CHẾ ĐỘ KHÓ",
   "Plain Background": "Nền Trơn",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "Chỉ hiện một màu trơn: không hình, không hiệu ứng động. Nhẹ hơn cho máy yếu.",
-  "Changes the colours and the background of this menu.": "Đổi màu và nền của menu này."
+  "Changes the colours and the background of this menu.": "Đổi màu và nền của menu này.",
+  "Text Size": "Cỡ chữ",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Làm chữ trong menu nhỏ lại hoặc to ra. Khó đọc thì chọn Lớn nha.",
+  "Small": "Nhỏ",
+  "Large": "Lớn",
+  "Extra Large": "Cực lớn"
 }

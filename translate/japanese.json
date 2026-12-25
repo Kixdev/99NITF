@@ -4036,5 +4036,10 @@
   "HARD MODE": "ハードモード",
   "Plain Background": "シンプル背景",
   "Shows only a plain colour: no pictures and no animation. Lighter for weak phones.": "単色だけ表示。画像もアニメもなし。スペック低めのスマホでも軽いよ。",
-  "Changes the colours and the background of this menu.": "このメニューの色と背景を変えるよ。"
+  "Changes the colours and the background of this menu.": "このメニューの色と背景を変えるよ。",
+  "Text Size": "文字サイズ",
+  "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "メニューの文字を小さくしたり大きくしたりできるよ。読みにくかったら「大」にしてね。",
+  "Small": "小",
+  "Large": "大",
+  "Extra Large": "特大"
 }
