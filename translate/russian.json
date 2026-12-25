@@ -4041,5 +4041,8 @@
   "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Делает текст в меню меньше или больше. Бери Крупный, если плохо видно.",
   "Small": "Мелкий",
   "Large": "Крупный",
-  "Extra Large": "Очень крупный"
+  "Extra Large": "Очень крупный",
+  "Wear the avatar of any Roblox user. Only you and other KIXDEV users see it.": "Надень аватар любого игрока Roblox. Видишь только ты и другие пользователи KIXDEV.",
+  "Show KIXDEV Avatars": "Показывать аватары KIXDEV",
+  "See the avatars other KIXDEV users wear. Turn it off if your device is slow.": "Смотри, какие аватары носят другие пользователи KIXDEV. Выключи, если устройство тормозит."
 }

@@ -4041,5 +4041,8 @@
   "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "Hace el texto del menú más chico o más grande. Ponle Grande si batallas para leerlo.",
   "Small": "Chico",
   "Large": "Grande",
-  "Extra Large": "Extra grande"
+  "Extra Large": "Extra grande",
+  "Wear the avatar of any Roblox user. Only you and other KIXDEV users see it.": "Ponte el avatar de cualquier usuario de Roblox. Nomás tú y otros usuarios de KIXDEV lo ven.",
+  "Show KIXDEV Avatars": "Mostrar avatares KIXDEV",
+  "See the avatars other KIXDEV users wear. Turn it off if your device is slow.": "Mira los avatares que traen otros usuarios de KIXDEV. Apágalo si tu cel anda lento."
 }

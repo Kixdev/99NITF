@@ -4041,5 +4041,8 @@
   "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "メニューの文字を小さくしたり大きくしたりできるよ。読みにくかったら「大」にしてね。",
   "Small": "小",
   "Large": "大",
-  "Extra Large": "特大"
+  "Extra Large": "特大",
+  "Wear the avatar of any Roblox user. Only you and other KIXDEV users see it.": "Robloxの誰のアバターでも着れるよ。見えるのは自分と他のKIXDEVユーザーだけ。",
+  "Show KIXDEV Avatars": "KIXDEVアバターを表示",
+  "See the avatars other KIXDEV users wear. Turn it off if your device is slow.": "他のKIXDEVユーザーが着てるアバターが見えるよ。端末が重いならオフにしてね。"
 }

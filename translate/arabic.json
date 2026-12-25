@@ -4041,5 +4041,8 @@
   "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "يصغّر أو يكبّر كلام القائمة. اختار كبير لو القراءة صعبة عليك.",
   "Small": "صغير",
   "Large": "كبير",
-  "Extra Large": "كبير جدًا"
+  "Extra Large": "كبير جدًا",
+  "Wear the avatar of any Roblox user. Only you and other KIXDEV users see it.": "البس أفاتار أي لاعب في روبلوكس. بس إنت ومستخدمي KIXDEV تشوفونه.",
+  "Show KIXDEV Avatars": "إظهار أفاتارات KIXDEV",
+  "See the avatars other KIXDEV users wear. Turn it off if your device is slow.": "شوف الأفاتارات اللي لابسينها مستخدمي KIXDEV. طفّيها إذا جهازك بطيء."
 }

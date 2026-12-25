@@ -4041,5 +4041,8 @@
   "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "ย่อหรือขยายตัวหนังสือในเมนูนี้ ถ้าอ่านยากก็เลือก ใหญ่ เลย",
   "Small": "เล็ก",
   "Large": "ใหญ่",
-  "Extra Large": "ใหญ่มาก"
+  "Extra Large": "ใหญ่มาก",
+  "Wear the avatar of any Roblox user. Only you and other KIXDEV users see it.": "ใส่อวตารของใครก็ได้ใน Roblox เห็นแค่เรากับผู้ใช้ KIXDEV คนอื่นนะ",
+  "Show KIXDEV Avatars": "แสดงอวตาร KIXDEV",
+  "See the avatars other KIXDEV users wear. Turn it off if your device is slow.": "ดูอวตารที่ผู้ใช้ KIXDEV คนอื่นใส่อยู่ ถ้าเครื่องช้าก็ปิดได้เลย"
 }

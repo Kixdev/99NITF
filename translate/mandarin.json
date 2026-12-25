@@ -4041,5 +4041,8 @@
   "Makes the words in this menu smaller or bigger. Pick Large if they are hard to read.": "把菜单里的字变小或变大。看不清就选大。",
   "Small": "小",
   "Large": "大",
-  "Extra Large": "特大"
+  "Extra Large": "特大",
+  "Wear the avatar of any Roblox user. Only you and other KIXDEV users see it.": "穿上任意 Roblox 玩家的形象，只有你和其他 KIXDEV 用户看得到。",
+  "Show KIXDEV Avatars": "显示 KIXDEV 形象",
+  "See the avatars other KIXDEV users wear. Turn it off if your device is slow.": "看到其他 KIXDEV 用户穿的形象。设备卡的话就关掉吧。"
 }
