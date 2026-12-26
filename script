@@ -21,7 +21,7 @@ local STAGES = {
     {0.52, 57, "Loading features"}, {0.70, 79, "Loading features"}, {0.79, 86, "Preparing the menu"}, {0.92, 97, "Preparing the menu"},
 }
 
-local LIGHTS = {{2, "camp"}, {8, "kixdev"}, {20, "kixrbx"}, {34, "eyes"}, {48, "santa"}, {60, "deer"}}
+local LIGHTS = {{1, "kixdev"}, {2, "camp"}, {3, "kixrbx"}, {34, "eyes"}, {48, "santa"}, {60, "deer"}}
 
 local BULBS = {{1326,808,255,192,116}, {1328,755,255,192,116}, {1362,710,109,255,139}, {1338,670,255,116,103}, {1153,647,109,255,139}, {1173,612,255,116,103}, {1227,575,255,222,159}, {1318,545,255,192,116}, {1294,522,255,116,103}, {1188,497,109,255,139}, {1304,471,255,192,116}, {1218,460,116,159,255}, {1252,425,255,222,159}, {1267,415,255,116,103}, {1219,388,109,255,139}, {1275,366,255,192,116}, {1233,350,116,159,255}, {167,605,109,255,139}, {293,582,255,116,103}, {410,592,255,222,159}, {520,617,116,159,255}, {624,628,255,192,116}, {724,623,109,255,139}, {1087,597,255,116,103}, {1186,595,255,222,159}, {1288,587,116,159,255}, {1394,583,255,192,116}, {1507,579,109,255,139}, {1628,567,255,116,103}, {1760,566,255,222,159}}
 
@@ -30,6 +30,7 @@ local FIRE = {803, 926}
 
 local environment = getgenv()
 local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
 local TweenService = game:GetService("TweenService")
 local UserInputService = game:GetService("UserInputService")
 
@@ -191,6 +192,7 @@ local function showIntro(parent)
     local connections, controller = {}, {}
     local state = "open"
     local opened, cardSeen, hubReturned = os.clock(), false, false
+    local visibleSince
 
     local gui = make("ScreenGui", parent, "KixHubIntro", {
         IgnoreGuiInset = true, ScreenInsets = Enum.ScreenInsets.None, ClipToDeviceSafeArea = false,
@@ -199,6 +201,9 @@ local function showIntro(parent)
     })
     local root = frame(gui, "Camp", 1, NIGHT, {ClipsDescendants = true, Active = true})
 
+    root.BackgroundColor3 = WHITE
+    make("UIGradient", root, "Dusk", {Rotation = 90, Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, rgb(10, 13, 27)), ColorSequenceKeypoint.new(0.4, rgb(48, 32, 46)), ColorSequenceKeypoint.new(0.58, rgb(104, 58, 38)), ColorSequenceKeypoint.new(1, rgb(18, 18, 26))})})
     local art = frame(root, "Art", 1, nil, {AnchorPoint = CENTRE})
     local camera = make("UIScale", art, "Camera", {Scale = 1.14})
     local function image(name, z, asset, x, y, width, height, properties)
@@ -289,9 +294,8 @@ local function showIntro(parent)
     local function openCamp(preview, glow, deerAsset)
         local dice = Random.new()
         local low, flames
-        ease(preview, 0.35, {ImageTransparency = 0}, 0, STYLE.Sine)
         whenReady({"camp.jpg", "fire.png"}, function(campAsset, fireAsset)
-            local camp = image("Forest", 4, campAsset, WIDE / 2, HIGH / 2, WIDE, HIGH, {ImageTransparency = 0.98, ImageColor3 = preview.ImageColor3})
+            local camp = image("Forest", 4, campAsset, WIDE / 2, HIGH / 2, WIDE, HIGH, {ImageTransparency = 0.98})
             local fire = image("Flames", 8, fireAsset, FIRE[1], FIRE[2] - 128, 250, 270, {ImageRectSize = Vector2.new(256, 256), ImageTransparency = 0.98})
             if not loaded(camp) or not loaded(fire) then
                 camp:Destroy()
@@ -303,7 +307,6 @@ local function showIntro(parent)
             ease(camp, 0.5, {ImageTransparency = 0}, 0, STYLE.Sine).Completed:Connect(function()
                 if state == "dead" then return end
                 preview:Destroy()
-                ease(camp, 0.8, {ImageColor3 = WHITE}, 0, STYLE.Sine)
                 whenReady({"low.jpg"}, function(lowAsset)
                     local dimmer = image("FireLow", 5, lowAsset, WIDE / 2, HIGH / 2, WIDE, HIGH, {ImageTransparency = 0.98})
                     if loaded(dimmer) then low = dimmer else dimmer:Destroy() end
@@ -312,7 +315,6 @@ local function showIntro(parent)
         end)
 
         offer("camp", function()
-            ease(preview, 1.2, {ImageColor3 = WHITE}, 0, STYLE.Sine, DIRECTION.InOut)
             local shine = glow and image("Shine", 9, glow, FIRE[1], FIRE[2] - 110, 760, 620, {ImageColor3 = EMBER, ImageTransparency = 0.98})
             task.spawn(function()
                 local step, level, goal, shown = 0, 0.3, 0.3, 0
@@ -440,9 +442,11 @@ local function showIntro(parent)
         board("kixrbx", small, 1, glow, rgb(255, 70, 46), 1512, 236, 12)
         placeNames()
         local asset, snow = builtIn("camp.jpg"), builtIn("snow.png")
-        local preview = asset and image("Preview", 3, asset, WIDE / 2, HIGH / 2, WIDE, HIGH, {ImageTransparency = 0.98, ImageColor3 = rgb(110, 114, 134)})
+        local preview = asset and image("Preview", 3, asset, WIDE / 2, HIGH / 2, WIDE, HIGH, {ImageTransparency = 0.98})
         if snow then letItSnow(snow) end
-        if preview and loaded(preview, 4) then
+        if preview and loaded(preview, 6) then
+            preview.ImageTransparency = 0
+            visibleSince = os.clock()
             for _, name in ipairs(ART_FILES) do
                 task.spawn(function()
                     local ok, id = pcall(pictureOf, name)
@@ -453,6 +457,7 @@ local function showIntro(parent)
         elseif state ~= "dead" then
             if preview then preview:Destroy() end
             drawCamp(art)
+            visibleSince = os.clock()
         end
     end)
 
@@ -511,10 +516,8 @@ local function showIntro(parent)
     ease(camera, 2.6, {Scale = 1})
     slide.Position = offset(0, 24)
     ease(slide, 1, {Position = offset(0, 0)}, 0.1)
-    for index, text in ipairs({percent, status, follow}) do
-        text.TextTransparency = 1
-        ease(text, 0.7, {TextTransparency = 0}, 0.1 + index * 0.1)
-        ease(text.Shade, 0.7, {Transparency = 0.55}, 0.1 + index * 0.1)
+    for _, text in ipairs({percent, status, follow}) do
+        text.Shade.Transparency = 0.55
     end
 
     local function release()
@@ -578,6 +581,9 @@ local function showIntro(parent)
 
     local function hubReady()
         return (cardSeen or hubReturned) and not parent:FindFirstChild("KixHubStartupProgress")
+    end
+    function controller:waitUntilVisible()
+        while state == "open" and os.clock() - opened < 9 and not (visibleSince and os.clock() - visibleSince >= 1.8) do RunService.Heartbeat:Wait() end
     end
     function controller:hubFinished() hubReturned = true end
     function controller:sawHub() return cardSeen end
@@ -653,6 +659,9 @@ if not downloadOk or type(source) ~= "string" or source == "" then
     intro:fail("Download failed. Check your connection")
     return
 end
+
+intro:waitUntilVisible()
+if not isCurrent() then return end
 
 local chunk, compileError = loadstring(source)
 source = nil
