@@ -6,7 +6,14 @@ local ART_SOURCES = {
 }
 local ART_CACHE = "KixHub/loader_neon_v1_"
 local ART_FILES = {"back.jpg", "near.png", "glow.png", "car.png"}
-local FALLBACK_TIMEOUT = 120
+-- The screen stays this long, also when the hub behind it is ready sooner: it
+-- shows where to follow. A slower hub is waited for, up to LONGEST seconds.
+local SHOW_SECONDS, LONGEST = 15, 60
+-- When the bar is where: share of SHOW_SECONDS, percent, words.
+local STAGES = {
+    {0.08, 8, "Connecting"}, {0.22, 27, "Downloading hub"}, {0.31, 33, "Downloading hub"}, {0.46, 54, "Decrypting"},
+    {0.56, 61, "Loading features"}, {0.72, 82, "Loading features"}, {0.80, 87, "Preparing the menu"}, {0.91, 97, "Preparing the menu"},
+}
 
 local environment = getgenv()
 local Players = game:GetService("Players")
@@ -121,11 +128,13 @@ local function showIntro(parent)
         if layer.Name == "KixHubIntro" then layer:Destroy() end
     end
     local connections, controller = {}, {}
-    local state, target = "open", nil
+    local state = "open"
+    local opened, cardSeen, hubReturned = os.clock(), false, false
 
     local gui = make("ScreenGui", parent, "KixHubIntro", {
         IgnoreGuiInset = true, ScreenInsets = Enum.ScreenInsets.None, ClipToDeviceSafeArea = false,
-        ResetOnSpawn = false, DisplayOrder = 99998, ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
+        ResetOnSpawn = false, DisplayOrder = 1000000, -- over the hub, its loading card and its notices
+        ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
     })
     local root = frame(gui, "City", 1, NIGHT, {ClipsDescendants = true, Active = true})
     -- The art keeps 16:9 and always covers the screen; the camera drifts slowly.
@@ -366,31 +375,53 @@ local function showIntro(parent)
         status.Text, status.TextTransparency = text, 0.85
         ease(status, 0.25, {TextTransparency = 0}, 0, STYLE.Quad)
     end
-    function controller:setStatus(text) if state == "open" then showStatus(text) end end
-    function controller:setProgress(v, text)
-        if state ~= "open" or type(v) ~= "number" or v ~= v then return end
-        v = math.clamp(v, 0, 100)
-        if target and v < target then return end
-        if text then showStatus(text) end
-        if v == target then return end
-        target = v
+    local function moveTo(percentage, seconds, style)
         if glint.Visible then
             drift:Cancel()
             glint.Visible, head.Visible = false, true
         end
-        ease(value, 0.35, {Value = v}, 0, STYLE.Quad)
+        ease(value, seconds, {Value = percentage}, 0, style or STYLE.Sine, DIRECTION.InOut)
     end
+    -- The hub counts as ready once its own loading card came and went, or once
+    -- its script returned without leaving one.
+    local function hubReady()
+        return (cardSeen or hubReturned) and not parent:FindFirstChild("KixHubStartupProgress")
+    end
+    function controller:hubFinished() hubReturned = true end
+    function controller:sawHub() return cardSeen end
+    -- Clock time, not frames: building the hub makes the game stutter.
+    task.spawn(function()
+        local function waitUntil(seconds)
+            while state == "open" and os.clock() - opened < seconds do task.wait() end
+            return state == "open"
+        end
+        for _, stage in ipairs(STAGES) do
+            local finish = stage[1] * SHOW_SECONDS
+            showStatus(stage[3])
+            moveTo(stage[2], math.max(finish - (os.clock() - opened), 0.05))
+            if not waitUntil(finish) then return end
+        end
+        if not hubReady() then
+            showStatus("Almost ready")
+            while state == "open" and not hubReady() and os.clock() - opened < LONGEST do task.wait(0.1) end
+            if state ~= "open" then return end
+        end
+        showStatus("Launching")
+        moveTo(100, 0.7, STYLE.Quad)
+        if waitUntil(math.max(SHOW_SECONDS, os.clock() - opened + 1)) then controller:close() end
+    end)
     function controller:fail(message)
         if state ~= "open" then return end
         state = "error"
         drift:Cancel()
         glint.Visible = false
+        ease(value, 0.1, {Value = value.Value}) -- stop the bar where it is
         status.TextColor3 = rgb(255, 128, 142)
         status.Text = message or "Unable to load"
         task.delay(5, function() if state == "error" then controller:close() end end)
     end
     connections[#connections + 1] = parent.ChildAdded:Connect(function(child)
-        if child.Name == "KixHubStartupProgress" and child:IsA("ScreenGui") then controller:close() end
+        if child.Name == "KixHubStartupProgress" and child:IsA("ScreenGui") then cardSeen = true end
     end)
     return controller
 end
@@ -428,7 +459,6 @@ end
 local intro = showIntro(guiParent)
 environment.KixLoaderCleanup = function() intro:destroy() end
 
-intro:setStatus("Downloading hub")
 local downloadOk, source = pcall(function() return game:HttpGet(HUB_URL) end)
 if not isCurrent() then return end
 if not downloadOk or type(source) ~= "string" or source == "" then
@@ -436,10 +466,6 @@ if not downloadOk or type(source) ~= "string" or source == "" then
     intro:fail("Download failed. Check your connection")
     return
 end
-
-intro:setProgress(80, "Decrypting")
-task.wait(0.3)
-if not isCurrent() then return end
 
 local chunk, compileError = loadstring(source)
 source = nil
@@ -449,8 +475,10 @@ if type(chunk) ~= "function" then
     return
 end
 
-intro:setProgress(100, "Launching")
-task.delay(FALLBACK_TIMEOUT, function() intro:close() end)
+-- The hub loads behind the screen, which closes by itself.
 local runOk, runError = pcall(chunk)
-intro:close()
-if not runOk then warn("[KixHub Loader] Hub stopped with an error: " .. tostring(runError)) end
+if not runOk then
+    warn("[KixHub Loader] Hub stopped with an error: " .. tostring(runError))
+    if not intro:sawHub() then intro:fail("Could not open the hub") end
+end
+intro:hubFinished()
