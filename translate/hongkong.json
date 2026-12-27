@@ -4504,5 +4504,16 @@
   "This kid is already in your sack.": "呢個細路已經喺你個袋入面。",
   "Turn off Transfer Aura first.": "熄咗 Transfer Aura 先。",
   "The camera is busy with a fight. It moves to the kid right after.": "鏡頭打緊交用緊，打完就會轉去細路度。",
-  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Full Automation 而家忙緊，一得閒就會自動開始。"
+  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Full Automation 而家忙緊，一得閒就會自動開始。",
+  "KIXDEV owners can't be killed.": "KIXDEV 擁有者係殺唔到㗎。",
+  "{name} isn't using KIXDEV.": "{name} 冇用緊 KIXDEV。",
+  "Tap All again to kill all {count} KIXDEV users here.": "再撳一次「全部」，就會殺晒呢度 {count} 個 KIXDEV 用家。",
+  "YOU GOT ROCKED BY KIXDEV": "你畀 KIXDEV 用石頭砸中咗",
+  "The owner dropped something. You were standing under it.": "擁有者跌咗樣嘢，你啱啱好企喺下面。",
+  "Nothing personal. You just looked too comfortable.": "唔係針對你，只係你睇落太舒服。",
+  "Good news: you respawn. Bad news: so does the rock.": "好消息：你會重生。壞消息：嚿石都會。",
+  "YOU GOT LICKED BY KIXDEV": "你畀 KIXDEV 隻貓舔咗",
+  "The owner sent the cat. The cat chose you.": "擁有者派咗隻貓嚟，隻貓揀中咗你。",
+  "Nothing personal. You just looked tasty.": "唔係針對你，只係你睇落好好食。",
+  "Good news: you respawn. Bad news: the cat is still hungry.": "好消息：你會重生。壞消息：隻貓仲未飽。"
 }

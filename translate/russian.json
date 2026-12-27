@@ -4504,5 +4504,16 @@
   "This kid is already in your sack.": "Этот ребёнок уже у тебя в мешке.",
   "Turn off Transfer Aura first.": "Сначала выключи Transfer Aura.",
   "The camera is busy with a fight. It moves to the kid right after.": "Камера занята боем. Сразу после он будет на экране.",
-  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Полная автоматизация сейчас занята. Это запустится само, как только она освободится."
+  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Полная автоматизация сейчас занята. Это запустится само, как только она освободится.",
+  "KIXDEV owners can't be killed.": "Владельцев KIXDEV убить нельзя.",
+  "{name} isn't using KIXDEV.": "{name} не использует KIXDEV.",
+  "Tap All again to kill all {count} KIXDEV users here.": "Нажми «Все» ещё раз, чтобы убить всех пользователей KIXDEV здесь ({count}).",
+  "YOU GOT ROCKED BY KIXDEV": "KIXDEV УРОНИЛ НА ТЕБЯ КАМЕНЬ",
+  "The owner dropped something. You were standing under it.": "Владелец кое-что уронил. Прямо на тебя.",
+  "Nothing personal. You just looked too comfortable.": "Ничего личного. Просто ты слишком расслабился.",
+  "Good news: you respawn. Bad news: so does the rock.": "Хорошая новость: ты возродишься. Плохая: камень тоже.",
+  "YOU GOT LICKED BY KIXDEV": "ТЕБЯ ЛИЗНУЛ KIXDEV",
+  "The owner sent the cat. The cat chose you.": "Владелец прислал кота. Кот выбрал тебя.",
+  "Nothing personal. You just looked tasty.": "Ничего личного. Просто ты выглядишь вкусно.",
+  "Good news: you respawn. Bad news: the cat is still hungry.": "Хорошая новость: ты возродишься. Плохая: кот всё ещё голодный."
 }

@@ -4504,5 +4504,16 @@
   "This kid is already in your sack.": "هالطفل موجود في كيسك أصلاً.",
   "Turn off Transfer Aura first.": "طفّي Transfer Aura أول.",
   "The camera is busy with a fight. It moves to the kid right after.": "الكاميرا مشغولة بقتال. بتروح للطفل بعده على طول.",
-  "Full Automation is busy right now. This starts by itself once it has a free moment.": "التشغيل التلقائي الكامل مشغول الآن. هذي الميزة تبدأ لحالها أول ما يفضى."
+  "Full Automation is busy right now. This starts by itself once it has a free moment.": "التشغيل التلقائي الكامل مشغول الآن. هذي الميزة تبدأ لحالها أول ما يفضى.",
+  "KIXDEV owners can't be killed.": "ما تقدر تقتل ملاك KIXDEV.",
+  "{name} isn't using KIXDEV.": "{name} ما يستخدم KIXDEV.",
+  "Tap All again to kill all {count} KIXDEV users here.": "اضغط «الكل» مرة ثانية عشان تقتل كل مستخدمي KIXDEV هنا ({count}).",
+  "YOU GOT ROCKED BY KIXDEV": "KIXDEV رمى عليك صخرة",
+  "The owner dropped something. You were standing under it.": "المالك طاح منه شيء، وأنت كنت واقف تحته.",
+  "Nothing personal. You just looked too comfortable.": "مو شي شخصي، بس كان شكلك مرتاح زيادة.",
+  "Good news: you respawn. Bad news: so does the rock.": "الخبر الحلو: راح ترجع. الخبر الشين: الصخرة بعد راح ترجع.",
+  "YOU GOT LICKED BY KIXDEV": "قطة KIXDEV لحستك",
+  "The owner sent the cat. The cat chose you.": "المالك أرسل القطة، والقطة اختارتك أنت.",
+  "Nothing personal. You just looked tasty.": "مو شي شخصي، بس كان شكلك لذيذ.",
+  "Good news: you respawn. Bad news: the cat is still hungry.": "الخبر الحلو: راح ترجع. الخبر الشين: القطة لسه جوعانة."
 }

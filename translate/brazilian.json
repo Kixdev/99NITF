@@ -4504,5 +4504,16 @@
   "This kid is already in your sack.": "Essa criança já tá no seu saco.",
   "Turn off Transfer Aura first.": "Desliga o Transfer Aura primeiro.",
   "The camera is busy with a fight. It moves to the kid right after.": "A câmera tá ocupada com uma luta. Ela vai pra criança logo depois.",
-  "Full Automation is busy right now. This starts by itself once it has a free moment.": "A Automação completa tá ocupada agora. Isso começa sozinho assim que ela tiver uma folga."
+  "Full Automation is busy right now. This starts by itself once it has a free moment.": "A Automação completa tá ocupada agora. Isso começa sozinho assim que ela tiver uma folga.",
+  "KIXDEV owners can't be killed.": "Não dá pra matar os donos do KIXDEV.",
+  "{name} isn't using KIXDEV.": "{name} não tá usando KIXDEV.",
+  "Tap All again to kill all {count} KIXDEV users here.": "Toca em Tudo de novo pra matar os {count} usuários do KIXDEV daqui.",
+  "YOU GOT ROCKED BY KIXDEV": "VOCÊ LEVOU UMA PEDRADA DO KIXDEV",
+  "The owner dropped something. You were standing under it.": "O dono deixou cair uma coisa. Você tava bem embaixo.",
+  "Nothing personal. You just looked too comfortable.": "Nada pessoal. Você só parecia confortável demais.",
+  "Good news: you respawn. Bad news: so does the rock.": "Notícia boa: você renasce. Notícia ruim: a pedra também.",
+  "YOU GOT LICKED BY KIXDEV": "VOCÊ FOI LAMBIDO PELO KIXDEV",
+  "The owner sent the cat. The cat chose you.": "O dono mandou o gato. O gato escolheu você.",
+  "Nothing personal. You just looked tasty.": "Nada pessoal. Você só parecia gostoso.",
+  "Good news: you respawn. Bad news: the cat is still hungry.": "Notícia boa: você renasce. Notícia ruim: o gato ainda tá com fome."
 }

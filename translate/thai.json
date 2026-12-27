@@ -4504,5 +4504,16 @@
   "This kid is already in your sack.": "เด็กคนนี้อยู่ในกระสอบของคุณแล้ว",
   "Turn off Transfer Aura first.": "ปิด Transfer Aura ก่อนนะ",
   "The camera is busy with a fight. It moves to the kid right after.": "กล้องกำลังใช้สู้อยู่ เสร็จแล้วจะย้ายไปหาเด็กทันที",
-  "Full Automation is busy right now. This starts by itself once it has a free moment.": "ออโต้เต็มรูปแบบกำลังยุ่งอยู่ เดี๋ยวพอว่างแล้วจะเริ่มเองเลย"
+  "Full Automation is busy right now. This starts by itself once it has a free moment.": "ออโต้เต็มรูปแบบกำลังยุ่งอยู่ เดี๋ยวพอว่างแล้วจะเริ่มเองเลย",
+  "KIXDEV owners can't be killed.": "ฆ่าเจ้าของ KIXDEV ไม่ได้นะ",
+  "{name} isn't using KIXDEV.": "{name} ไม่ได้ใช้ KIXDEV",
+  "Tap All again to kill all {count} KIXDEV users here.": "กดทั้งหมดอีกทีเพื่อฆ่าผู้ใช้ KIXDEV ทั้ง {count} คนที่นี่",
+  "YOU GOT ROCKED BY KIXDEV": "โดนหินของ KIXDEV ทับเข้าให้แล้ว",
+  "The owner dropped something. You were standing under it.": "เจ้าของทำของหล่น แล้วคุณดันยืนอยู่ข้างใต้พอดี",
+  "Nothing personal. You just looked too comfortable.": "ไม่ได้มีอะไรส่วนตัวนะ แค่ดูสบายเกินไปหน่อย",
+  "Good news: you respawn. Bad news: so does the rock.": "ข่าวดี: คุณเกิดใหม่ได้ ข่าวร้าย: หินก็ด้วย",
+  "YOU GOT LICKED BY KIXDEV": "โดนแมว KIXDEV เลียเข้าให้แล้ว",
+  "The owner sent the cat. The cat chose you.": "เจ้าของส่งแมวมา แล้วแมวก็เลือกคุณ",
+  "Nothing personal. You just looked tasty.": "ไม่ได้มีอะไรส่วนตัวนะ แค่ดูน่าอร่อย",
+  "Good news: you respawn. Bad news: the cat is still hungry.": "ข่าวดี: คุณเกิดใหม่ได้ ข่าวร้าย: แมวยังหิวอยู่"
 }

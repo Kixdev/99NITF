@@ -4504,5 +4504,16 @@
   "This kid is already in your sack.": "Nasa sako mo na ang batang ito.",
   "Turn off Transfer Aura first.": "I-off muna ang Transfer Aura.",
   "The camera is busy with a fight. It moves to the kid right after.": "Ginagamit pa sa laban ang camera. Lilipat ito sa bata pagkatapos.",
-  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Busy pa ang Full Automation ngayon. Kusa itong magsisimula pag may bakanteng oras na."
+  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Busy pa ang Full Automation ngayon. Kusa itong magsisimula pag may bakanteng oras na.",
+  "KIXDEV owners can't be killed.": "Hindi pwedeng i-kill ang mga owner ng KIXDEV.",
+  "{name} isn't using KIXDEV.": "Hindi gumagamit ng KIXDEV si {name}.",
+  "Tap All again to kill all {count} KIXDEV users here.": "Pindutin ulit ang All para i-kill ang lahat ng {count} KIXDEV user dito.",
+  "YOU GOT ROCKED BY KIXDEV": "NABAGSAKAN KA NG BATO NG KIXDEV",
+  "The owner dropped something. You were standing under it.": "May nahulog ang owner. Ikaw yung nasa ilalim.",
+  "Nothing personal. You just looked too comfortable.": "Walang personalan. Masyado ka lang mukhang relaxed.",
+  "Good news: you respawn. Bad news: so does the rock.": "Good news: magre-respawn ka. Bad news: pati yung bato.",
+  "YOU GOT LICKED BY KIXDEV": "DINILAAN KA NG KIXDEV",
+  "The owner sent the cat. The cat chose you.": "Pinadala ng owner yung pusa. Ikaw ang pinili ng pusa.",
+  "Nothing personal. You just looked tasty.": "Walang personalan. Mukha ka lang masarap.",
+  "Good news: you respawn. Bad news: the cat is still hungry.": "Good news: magre-respawn ka. Bad news: gutom pa yung pusa."
 }

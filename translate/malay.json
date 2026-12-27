@@ -4504,5 +4504,16 @@
   "This kid is already in your sack.": "Budak ni dah ada dalam guni kau.",
   "Turn off Transfer Aura first.": "Tutup Transfer Aura dulu.",
   "The camera is busy with a fight. It moves to the kid right after.": "Kamera tengah dipakai untuk lawan. Lepas tu terus pergi ke budak tu.",
-  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Full Automation tengah sibuk sekarang. Benda ni jalan sendiri bila dia dah lapang."
+  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Full Automation tengah sibuk sekarang. Benda ni jalan sendiri bila dia dah lapang.",
+  "KIXDEV owners can't be killed.": "Owner KIXDEV tak boleh di-kill.",
+  "{name} isn't using KIXDEV.": "{name} tak guna KIXDEV.",
+  "Tap All again to kill all {count} KIXDEV users here.": "Tekan Semua sekali lagi untuk kill {count} user KIXDEV kat sini.",
+  "YOU GOT ROCKED BY KIXDEV": "KAU KENA HEMPAP BATU KIXDEV",
+  "The owner dropped something. You were standing under it.": "Owner terjatuhkan sesuatu. Kau pulak ada kat bawah.",
+  "Nothing personal. You just looked too comfortable.": "Bukan hal peribadi. Kau cuma nampak selesa sangat.",
+  "Good news: you respawn. Bad news: so does the rock.": "Berita baik: kau respawn. Berita buruk: batu tu pun sama.",
+  "YOU GOT LICKED BY KIXDEV": "KAU KENA JILAT KIXDEV",
+  "The owner sent the cat. The cat chose you.": "Owner hantar kucing. Kucing tu pilih kau.",
+  "Nothing personal. You just looked tasty.": "Bukan hal peribadi. Kau cuma nampak sedap.",
+  "Good news: you respawn. Bad news: the cat is still hungry.": "Berita baik: kau respawn. Berita buruk: kucing tu masih lapar."
 }

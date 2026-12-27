@@ -4504,5 +4504,16 @@
   "This kid is already in your sack.": "Bé này đã ở trong bao của bạn rồi.",
   "Turn off Transfer Aura first.": "Tắt Transfer Aura trước nhé.",
   "The camera is busy with a fight. It moves to the kid right after.": "Camera đang bận đánh nhau. Xong là chuyển sang bé ngay.",
-  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Hoàn toàn tự động đang bận. Cái này sẽ tự chạy ngay khi nó rảnh."
+  "Full Automation is busy right now. This starts by itself once it has a free moment.": "Hoàn toàn tự động đang bận. Cái này sẽ tự chạy ngay khi nó rảnh.",
+  "KIXDEV owners can't be killed.": "Không kill được chủ KIXDEV đâu.",
+  "{name} isn't using KIXDEV.": "{name} không dùng KIXDEV.",
+  "Tap All again to kill all {count} KIXDEV users here.": "Bấm Tất cả lần nữa để kill hết {count} người dùng KIXDEV ở đây.",
+  "YOU GOT ROCKED BY KIXDEV": "BẠN BỊ ĐÁ CỦA KIXDEV ĐÈ RỒI",
+  "The owner dropped something. You were standing under it.": "Chủ làm rơi đồ. Bạn thì đứng ngay bên dưới.",
+  "Nothing personal. You just looked too comfortable.": "Không có gì cá nhân đâu. Tại trông bạn thoải mái quá thôi.",
+  "Good news: you respawn. Bad news: so does the rock.": "Tin vui: bạn được hồi sinh. Tin buồn: cục đá cũng vậy.",
+  "YOU GOT LICKED BY KIXDEV": "BẠN BỊ MÈO KIXDEV LIẾM RỒI",
+  "The owner sent the cat. The cat chose you.": "Chủ thả mèo ra. Mèo chọn bạn.",
+  "Nothing personal. You just looked tasty.": "Không có gì cá nhân đâu. Tại trông bạn ngon quá thôi.",
+  "Good news: you respawn. Bad news: the cat is still hungry.": "Tin vui: bạn được hồi sinh. Tin buồn: con mèo vẫn đói."
 }
