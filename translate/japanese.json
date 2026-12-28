@@ -4515,5 +4515,8 @@
   "YOU GOT LICKED BY KIXDEV": "KIXDEVの猫になめられた！",
   "The owner sent the cat. The cat chose you.": "オーナーが猫を送った。猫はキミを選んだ。",
   "Nothing personal. You just looked tasty.": "恨みはないよ。おいしそうに見えただけ。",
-  "Good news: you respawn. Bad news: the cat is still hungry.": "いい知らせ：キミは復活する。悪い知らせ：猫はまだ腹ペコ。"
+  "Good news: you respawn. Bad news: the cat is still hungry.": "いい知らせ：キミは復活する。悪い知らせ：猫はまだ腹ペコ。",
+  "Stronghold raid first. The map reveal goes on by itself after that.": "先にStronghold攻略するね。終わったらマップ公開は自動で続くよ。",
+  "Something went wrong. It tries again by itself soon": "なんかエラー出た。もうすぐ自動でやり直すよ",
+  "Flying the map until the Stronghold loads": "Strongholdが読み込まれるまでマップを飛び回り中"
 }

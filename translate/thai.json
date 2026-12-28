@@ -4515,5 +4515,8 @@
   "YOU GOT LICKED BY KIXDEV": "โดนแมว KIXDEV เลียเข้าให้แล้ว",
   "The owner sent the cat. The cat chose you.": "เจ้าของส่งแมวมา แล้วแมวก็เลือกคุณ",
   "Nothing personal. You just looked tasty.": "ไม่ได้มีอะไรส่วนตัวนะ แค่ดูน่าอร่อย",
-  "Good news: you respawn. Bad news: the cat is still hungry.": "ข่าวดี: คุณเกิดใหม่ได้ ข่าวร้าย: แมวยังหิวอยู่"
+  "Good news: you respawn. Bad news: the cat is still hungry.": "ข่าวดี: คุณเกิดใหม่ได้ ข่าวร้าย: แมวยังหิวอยู่",
+  "Stronghold raid first. The map reveal goes on by itself after that.": "ลุย Stronghold ก่อนนะ เสร็จแล้วเปิดแมพจะไปต่อเอง",
+  "Something went wrong. It tries again by itself soon": "มีอะไรพลาดนิดหน่อย เดี๋ยวลองใหม่เอง",
+  "Flying the map until the Stronghold loads": "บินเปิดแมพไปเรื่อยๆ จนกว่า Stronghold จะโหลด"
 }

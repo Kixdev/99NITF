@@ -4515,5 +4515,8 @@
   "YOU GOT LICKED BY KIXDEV": "ТЕБЯ ЛИЗНУЛ KIXDEV",
   "The owner sent the cat. The cat chose you.": "Владелец прислал кота. Кот выбрал тебя.",
   "Nothing personal. You just looked tasty.": "Ничего личного. Просто ты выглядишь вкусно.",
-  "Good news: you respawn. Bad news: the cat is still hungry.": "Хорошая новость: ты возродишься. Плохая: кот всё ещё голодный."
+  "Good news: you respawn. Bad news: the cat is still hungry.": "Хорошая новость: ты возродишься. Плохая: кот всё ещё голодный.",
+  "Stronghold raid first. The map reveal goes on by itself after that.": "Сначала рейд на Stronghold. Потом открытие карты продолжится само.",
+  "Something went wrong. It tries again by itself soon": "Что-то пошло не так. Скоро само попробует ещё раз",
+  "Flying the map until the Stronghold loads": "Летаем по карте, пока не прогрузится Stronghold"
 }

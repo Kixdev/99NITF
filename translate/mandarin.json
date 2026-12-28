@@ -4515,5 +4515,8 @@
   "YOU GOT LICKED BY KIXDEV": "你被 KIXDEV 的猫舔了",
   "The owner sent the cat. The cat chose you.": "主人派来了猫，猫选中了你。",
   "Nothing personal. You just looked tasty.": "不是针对你，只是你看起来很好吃。",
-  "Good news: you respawn. Bad news: the cat is still hungry.": "好消息：你会复活。坏消息：猫还没吃饱。"
+  "Good news: you respawn. Bad news: the cat is still hungry.": "好消息：你会复活。坏消息：猫还没吃饱。",
+  "Stronghold raid first. The map reveal goes on by itself after that.": "先打Stronghold，打完地图会自己接着开。",
+  "Something went wrong. It tries again by itself soon": "出了点问题，等会儿会自己再试",
+  "Flying the map until the Stronghold loads": "飞着开地图，直到Stronghold加载出来"
 }
