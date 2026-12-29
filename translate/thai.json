@@ -4740,5 +4740,21 @@
   "Continue Planting": "ปลูกต่อ",
   "Fill Empty Spots": "เติมจุดว่าง",
   "Chop Aura will not cut them.": "Chop Aura จะไม่ตัด",
-  "Plant them": "ลงมือปลูก"
+  "Plant them": "ลงมือปลูก",
+  "Message from KIXDEV": "ข้อความจาก KIXDEV",
+  "Owner Notify Target": "เป้าหมายแจ้งเตือนจาก Owner",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "ใส่ username หรือ user ID คั่นด้วยจุลภาค พิมพ์ all เพื่อส่งหาผู้ใช้ KIXDEV ทุกคน",
+  "Owner Notify Message": "ข้อความแจ้งเตือนจาก Owner",
+  "Shows once on their screen, in any server. Can take a few minutes.": "ขึ้นบนจอเขาครั้งเดียว อยู่เซิร์ฟไหนก็ได้ อาจช้าไม่กี่นาที",
+  "Owner Notify Key": "คีย์แจ้งเตือนของ Owner",
+  "Your secret key. Saved on this device only.": "คีย์ลับของคุณ เก็บไว้ในเครื่องนี้เท่านั้น",
+  "Send Owner Notify": "ส่งแจ้งเตือนจาก Owner",
+  "Owner Notify": "แจ้งเตือนจาก Owner",
+  "Tap again to send this to every KIXDEV user.": "แตะอีกทีเพื่อส่งหาผู้ใช้ KIXDEV ทุกคน",
+  "Sent. It shows up within a few minutes.": "ส่งแล้ว เดี๋ยวขึ้นในไม่กี่นาที",
+  "Wrong key.": "คีย์ผิด",
+  "Fill in the target, the message and the key first.": "ใส่เป้าหมาย ข้อความ แล้วก็คีย์ก่อนนะ",
+  "That user wasn't found.": "หาผู้ใช้คนนั้นไม่เจอ",
+  "Message too long (300 characters max).": "ข้อความยาวไป (สูงสุด 300 ตัวอักษร)",
+  "MESSAGE FROM KIXDEV": "ข้อความจาก KIXDEV"
 }

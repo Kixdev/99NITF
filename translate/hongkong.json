@@ -4740,5 +4740,21 @@
   "Continue Planting": "繼續種",
   "Fill Empty Spots": "填滿空位",
   "Chop Aura will not cut them.": "Chop Aura 唔會斬佢哋。",
-  "Plant them": "開始種"
+  "Plant them": "開始種",
+  "Message from KIXDEV": "KIXDEV 發嚟嘅訊息",
+  "Owner Notify Target": "Owner 通知對象",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "填用戶名或者用戶 ID，用逗號隔開。打 all 就發俾所有 KIXDEV 用戶。",
+  "Owner Notify Message": "Owner 通知內容",
+  "Shows once on their screen, in any server. Can take a few minutes.": "喺邊個伺服器都得，只會喺對方畫面彈一次。可能要等幾分鐘。",
+  "Owner Notify Key": "Owner 通知密鑰",
+  "Your secret key. Saved on this device only.": "你嘅秘密密鑰，淨係存喺呢部機。",
+  "Send Owner Notify": "發送 Owner 通知",
+  "Owner Notify": "Owner 通知",
+  "Tap again to send this to every KIXDEV user.": "再撳一下就發俾所有 KIXDEV 用戶。",
+  "Sent. It shows up within a few minutes.": "發咗喇，幾分鐘內會彈出嚟。",
+  "Wrong key.": "密鑰唔啱。",
+  "Fill in the target, the message and the key first.": "填咗對象、訊息同密鑰先。",
+  "That user wasn't found.": "搵唔到呢個用戶。",
+  "Message too long (300 characters max).": "訊息太長喇（最多 300 個字）。",
+  "MESSAGE FROM KIXDEV": "KIXDEV 發嚟嘅訊息"
 }

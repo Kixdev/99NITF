@@ -4740,5 +4740,21 @@
   "Continue Planting": "Ituloy ang Tanim",
   "Fill Empty Spots": "Punan ang Bakante",
   "Chop Aura will not cut them.": "Hindi sila puputulin ng Chop Aura.",
-  "Plant them": "Magtanim"
+  "Plant them": "Magtanim",
+  "Message from KIXDEV": "Mensahe mula sa KIXDEV",
+  "Owner Notify Target": "Target ng Owner Notif",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "Username o user ID, paghiwalayin ng kuwit. I-type ang all para sa lahat ng KIXDEV user.",
+  "Owner Notify Message": "Mensahe ng Owner Notif",
+  "Shows once on their screen, in any server. Can take a few minutes.": "Isang beses lang lalabas sa screen nila, kahit saang server. Pwedeng abutin ng ilang minuto.",
+  "Owner Notify Key": "Key ng Owner Notif",
+  "Your secret key. Saved on this device only.": "Secret key mo. Dito lang sa device na 'to naka-save.",
+  "Send Owner Notify": "I-send ang Owner Notif",
+  "Owner Notify": "Owner Notif",
+  "Tap again to send this to every KIXDEV user.": "I-tap ulit para i-send sa lahat ng KIXDEV user.",
+  "Sent. It shows up within a few minutes.": "Na-send na. Lalabas 'yan sa loob ng ilang minuto.",
+  "Wrong key.": "Mali ang key.",
+  "Fill in the target, the message and the key first.": "Ilagay muna ang target, mensahe, at key.",
+  "That user wasn't found.": "Hindi nahanap ang user na 'yan.",
+  "Message too long (300 characters max).": "Masyadong mahaba ang mensahe (300 character max).",
+  "MESSAGE FROM KIXDEV": "MENSAHE MULA SA KIXDEV"
 }

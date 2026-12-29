@@ -4740,5 +4740,21 @@
   "Continue Planting": "Continuar Plantando",
   "Fill Empty Spots": "Preencher Vazios",
   "Chop Aura will not cut them.": "O Chop Aura não vai cortar elas.",
-  "Plant them": "Planta"
+  "Plant them": "Planta",
+  "Message from KIXDEV": "Mensagem da KIXDEV",
+  "Owner Notify Target": "Alvo do aviso do owner",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "Nome de usuário ou ID, separados por vírgula. Digita all pra todo mundo que usa KIXDEV.",
+  "Owner Notify Message": "Mensagem do aviso do owner",
+  "Shows once on their screen, in any server. Can take a few minutes.": "Aparece uma vez na tela da pessoa, em qualquer servidor. Pode demorar uns minutos.",
+  "Owner Notify Key": "Chave do aviso do owner",
+  "Your secret key. Saved on this device only.": "Sua chave secreta. Fica salva só neste aparelho.",
+  "Send Owner Notify": "Enviar aviso do owner",
+  "Owner Notify": "Aviso do owner",
+  "Tap again to send this to every KIXDEV user.": "Toca de novo pra enviar pra todo mundo que usa KIXDEV.",
+  "Sent. It shows up within a few minutes.": "Enviado. Aparece em alguns minutos.",
+  "Wrong key.": "Chave errada.",
+  "Fill in the target, the message and the key first.": "Preenche o alvo, a mensagem e a chave primeiro.",
+  "That user wasn't found.": "Esse usuário não foi encontrado.",
+  "Message too long (300 characters max).": "Mensagem grande demais (máximo de 300 caracteres).",
+  "MESSAGE FROM KIXDEV": "MENSAGEM DA KIXDEV"
 }

@@ -4740,5 +4740,21 @@
   "Continue Planting": "Продолжить посадку",
   "Fill Empty Spots": "Заполнить пустые",
   "Chop Aura will not cut them.": "Chop Aura их не срубит.",
-  "Plant them": "Посади"
+  "Plant them": "Посади",
+  "Message from KIXDEV": "Сообщение от KIXDEV",
+  "Owner Notify Target": "Кому уведомление от owner",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "Ник или user ID через запятую. Напиши all, чтобы отправить всем, кто юзает KIXDEV.",
+  "Owner Notify Message": "Текст уведомления от owner",
+  "Shows once on their screen, in any server. Can take a few minutes.": "Появится у них один раз, на любом сервере. Может прийти через пару минут.",
+  "Owner Notify Key": "Ключ для уведомлений owner",
+  "Your secret key. Saved on this device only.": "Твой секретный ключ. Хранится только на этом устройстве.",
+  "Send Owner Notify": "Отправить уведомление owner",
+  "Owner Notify": "Уведомление owner",
+  "Tap again to send this to every KIXDEV user.": "Нажми ещё раз, чтобы отправить всем, кто юзает KIXDEV.",
+  "Sent. It shows up within a few minutes.": "Отправлено. Появится через пару минут.",
+  "Wrong key.": "Неверный ключ.",
+  "Fill in the target, the message and the key first.": "Сначала укажи получателя, текст и ключ.",
+  "That user wasn't found.": "Такой игрок не найден.",
+  "Message too long (300 characters max).": "Слишком длинное сообщение (максимум 300 символов).",
+  "MESSAGE FROM KIXDEV": "СООБЩЕНИЕ ОТ KIXDEV"
 }

@@ -4740,5 +4740,21 @@
   "Continue Planting": "Terusna Nandur",
   "Fill Empty Spots": "Isi sing Kosong",
   "Chop Aura will not cut them.": "Chop Aura ora bakal negor.",
-  "Plant them": "Tandur"
+  "Plant them": "Tandur",
+  "Message from KIXDEV": "Pesen saka KIXDEV",
+  "Owner Notify Target": "Tujuan Notif Owner",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "Username utawa user ID, pisahno nganggo koma. Ketik all kanggo kabeh user KIXDEV.",
+  "Owner Notify Message": "Isi Notif Owner",
+  "Shows once on their screen, in any server. Can take a few minutes.": "Metu pisan ing layare, server ngendi wae. Iso telat sawetara menit.",
+  "Owner Notify Key": "Kunci Notif Owner",
+  "Your secret key. Saved on this device only.": "Kunci rahasiamu. Mung disimpen ing piranti iki.",
+  "Send Owner Notify": "Kirim Notif Owner",
+  "Owner Notify": "Notif Owner",
+  "Tap again to send this to every KIXDEV user.": "Pencet maneh kanggo ngirim menyang kabeh user KIXDEV.",
+  "Sent. It shows up within a few minutes.": "Wis kekirim. Metu sawetara menit maneh.",
+  "Wrong key.": "Kuncine salah.",
+  "Fill in the target, the message and the key first.": "Isinen dhisik tujuan, pesen, karo kuncine.",
+  "That user wasn't found.": "User kuwi ora ketemu.",
+  "Message too long (300 characters max).": "Pesene kedawan (paling akeh 300 karakter).",
+  "MESSAGE FROM KIXDEV": "PESEN SAKA KIXDEV"
 }

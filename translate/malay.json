@@ -4740,5 +4740,21 @@
   "Continue Planting": "Sambung Tanam",
   "Fill Empty Spots": "Isi Tempat Kosong",
   "Chop Aura will not cut them.": "Chop Aura takkan tebang.",
-  "Plant them": "Tanam"
+  "Plant them": "Tanam",
+  "Message from KIXDEV": "Mesej daripada KIXDEV",
+  "Owner Notify Target": "Sasaran Notis Owner",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "Username atau user ID, asingkan dengan koma. Taip all untuk semua user KIXDEV.",
+  "Owner Notify Message": "Isi Notis Owner",
+  "Shows once on their screen, in any server. Can take a few minutes.": "Keluar sekali je kat skrin diorang, mana-mana server. Boleh lambat beberapa minit.",
+  "Owner Notify Key": "Kunci Notis Owner",
+  "Your secret key. Saved on this device only.": "Kunci rahsia kau. Simpan kat peranti ni je.",
+  "Send Owner Notify": "Hantar Notis Owner",
+  "Owner Notify": "Notis Owner",
+  "Tap again to send this to every KIXDEV user.": "Tekan lagi untuk hantar kat semua user KIXDEV.",
+  "Sent. It shows up within a few minutes.": "Dah hantar. Keluar dalam beberapa minit.",
+  "Wrong key.": "Kunci salah.",
+  "Fill in the target, the message and the key first.": "Isi sasaran, mesej dan kunci dulu.",
+  "That user wasn't found.": "User tu tak jumpa.",
+  "Message too long (300 characters max).": "Mesej panjang sangat (maksimum 300 aksara).",
+  "MESSAGE FROM KIXDEV": "MESEJ DARIPADA KIXDEV"
 }

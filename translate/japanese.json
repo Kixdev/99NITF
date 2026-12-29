@@ -4740,5 +4740,21 @@
   "Continue Planting": "続きを植える",
   "Fill Empty Spots": "空きを埋める",
   "Chop Aura will not cut them.": "Chop Auraは切らないよ。",
-  "Plant them": "植えよう"
+  "Plant them": "植えよう",
+  "Message from KIXDEV": "KIXDEVからのメッセージ",
+  "Owner Notify Target": "オーナー通知の宛先",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "ユーザー名かユーザーIDをカンマ区切りで。allと入れるとKIXDEVユーザー全員に届くよ。",
+  "Owner Notify Message": "オーナー通知の内容",
+  "Shows once on their screen, in any server. Can take a few minutes.": "どのサーバーにいても相手の画面に1回だけ出るよ。数分かかることもあるよ。",
+  "Owner Notify Key": "オーナー通知のキー",
+  "Your secret key. Saved on this device only.": "自分だけの秘密キー。この端末にだけ保存されるよ。",
+  "Send Owner Notify": "オーナー通知を送る",
+  "Owner Notify": "オーナー通知",
+  "Tap again to send this to every KIXDEV user.": "もう一回タップするとKIXDEVユーザー全員に送るよ。",
+  "Sent. It shows up within a few minutes.": "送ったよ。数分以内に表示されるよ。",
+  "Wrong key.": "キーが違うよ。",
+  "Fill in the target, the message and the key first.": "先に宛先、メッセージ、キーを入れてね。",
+  "That user wasn't found.": "そのユーザーは見つからなかったよ。",
+  "Message too long (300 characters max).": "メッセージが長すぎるよ(最大300文字)。",
+  "MESSAGE FROM KIXDEV": "KIXDEVからのメッセージ"
 }

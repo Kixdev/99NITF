@@ -4740,5 +4740,21 @@
   "Continue Planting": "Trồng Tiếp",
   "Fill Empty Spots": "Lấp Chỗ Trống",
   "Chop Aura will not cut them.": "Chop Aura sẽ không chặt.",
-  "Plant them": "Trồng thôi"
+  "Plant them": "Trồng thôi",
+  "Message from KIXDEV": "Tin nhắn từ KIXDEV",
+  "Owner Notify Target": "Người nhận thông báo Owner",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "Username hoặc user ID, cách nhau bằng dấu phẩy. Gõ all để gửi cho mọi user KIXDEV.",
+  "Owner Notify Message": "Nội dung thông báo Owner",
+  "Shows once on their screen, in any server. Can take a few minutes.": "Hiện một lần trên màn hình họ, server nào cũng được. Có thể trễ vài phút.",
+  "Owner Notify Key": "Khóa thông báo Owner",
+  "Your secret key. Saved on this device only.": "Khóa bí mật của bạn. Chỉ lưu trên máy này.",
+  "Send Owner Notify": "Gửi thông báo Owner",
+  "Owner Notify": "Thông báo Owner",
+  "Tap again to send this to every KIXDEV user.": "Chạm lần nữa để gửi cho mọi user KIXDEV.",
+  "Sent. It shows up within a few minutes.": "Gửi rồi. Vài phút nữa sẽ hiện.",
+  "Wrong key.": "Sai khóa rồi.",
+  "Fill in the target, the message and the key first.": "Điền người nhận, tin nhắn và khóa trước đã.",
+  "That user wasn't found.": "Không tìm thấy user đó.",
+  "Message too long (300 characters max).": "Tin nhắn dài quá (tối đa 300 ký tự).",
+  "MESSAGE FROM KIXDEV": "TIN NHẮN TỪ KIXDEV"
 }

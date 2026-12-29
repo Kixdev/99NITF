@@ -4740,5 +4740,21 @@
   "Continue Planting": "كمّل الزرع",
   "Fill Empty Spots": "عبّي الأماكن الفاضية",
   "Chop Aura will not cut them.": "Chop Aura ما راح يقطعها.",
-  "Plant them": "ازرع"
+  "Plant them": "ازرع",
+  "Message from KIXDEV": "رسالة من KIXDEV",
+  "Owner Notify Target": "مين يوصله إشعار الـ Owner",
+  "Username or user ID, separated by commas. Type all for every KIXDEV user.": "اسم المستخدم أو الـ ID، وافصل بينهم بفاصلة. اكتب all عشان يوصل لكل مستخدمي KIXDEV.",
+  "Owner Notify Message": "نص إشعار الـ Owner",
+  "Shows once on their screen, in any server. Can take a few minutes.": "يطلع مرة وحدة على شاشتهم بأي سيرفر. ممكن يتأخر كم دقيقة.",
+  "Owner Notify Key": "مفتاح إشعار الـ Owner",
+  "Your secret key. Saved on this device only.": "مفتاحك السري. ينحفظ على هالجهاز بس.",
+  "Send Owner Notify": "إرسال إشعار الـ Owner",
+  "Owner Notify": "إشعار الـ Owner",
+  "Tap again to send this to every KIXDEV user.": "اضغط مرة ثانية عشان ترسله لكل مستخدمي KIXDEV.",
+  "Sent. It shows up within a few minutes.": "انرسل. بيطلع خلال كم دقيقة.",
+  "Wrong key.": "المفتاح غلط.",
+  "Fill in the target, the message and the key first.": "عبّي المستلم والرسالة والمفتاح أول.",
+  "That user wasn't found.": "ما لقينا هالمستخدم.",
+  "Message too long (300 characters max).": "الرسالة طويلة مرة (الحد 300 حرف).",
+  "MESSAGE FROM KIXDEV": "رسالة من KIXDEV"
 }
