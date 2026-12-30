@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "Lagi jalan ke Hari {n}. Sisa malam: sekitar {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "Pas di Target hari kamu, KIXDEV bawa kamu ke lobby, terus mulai ronde baru. Kasur terakhir nunggu beberapa malam biar angkanya pas.",
   "Day {n} reached. Going to the lobby.": "Hari {n} udah kena. Balik ke lobby.",
-  "Day goal reached. The next round starts now.": "Target hari udah kena. Ronde berikutnya mulai sekarang."
+  "Day goal reached. The next round starts now.": "Target hari udah kena. Ronde berikutnya mulai sekarang.",
+  "Touch Fling All": "Fling Senggol All",
+  "Walk into {name} to send them flying.": "Senggol {name} biar dia mental.",
+  "Touch Fling is off for {name}.": "Fling Senggol buat {name} mati.",
+  "Touch Fling All is off.": "Fling Senggol All mati.",
+  "Touch Fling All is still on, so {name} can fly too.": "Fling Senggol All masih nyala, jadi {name} tetep bisa mental.",
+  "Someone else is too close, so nobody flies yet.": "Ada orang lain yang kedeketan, jadi belum ada yang mental dulu.",
+  "Fling Touch": "Sentuh untuk Lempar",
+  "Fling This Player": "Lempar Player ini Saja",
+  "Fling Touch is off.": "Sentuh untuk Lempar mati.",
+  "Fling Touch is still on, so {name} can fly too.": "Sentuh untuk Lempar masih nyala, jadi {name} tetep bisa mental.",
+  "{name} is off the fling list.": "{name} udah gak jadi target lempar.",
+  "Waiting for {name} to make a party.": "Nunggu {name} bikin party.",
+  "You're in {name}'s party.": "Kamu udah masuk party {name}.",
+  "{name}'s party is full.": "Party {name} udah penuh.",
+  "{name} left the party, so you left too.": "{name} keluar dari party, jadi kamu ikut keluar.",
+  "Join is off.": "Join mati."
 }

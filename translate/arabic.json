@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "في الطريق لليوم {n}. الليالي الباقية تقريبًا: {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "بالضبط عند هدف أيامك ياخذك KIXDEV للوبي ثم يبدأ جولة جديدة. آخر سرير ينتظر كم ليلة عشان يضبط الرقم.",
   "Day {n} reached. Going to the lobby.": "وصلنا اليوم {n}. راجعين للوبي.",
-  "Day goal reached. The next round starts now.": "وصلت هدف الأيام. الجولة الجاية تبدأ الحين."
+  "Day goal reached. The next round starts now.": "وصلت هدف الأيام. الجولة الجاية تبدأ الحين.",
+  "Touch Fling All": "طيران باللمس للكل",
+  "Walk into {name} to send them flying.": "اصدم {name} وخلّيه يطير.",
+  "Touch Fling is off for {name}.": "الطيران باللمس مطفّي لـ {name}.",
+  "Touch Fling All is off.": "الطيران باللمس للكل مطفّي.",
+  "Touch Fling All is still on, so {name} can fly too.": "الطيران باللمس للكل لسا شغّال، يعني {name} ممكن يطير برضو.",
+  "Someone else is too close, so nobody flies yet.": "في حدا ثاني قريب كثير، فما حدا رح يطير هلأ.",
+  "Fling Touch": "المس وطيّر",
+  "Fling This Player": "طيّر هاللاعب بس",
+  "Fling Touch is off.": "المس وطيّر مطفّي.",
+  "Fling Touch is still on, so {name} can fly too.": "المس وطيّر لسا شغّال، يعني {name} ممكن يطير برضو.",
+  "{name} is off the fling list.": "{name} ما عاد رح يطير.",
+  "Waiting for {name} to make a party.": "ناطرين {name} يعمل بارتي.",
+  "You're in {name}'s party.": "صرت ببارتي {name}.",
+  "{name}'s party is full.": "بارتي {name} مليان.",
+  "{name} left the party, so you left too.": "{name} طلع من البارتي، فطلعت معه.",
+  "Join is off.": "Join مطفّي."
 }

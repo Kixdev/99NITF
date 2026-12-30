@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "{n}日目に向かってるよ。残りの夜: 約{m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "目標の日数ちょうどでKIXDEVがロビーに連れて行って、新しいラウンドを始めるよ。数字が合うように最後のベッドは数晩待つよ。",
   "Day {n} reached. Going to the lobby.": "{n}日目に到達。ロビーに戻るよ。",
-  "Day goal reached. The next round starts now.": "目標の日数に到達。次のラウンドを始めるよ。"
+  "Day goal reached. The next round starts now.": "目標の日数に到達。次のラウンドを始めるよ。",
+  "Touch Fling All": "タッチ飛ばし（全員）",
+  "Walk into {name} to send them flying.": "{name} にぶつかると吹っ飛ぶよ。",
+  "Touch Fling is off for {name}.": "{name} へのタッチ飛ばしはオフだよ。",
+  "Touch Fling All is off.": "全員タッチ飛ばしはオフだよ。",
+  "Touch Fling All is still on, so {name} can fly too.": "全員タッチ飛ばしがまだオンだから、{name} も飛ぶかもよ。",
+  "Someone else is too close, so nobody flies yet.": "ほかの人が近すぎるから、まだ誰も飛ばないよ。",
+  "Fling Touch": "触れて飛ばす",
+  "Fling This Player": "この人だけ飛ばす",
+  "Fling Touch is off.": "「触れて飛ばす」はオフだよ。",
+  "Fling Touch is still on, so {name} can fly too.": "「触れて飛ばす」がまだオンだから、{name} も飛ぶかもよ。",
+  "{name} is off the fling list.": "{name} はもう飛ばさないよ。",
+  "Waiting for {name} to make a party.": "{name} がパーティーを作るのを待ってるよ。",
+  "You're in {name}'s party.": "{name} のパーティーに入ったよ。",
+  "{name}'s party is full.": "{name} のパーティーは満員だよ。",
+  "{name} left the party, so you left too.": "{name} が抜けたから、一緒に抜けたよ。",
+  "Join is off.": "Join はオフだよ。"
 }

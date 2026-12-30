@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "Идём к дню {n}. Осталось ночей: около {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "Ровно на твоей цели по дням KIXDEV отправит тебя в лобби и начнёт новый раунд. Последняя кровать ждёт несколько ночей, чтобы число сошлось.",
   "Day {n} reached. Going to the lobby.": "День {n} есть. Идём в лобби.",
-  "Day goal reached. The next round starts now.": "Цель по дням взята. Следующий раунд начинается."
+  "Day goal reached. The next round starts now.": "Цель по дням взята. Следующий раунд начинается.",
+  "Touch Fling All": "Флинг касанием: все",
+  "Walk into {name} to send them flying.": "Врежься в {name} и отправь в полёт.",
+  "Touch Fling is off for {name}.": "Флинг касанием для {name} выключен.",
+  "Touch Fling All is off.": "Флинг касанием для всех выключен.",
+  "Touch Fling All is still on, so {name} can fly too.": "Флинг для всех ещё включён, так что {name} тоже может улететь.",
+  "Someone else is too close, so nobody flies yet.": "Рядом стоит кто-то ещё, так что пока никто не летит.",
+  "Fling Touch": "Коснись и кинь",
+  "Fling This Player": "Кинуть только его",
+  "Fling Touch is off.": "«Коснись и кинь» выключено.",
+  "Fling Touch is still on, so {name} can fly too.": "«Коснись и кинь» ещё включено, так что {name} тоже может улететь.",
+  "{name} is off the fling list.": "{name} больше не цель для броска.",
+  "Waiting for {name} to make a party.": "Ждём, пока {name} создаст пати.",
+  "You're in {name}'s party.": "Ты в пати {name}.",
+  "{name}'s party is full.": "Пати {name} уже полная.",
+  "{name} left the party, so you left too.": "{name} выходит из пати, ты тоже.",
+  "Join is off.": "Join выключен."
 }

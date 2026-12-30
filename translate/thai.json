@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "กำลังไปวันที่ {n} เหลืออีกประมาณกี่คืน: {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "พอถึงเป้าวันของคุณพอดี KIXDEV จะพากลับล็อบบี้แล้วเริ่มรอบใหม่ เตียงสุดท้ายจะรอสักสองสามคืนให้เลขลงตัว",
   "Day {n} reached. Going to the lobby.": "ถึงวันที่ {n} แล้ว กำลังกลับล็อบบี้",
-  "Day goal reached. The next round starts now.": "ถึงเป้าวันแล้ว รอบต่อไปเริ่มเลย"
+  "Day goal reached. The next round starts now.": "ถึงเป้าวันแล้ว รอบต่อไปเริ่มเลย",
+  "Touch Fling All": "แตะแล้วปลิว ทุกคน",
+  "Walk into {name} to send them flying.": "เดินชน {name} แล้วปลิวเลย",
+  "Touch Fling is off for {name}.": "ปิดแตะแล้วปลิวของ {name} แล้ว",
+  "Touch Fling All is off.": "ปิดแตะแล้วปลิวทุกคนแล้ว",
+  "Touch Fling All is still on, so {name} can fly too.": "แตะแล้วปลิวทุกคนยังเปิดอยู่ {name} เลยยังปลิวได้",
+  "Someone else is too close, so nobody flies yet.": "มีคนอื่นอยู่ใกล้เกินไป เลยยังไม่มีใครปลิว",
+  "Fling Touch": "แตะแล้วเหวี่ยง",
+  "Fling This Player": "เหวี่ยงแค่คนนี้",
+  "Fling Touch is off.": "ปิดแตะแล้วเหวี่ยงแล้ว",
+  "Fling Touch is still on, so {name} can fly too.": "แตะแล้วเหวี่ยงยังเปิดอยู่ {name} เลยยังปลิวได้",
+  "{name} is off the fling list.": "{name} ไม่โดนเหวี่ยงแล้ว",
+  "Waiting for {name} to make a party.": "รอ {name} สร้างปาร์ตี้อยู่",
+  "You're in {name}'s party.": "เข้าปาร์ตี้ของ {name} แล้ว",
+  "{name}'s party is full.": "ปาร์ตี้ของ {name} เต็มแล้ว",
+  "{name} left the party, so you left too.": "{name} ออกจากปาร์ตี้ เลยออกตามแล้ว",
+  "Join is off.": "ปิด Join แล้ว"
 }

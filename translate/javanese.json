@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "Lagi mlaku menyang Dina {n}. Sisa wengi: kira-kira {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "Pas ing Target dinamu, KIXDEV nggawa kowe menyang lobby, banjur mulai ronde anyar. Kasur pungkasan ngenteni sawetara wengi ben angkane pas.",
   "Day {n} reached. Going to the lobby.": "Dina {n} wis kena. Bali menyang lobby.",
-  "Day goal reached. The next round starts now.": "Target dina wis kena. Ronde sabanjure mulai saiki."
+  "Day goal reached. The next round starts now.": "Target dina wis kena. Ronde sabanjure mulai saiki.",
+  "Touch Fling All": "Fling Senggol Kabeh",
+  "Walk into {name} to send them flying.": "Senggol {name} ben mental.",
+  "Touch Fling is off for {name}.": "Fling Senggol kanggo {name} mati.",
+  "Touch Fling All is off.": "Fling Senggol Kabeh mati.",
+  "Touch Fling All is still on, so {name} can fly too.": "Fling Senggol Kabeh isih urip, dadi {name} tetep iso mental.",
+  "Someone else is too close, so nobody flies yet.": "Ono wong liyo sing kecedaken, dadi durung ono sing mental.",
+  "Fling Touch": "Senggol kanggo Uncal",
+  "Fling This Player": "Uncal Player iki Wae",
+  "Fling Touch is off.": "Senggol kanggo Uncal mati.",
+  "Fling Touch is still on, so {name} can fly too.": "Senggol kanggo Uncal isih urip, dadi {name} tetep iso mental.",
+  "{name} is off the fling list.": "{name} wis ora dadi target uncal.",
+  "Waiting for {name} to make a party.": "Ngenteni {name} gawe party.",
+  "You're in {name}'s party.": "Kowe wis mlebu party {name}.",
+  "{name}'s party is full.": "Party {name} wis kebak.",
+  "{name} left the party, so you left too.": "{name} metu soko party, dadi kowe melu metu.",
+  "Join is off.": "Join mati."
 }

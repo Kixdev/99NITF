@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "去緊第 {n} 日。大約仲剩幾多晚：{m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "啱啱好到你嘅目標日數，KIXDEV 會帶你返大廳，然後開新一局。最後張床會等幾晚，等個數字啱啱好。",
   "Day {n} reached. Going to the lobby.": "到第 {n} 日喇，返緊大廳。",
-  "Day goal reached. The next round starts now.": "到咗目標日數，下一局而家開始。"
+  "Day goal reached. The next round starts now.": "到咗目標日數，下一局而家開始。",
+  "Touch Fling All": "一掂就飛（全部）",
+  "Walk into {name} to send them flying.": "撞埋去 {name} 度，佢就會飛走。",
+  "Touch Fling is off for {name}.": "{name} 嘅一掂就飛已熄咗。",
+  "Touch Fling All is off.": "全部一掂就飛已熄咗。",
+  "Touch Fling All is still on, so {name} can fly too.": "全部一掂就飛仲開緊，所以 {name} 都會飛。",
+  "Someone else is too close, so nobody flies yet.": "有第二個人企得太近，暫時冇人會飛。",
+  "Fling Touch": "掂到就飛",
+  "Fling This Player": "淨係飛呢個",
+  "Fling Touch is off.": "掂到就飛已熄咗。",
+  "Fling Touch is still on, so {name} can fly too.": "掂到就飛仲開緊，所以 {name} 都會飛。",
+  "{name} is off the fling list.": "{name} 唔會再飛。",
+  "Waiting for {name} to make a party.": "等緊 {name} 開隊。",
+  "You're in {name}'s party.": "你入咗 {name} 隊喇。",
+  "{name}'s party is full.": "{name} 隊滿咗。",
+  "{name} left the party, so you left too.": "{name} 走咗，所以你都跟住走。",
+  "Join is off.": "Join 已熄咗。"
 }

@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "Papunta na sa Day {n}. Natitirang gabi: mga {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "Sa mismong Day goal mo, dadalhin ka ng KIXDEV sa lobby, tapos magsisimula ng bagong round. Maghihintay ng ilang gabi ang huling kama para sakto ang numero.",
   "Day {n} reached. Going to the lobby.": "Naabot na ang Day {n}. Pabalik na sa lobby.",
-  "Day goal reached. The next round starts now.": "Naabot na ang Day goal. Magsisimula na ang susunod na round."
+  "Day goal reached. The next round starts now.": "Naabot na ang Day goal. Magsisimula na ang susunod na round.",
+  "Touch Fling All": "Touch Fling Lahat",
+  "Walk into {name} to send them flying.": "Banggain mo si {name} para lumipad.",
+  "Touch Fling is off for {name}.": "Naka-off ang Touch Fling kay {name}.",
+  "Touch Fling All is off.": "Naka-off ang Touch Fling Lahat.",
+  "Touch Fling All is still on, so {name} can fly too.": "Naka-on pa ang Touch Fling Lahat, kaya pwede pa ring lumipad si {name}.",
+  "Someone else is too close, so nobody flies yet.": "May ibang sobrang lapit, kaya wala munang lilipad.",
+  "Fling Touch": "Dikit para Lipad",
+  "Fling This Player": "Siya lang ang Lipad",
+  "Fling Touch is off.": "Naka-off ang Dikit para Lipad.",
+  "Fling Touch is still on, so {name} can fly too.": "Naka-on pa ang Dikit para Lipad, kaya pwede pa ring lumipad si {name}.",
+  "{name} is off the fling list.": "Hindi na lilipad si {name}.",
+  "Waiting for {name} to make a party.": "Hinihintay si {name} na gumawa ng party.",
+  "You're in {name}'s party.": "Nasa party ka na ni {name}.",
+  "{name}'s party is full.": "Puno na ang party ni {name}.",
+  "{name} left the party, so you left too.": "Umalis si {name} sa party, kaya umalis ka rin.",
+  "Join is off.": "Naka-off ang Join."
 }

@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "Unterwegs zu Tag {n}. Nächte übrig: etwa {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "Genau an deinem Tagesziel bringt dich KIXDEV in die Lobby und startet eine neue Runde. Das letzte Bett wartet ein paar Nächte, damit die Zahl passt.",
   "Day {n} reached. Going to the lobby.": "Tag {n} erreicht. Ab in die Lobby.",
-  "Day goal reached. The next round starts now.": "Tagesziel erreicht. Die nächste Runde startet jetzt."
+  "Day goal reached. The next round starts now.": "Tagesziel erreicht. Die nächste Runde startet jetzt.",
+  "Touch Fling All": "Rempel-Fling alle",
+  "Walk into {name} to send them flying.": "Lauf in {name} rein und ab geht der Flug.",
+  "Touch Fling is off for {name}.": "Rempel-Fling ist für {name} aus.",
+  "Touch Fling All is off.": "Rempel-Fling für alle ist aus.",
+  "Touch Fling All is still on, so {name} can fly too.": "Rempel-Fling für alle ist noch an, also kann {name} trotzdem fliegen.",
+  "Someone else is too close, so nobody flies yet.": "Jemand anderes ist zu nah, also fliegt noch keiner.",
+  "Fling Touch": "Berühren & werfen",
+  "Fling This Player": "Nur den werfen",
+  "Fling Touch is off.": "Berühren & werfen ist aus.",
+  "Fling Touch is still on, so {name} can fly too.": "Berühren & werfen ist noch an, also kann {name} trotzdem fliegen.",
+  "{name} is off the fling list.": "{name} wird nicht mehr geworfen.",
+  "Waiting for {name} to make a party.": "Warte, bis {name} eine Party macht.",
+  "You're in {name}'s party.": "Du bist in der Party von {name}.",
+  "{name}'s party is full.": "Die Party von {name} ist voll.",
+  "{name} left the party, so you left too.": "{name} ist aus der Party raus, also bist du auch raus.",
+  "Join is off.": "Join ist aus."
 }

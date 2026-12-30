@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "A caminho do dia {n}. Noites que faltam: umas {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "Mesmo na tua meta de dias, o KIXDEV leva-te para o lobby e começa outra ronda. A última cama espera umas noites para o número bater certo.",
   "Day {n} reached. Going to the lobby.": "Dia {n} alcançado. De volta ao lobby.",
-  "Day goal reached. The next round starts now.": "Meta de dias alcançada. A próxima ronda começa agora."
+  "Day goal reached. The next round starts now.": "Meta de dias alcançada. A próxima ronda começa agora.",
+  "Touch Fling All": "Fling ao toque: todos",
+  "Walk into {name} to send them flying.": "Vai contra {name} para o mandar pelos ares.",
+  "Touch Fling is off for {name}.": "Fling ao toque desligado para {name}.",
+  "Touch Fling All is off.": "Fling ao toque para todos desligado.",
+  "Touch Fling All is still on, so {name} can fly too.": "O fling para todos ainda está ligado, por isso {name} também pode voar.",
+  "Someone else is too close, so nobody flies yet.": "Está outra pessoa demasiado perto, por isso ainda ninguém voa.",
+  "Fling Touch": "Tocar para lançar",
+  "Fling This Player": "Lançar só este",
+  "Fling Touch is off.": "Tocar para lançar desligado.",
+  "Fling Touch is still on, so {name} can fly too.": "Tocar para lançar ainda está ligado, por isso {name} também pode voar.",
+  "{name} is off the fling list.": "{name} já não vai pelos ares.",
+  "Waiting for {name} to make a party.": "À espera que {name} crie uma party.",
+  "You're in {name}'s party.": "Estás na party de {name}.",
+  "{name}'s party is full.": "A party de {name} está cheia.",
+  "{name} left the party, so you left too.": "{name} saiu da party, por isso saíste também.",
+  "Join is off.": "Join desligado."
 }

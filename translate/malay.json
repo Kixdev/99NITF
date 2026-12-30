@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "Tengah menuju Hari {n}. Baki malam: lebih kurang {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "Tepat pada Sasaran hari kau, KIXDEV bawa kau ke lobi, lepas tu mula pusingan baru. Katil terakhir tunggu beberapa malam supaya nombor ngam.",
   "Day {n} reached. Going to the lobby.": "Hari {n} dah sampai. Balik ke lobi.",
-  "Day goal reached. The next round starts now.": "Sasaran hari dah sampai. Pusingan seterusnya mula sekarang."
+  "Day goal reached. The next round starts now.": "Sasaran hari dah sampai. Pusingan seterusnya mula sekarang.",
+  "Touch Fling All": "Fling Sentuh Semua",
+  "Walk into {name} to send them flying.": "Langgar {name} biar dia melayang.",
+  "Touch Fling is off for {name}.": "Fling Sentuh untuk {name} dah tutup.",
+  "Touch Fling All is off.": "Fling Sentuh Semua dah tutup.",
+  "Touch Fling All is still on, so {name} can fly too.": "Fling Sentuh Semua masih on, jadi {name} boleh melayang jugak.",
+  "Someone else is too close, so nobody flies yet.": "Ada orang lain dekat sangat, jadi belum ada yang melayang.",
+  "Fling Touch": "Sentuh untuk Lempar",
+  "Fling This Player": "Lempar Player ni Je",
+  "Fling Touch is off.": "Sentuh untuk Lempar dah tutup.",
+  "Fling Touch is still on, so {name} can fly too.": "Sentuh untuk Lempar masih on, jadi {name} boleh melayang jugak.",
+  "{name} is off the fling list.": "{name} dah bukan target lempar.",
+  "Waiting for {name} to make a party.": "Tunggu {name} buat party.",
+  "You're in {name}'s party.": "Kau dah masuk party {name}.",
+  "{name}'s party is full.": "Party {name} dah penuh.",
+  "{name} left the party, so you left too.": "{name} keluar dari party, jadi kau pun keluar.",
+  "Join is off.": "Join dah tutup."
 }

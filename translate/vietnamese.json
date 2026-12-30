@@ -4782,5 +4782,21 @@
   "On the way to Day {n}. Nights left: about {m}": "Đang tới Ngày {n}. Số đêm còn lại: khoảng {m}",
   "At exactly your Day goal KIXDEV takes you to the lobby, then starts a new round. The last bed waits a few nights so the number fits.": "Đúng ngay mục tiêu ngày của bạn, KIXDEV đưa bạn về sảnh rồi mở ván mới. Chiếc giường cuối chờ vài đêm để ra đúng số.",
   "Day {n} reached. Going to the lobby.": "Tới Ngày {n} rồi. Về sảnh thôi.",
-  "Day goal reached. The next round starts now.": "Đạt mục tiêu ngày rồi. Ván tiếp theo bắt đầu ngay."
+  "Day goal reached. The next round starts now.": "Đạt mục tiêu ngày rồi. Ván tiếp theo bắt đầu ngay.",
+  "Touch Fling All": "Chạm là bay: tất cả",
+  "Walk into {name} to send them flying.": "Tông vào {name} là bay luôn.",
+  "Touch Fling is off for {name}.": "Đã tắt Chạm là bay với {name}.",
+  "Touch Fling All is off.": "Đã tắt Chạm là bay cho tất cả.",
+  "Touch Fling All is still on, so {name} can fly too.": "Chạm là bay cho tất cả vẫn bật, nên {name} vẫn có thể bay.",
+  "Someone else is too close, so nobody flies yet.": "Có người khác đứng gần quá nên chưa ai bay đâu.",
+  "Fling Touch": "Chạm để hất",
+  "Fling This Player": "Chỉ hất người này",
+  "Fling Touch is off.": "Đã tắt Chạm để hất.",
+  "Fling Touch is still on, so {name} can fly too.": "Chạm để hất vẫn bật, nên {name} vẫn có thể bay.",
+  "{name} is off the fling list.": "{name} không còn bị hất nữa.",
+  "Waiting for {name} to make a party.": "Đang chờ {name} tạo party.",
+  "You're in {name}'s party.": "Bạn đã vào party của {name}.",
+  "{name}'s party is full.": "Party của {name} đầy rồi.",
+  "{name} left the party, so you left too.": "{name} rời party nên bạn cũng rời theo.",
+  "Join is off.": "Đã tắt Join."
 }
