@@ -4798,5 +4798,13 @@
   "You're in {name}'s party.": "Kau dah masuk party {name}.",
   "{name}'s party is full.": "Party {name} dah penuh.",
   "{name} left the party, so you left too.": "{name} keluar dari party, jadi kau pun keluar.",
-  "Join is off.": "Join dah tutup."
+  "Join is off.": "Join dah tutup.",
+  "Preview Owner Notify": "Tengok Dulu Notif Owner",
+  "Only you see it. Nothing is sent.": "Kau je yang nampak, tak hantar lagi.",
+  "Write the message first.": "Tulis mesej dulu.",
+  "FPS Booster": "Penggalak FPS",
+  "Lowest graphics, no shadows or effects, and far mobs stop moving their bodies. All of it comes back when you turn it off.": "Grafik paling rendah, tiada bayang dan efek, badan mob yang jauh berhenti gerak. Semua balik semula bila kau tutup.",
+  "FPS before: {n}. Now: {m}": "FPS tadi: {n}. Sekarang: {m}",
+  "AFK Mode": "Mod AFK",
+  "The world is not drawn at all, only the menu stays. Everything keeps running. Best for accounts you leave alone.": "Dunia langsung tak dilukis, tinggal menu je. Semua tetap jalan. Ngam untuk akaun yang kau tinggalkan."
 }

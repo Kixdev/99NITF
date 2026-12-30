@@ -4798,5 +4798,13 @@
   "You're in {name}'s party.": "صرت ببارتي {name}.",
   "{name}'s party is full.": "بارتي {name} مليان.",
   "{name} left the party, so you left too.": "{name} طلع من البارتي، فطلعت معه.",
-  "Join is off.": "Join مطفّي."
+  "Join is off.": "Join مطفّي.",
+  "Preview Owner Notify": "معاينة إشعار المالك",
+  "Only you see it. Nothing is sent.": "بس إنت بتشوفه، وما بينبعت شي.",
+  "Write the message first.": "اكتب الرسالة أول.",
+  "FPS Booster": "معزز FPS",
+  "Lowest graphics, no shadows or effects, and far mobs stop moving their bodies. All of it comes back when you turn it off.": "أقل جرافيكس، بدون ظلال ولا مؤثرات، والوحوش البعيدة توقف حركة جسمها. كل شي يرجع لما تطفيه.",
+  "FPS before: {n}. Now: {m}": "الـFPS قبل: {n}. الحين: {m}",
+  "AFK Mode": "وضع AFK",
+  "The world is not drawn at all, only the menu stays. Everything keeps running. Best for accounts you leave alone.": "العالم ما ينرسم أبدًا، بس القائمة تبقى. كل شي يظل شغال. الأفضل للحسابات اللي تتركها لحالها."
 }

@@ -4798,5 +4798,13 @@
   "You're in {name}'s party.": "Estás na party de {name}.",
   "{name}'s party is full.": "A party de {name} está cheia.",
   "{name} left the party, so you left too.": "{name} saiu da party, por isso saíste também.",
-  "Join is off.": "Join desligado."
+  "Join is off.": "Join desligado.",
+  "Preview Owner Notify": "Pré-ver aviso do dono",
+  "Only you see it. Nothing is sent.": "Só tu vês. Nada é enviado.",
+  "Write the message first.": "Escreve primeiro a mensagem.",
+  "FPS Booster": "Acelerador de FPS",
+  "Lowest graphics, no shadows or effects, and far mobs stop moving their bodies. All of it comes back when you turn it off.": "Gráficos no mínimo, sem sombras nem efeitos, e os bichos longe deixam de mexer o corpo. Tudo volta quando desligas.",
+  "FPS before: {n}. Now: {m}": "FPS antes: {n}. Agora: {m}",
+  "AFK Mode": "Modo AFK",
+  "The world is not drawn at all, only the menu stays. Everything keeps running. Best for accounts you leave alone.": "O mundo nem é desenhado, só fica o menu. Tudo continua a funcionar. Ideal para contas que deixas sozinhas."
 }
