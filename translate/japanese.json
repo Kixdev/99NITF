@@ -4912,5 +4912,7 @@
     "Leave a Hole on Top": "てっぺんに穴を残す",
     "2 players wide, to look or jump inside": "2人分の幅、のぞいたり飛び込んだりできるよ",
   "Building with {number1} roots, {number2} of {number3} beams": "根っこ{number1}本で建築中、{number3}本中{number2}本",
-  "Bringing {number1} roots over, {number2} studs left": "根っこ{number1}本を運び中、あと{number2} studs"
+  "Bringing {number1} roots over, {number2} studs left": "根っこ{number1}本を運び中、あと{number2} studs",
+  "Please contact KixRBX on TikTok to use this script.": "このスクリプトを使うには、TikTokでKixRBXに連絡してね。",
+  "Close": "閉じる"
 }
