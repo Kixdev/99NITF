@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "根っこ{number1}本で建築中、{number3}本中{number2}本",
   "Bringing {number1} roots over, {number2} studs left": "根っこ{number1}本を運び中、あと{number2} studs",
   "Please contact KixRBX on TikTok to use this script.": "このスクリプトを使うには、TikTokでKixRBXに連絡してね。",
-  "Close": "閉じる"
+  "Close": "閉じる",
+  "Pick Up Structures": "建物を回収",
+  "Structures to Pick Up": "回収する建物",
+  "Auto Pick Up Structures": "建物を自動回収",
+  "Anything you build shows up here too.": "自分で建てたものもここに出るよ。",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "近くにいると、選んだ建物をバッグに戻すよ。ほかの道具はそのまま使える。",
+  "Choose a structure in the list first.": "先にリストから建物を選んでね。",
+  "Waiting for Universal Builder to finish.": "Universal Builderが終わるのを待ってるよ。",
+  "Picking up. Done: {n}": "回収中。完了: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "完了: {n}。残り{m}個に近づいてね。",
+  "Done: {n}. None left here.": "完了: {n}。ここにはもうないよ。",
+  "None of them stand here right now.": "今ここには選んだ建物がないよ。",
+  "The game refused it. Trying again soon.": "ゲームに断られたよ。少ししたらまた試すね。",
+  "Gingerbread Log Wall": "ジンジャーブレッドの丸太の壁",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "選んだ建物までテレポートしてバッグに入れたら、戻る位置に連れて帰るよ。",
+  "Picking up. Done: {n}, left: {m}": "回収中。完了: {n}、残り: {m}",
+  "Done: {n}. Back at your return position.": "完了: {n}。戻る位置に帰ってきたよ。",
+  "Done: {n}. The game refused {m}.": "完了: {n}。ゲームに断られた数: {m}。"
 }

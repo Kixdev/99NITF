@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "Строим, корней: {number1}, балок: {number2} из {number3}",
   "Bringing {number1} roots over, {number2} studs left": "Ведём сюда корни ({number1}), осталось {number2} стадов",
   "Please contact KixRBX on TikTok to use this script.": "Напиши KixRBX в TikTok, чтобы пользоваться этим скриптом.",
-  "Close": "Закрыть"
+  "Close": "Закрыть",
+  "Pick Up Structures": "Забрать постройки",
+  "Structures to Pick Up": "Какие постройки забрать",
+  "Auto Pick Up Structures": "Автосбор построек",
+  "Anything you build shows up here too.": "Всё, что ты построишь, тоже появится здесь.",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "Возвращает выбранные постройки в рюкзак, когда ты рядом. Остальные инструменты работают как обычно.",
+  "Choose a structure in the list first.": "Сначала выбери постройку в списке.",
+  "Waiting for Universal Builder to finish.": "Ждём, пока Universal Builder закончит.",
+  "Picking up. Done: {n}": "Забираю. Готово: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "Готово: {n}. Подойди ближе к остальным: {m}.",
+  "Done: {n}. None left here.": "Готово: {n}. Здесь больше ничего нет.",
+  "None of them stand here right now.": "Сейчас таких построек здесь нет.",
+  "The game refused it. Trying again soon.": "Игра отказала. Скоро попробую ещё раз.",
+  "Gingerbread Log Wall": "Пряничная бревенчатая стена",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "Телепортирует к выбранным постройкам, убирает их в рюкзак и возвращает тебя на точку возврата.",
+  "Picking up. Done: {n}, left: {m}": "Забираю. Готово: {n}, осталось: {m}",
+  "Done: {n}. Back at your return position.": "Готово: {n}. Ты снова на точке возврата.",
+  "Done: {n}. The game refused {m}.": "Готово: {n}. Игра отказала: {m}."
 }

@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "用緊 {number1} 條樹根起，{number2}/{number3} 條",
   "Bringing {number1} roots over, {number2} studs left": "帶緊 {number1} 條樹根過嚟，仲有 {number2} studs",
   "Please contact KixRBX on TikTok to use this script.": "想用呢個腳本，請先喺 TikTok 搵 KixRBX。",
-  "Close": "關閉"
+  "Close": "關閉",
+  "Pick Up Structures": "收返建築",
+  "Structures to Pick Up": "要收返嘅建築",
+  "Auto Pick Up Structures": "自動收返建築",
+  "Anything you build shows up here too.": "你起嘅嘢都會喺度出現。",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "行近就會將揀咗嘅建築收返入袋，其他工具照用得。",
+  "Choose a structure in the list first.": "先喺清單揀個建築。",
+  "Waiting for Universal Builder to finish.": "等 Universal Builder 起完先。",
+  "Picking up. Done: {n}": "收緊。完成：{n}",
+  "Done: {n}. Walk closer to the other {m}.": "完成：{n}。行近另外 {m} 個。",
+  "Done: {n}. None left here.": "完成：{n}。呢度冇晒喇。",
+  "None of them stand here right now.": "而家呢度冇你揀嘅建築。",
+  "The game refused it. Trying again soon.": "遊戲唔俾，等陣再試。",
+  "Gingerbread Log Wall": "薑餅原木牆",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "傳送去揀咗嘅建築，收入袋，跟住帶你返返回位置。",
+  "Picking up. Done: {n}, left: {m}": "收緊。完成：{n}，剩返：{m}",
+  "Done: {n}. Back at your return position.": "完成：{n}。已經返到返回位置。",
+  "Done: {n}. The game refused {m}.": "完成：{n}。俾遊戲拒絕：{m}。"
 }

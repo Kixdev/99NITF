@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "Đang xây bằng {number1} rễ, {number2} trên {number3} thanh",
   "Bringing {number1} roots over, {number2} studs left": "Đang đưa {number1} rễ tới, còn {number2} studs",
   "Please contact KixRBX on TikTok to use this script.": "Hãy liên hệ KixRBX trên TikTok để dùng script này nhé.",
-  "Close": "Đóng"
+  "Close": "Đóng",
+  "Pick Up Structures": "Nhặt công trình",
+  "Structures to Pick Up": "Công trình cần nhặt",
+  "Auto Pick Up Structures": "Tự động nhặt công trình",
+  "Anything you build shows up here too.": "Mọi thứ bạn xây cũng hiện ở đây.",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "Cất công trình đã chọn vào túi khi bạn đứng gần. Các dụng cụ khác vẫn dùng bình thường.",
+  "Choose a structure in the list first.": "Chọn công trình trong danh sách trước đã.",
+  "Waiting for Universal Builder to finish.": "Đang chờ Universal Builder xây xong.",
+  "Picking up. Done: {n}": "Đang nhặt. Xong: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "Xong: {n}. Lại gần {m} cái còn lại nhé.",
+  "Done: {n}. None left here.": "Xong: {n}. Ở đây hết rồi.",
+  "None of them stand here right now.": "Hiện không có cái nào bạn chọn ở đây.",
+  "The game refused it. Trying again soon.": "Game từ chối. Lát nữa thử lại.",
+  "Gingerbread Log Wall": "Tường gỗ bánh gừng",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "Dịch chuyển tới công trình đã chọn, cất vào túi, rồi đưa bạn về vị trí quay lại.",
+  "Picking up. Done: {n}, left: {m}": "Đang nhặt. Xong: {n}, còn: {m}",
+  "Done: {n}. Back at your return position.": "Xong: {n}. Đã về vị trí quay lại.",
+  "Done: {n}. The game refused {m}.": "Xong: {n}. Game từ chối: {m}."
 }

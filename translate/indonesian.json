@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "Lagi bangun pakai {number1} akar, {number2} dari {number3} balok",
   "Bringing {number1} roots over, {number2} studs left": "Lagi bawa {number1} akar ke sini, sisa {number2} studs",
   "Please contact KixRBX on TikTok to use this script.": "Silakan hubungi KixRBX di TikTok agar dapat menggunakan sistem ini.",
-  "Close": "Tutup"
+  "Close": "Tutup",
+  "Pick Up Structures": "Ambil Bangunan",
+  "Structures to Pick Up": "Bangunan yang Diambil",
+  "Auto Pick Up Structures": "Auto Ambil Bangunan",
+  "Anything you build shows up here too.": "Semua yang kamu bangun ikut muncul di sini.",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "Bangunan yang dipilih balik ke tas kalau kamu ada di dekatnya. Tool lain tetap bisa dipakai.",
+  "Choose a structure in the list first.": "Pilih dulu bangunannya di daftar.",
+  "Waiting for Universal Builder to finish.": "Nunggu Universal Builder selesai dulu.",
+  "Picking up. Done: {n}": "Lagi diambil. Beres: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "Beres: {n}. Dekati {m} sisanya ya.",
+  "Done: {n}. None left here.": "Beres: {n}. Di sini udah habis.",
+  "None of them stand here right now.": "Yang kamu pilih lagi nggak ada di sini.",
+  "The game refused it. Trying again soon.": "Ditolak sama game. Bentar lagi dicoba lagi.",
+  "Gingerbread Log Wall": "Dinding Kayu Gingerbread",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "Teleport ke bangunan yang dipilih, masukin ke tas, terus balik ke posisi kembali kamu.",
+  "Picking up. Done: {n}, left: {m}": "Lagi diambil. Beres: {n}, sisa: {m}",
+  "Done: {n}. Back at your return position.": "Beres: {n}. Udah balik ke posisi kembali.",
+  "Done: {n}. The game refused {m}.": "Beres: {n}. Ditolak game: {m}."
 }

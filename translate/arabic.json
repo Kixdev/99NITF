@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "جاري البناء بـ {number1} جذور، {number2} من {number3} قطعة",
   "Bringing {number1} roots over, {number2} studs left": "جاري جلب {number1} جذور، باقي {number2} studs",
   "Please contact KixRBX on TikTok to use this script.": "تواصل مع KixRBX على TikTok عشان تقدر تستخدم هذا السكربت.",
-  "Close": "إغلاق"
+  "Close": "إغلاق",
+  "Pick Up Structures": "جمع المباني",
+  "Structures to Pick Up": "المباني اللي تنجمع",
+  "Auto Pick Up Structures": "جمع المباني تلقائيًا",
+  "Anything you build shows up here too.": "كل شي تبنيه يظهر هنا بعد.",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "يرجّع المباني اللي اخترتها لشنطتك لما تكون قريب منها. باقي أدواتك تشتغل عادي.",
+  "Choose a structure in the list first.": "اختر مبنى من القائمة أول.",
+  "Waiting for Universal Builder to finish.": "ننتظر Universal Builder يخلص.",
+  "Picking up. Done: {n}": "جاري الجمع. خلص: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "خلص: {n}. قرّب من الباقي: {m}.",
+  "Done: {n}. None left here.": "خلص: {n}. ما بقى شي هنا.",
+  "None of them stand here right now.": "ما فيه ولا واحد منها هنا الحين.",
+  "The game refused it. Trying again soon.": "اللعبة رفضت. بنجرب مرة ثانية بعد شوي.",
+  "Gingerbread Log Wall": "جدار خشب الزنجبيل",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "ينقلك للمباني اللي اخترتها، يحطها بشنطتك، وبعدين يرجعك لنقطة الرجوع.",
+  "Picking up. Done: {n}, left: {m}": "جاري الجمع. خلص: {n}، باقي: {m}",
+  "Done: {n}. Back at your return position.": "خلص: {n}. رجعت لنقطة الرجوع.",
+  "Done: {n}. The game refused {m}.": "خلص: {n}. اللعبة رفضت: {m}."
 }

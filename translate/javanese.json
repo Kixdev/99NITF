@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "Lagi mbangun nganggo {number1} oyot, {number2} saka {number3} balok",
   "Bringing {number1} roots over, {number2} studs left": "Lagi nggawa {number1} oyot mrene, kari {number2} studs",
   "Please contact KixRBX on TikTok to use this script.": "Hubungi KixRBX neng TikTok dhisik yen pengin nganggo script iki.",
-  "Close": "Tutup"
+  "Close": "Tutup",
+  "Pick Up Structures": "Jupuk Bangunan",
+  "Structures to Pick Up": "Bangunan sing Dijupuk",
+  "Auto Pick Up Structures": "Auto Jupuk Bangunan",
+  "Anything you build shows up here too.": "Kabeh sing mbok bangun uga metu neng kene.",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "Bangunan sing dipilih bali neng tas yen kowe cedhak. Tool liyane tetep iso dienggo.",
+  "Choose a structure in the list first.": "Pilih dhisik bangunane neng daftar.",
+  "Waiting for Universal Builder to finish.": "Ngenteni Universal Builder rampung dhisik.",
+  "Picking up. Done: {n}": "Lagi dijupuk. Rampung: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "Rampung: {n}. Cedhaki {m} liyane.",
+  "Done: {n}. None left here.": "Rampung: {n}. Neng kene wis entek.",
+  "None of them stand here right now.": "Sing mbok pilih lagi ora ono neng kene.",
+  "The game refused it. Trying again soon.": "Ditolak karo game. Sedhela maneh dicoba maneh.",
+  "Gingerbread Log Wall": "Tembok Kayu Gingerbread",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "Teleport neng bangunan sing dipilih, dilebokne tas, terus bali neng posisi balikmu.",
+  "Picking up. Done: {n}, left: {m}": "Lagi dijupuk. Rampung: {n}, turah: {m}",
+  "Done: {n}. Back at your return position.": "Rampung: {n}. Wis bali neng posisi balik.",
+  "Done: {n}. The game refused {m}.": "Rampung: {n}. Ditolak game: {m}."
 }

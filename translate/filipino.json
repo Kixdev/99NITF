@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "Gumagawa gamit ang {number1} ugat, {number2} ng {number3} piraso",
   "Bringing {number1} roots over, {number2} studs left": "Dinadala ang {number1} ugat dito, {number2} studs pa",
   "Please contact KixRBX on TikTok to use this script.": "I-message mo muna si KixRBX sa TikTok para magamit ang script na 'to.",
-  "Close": "Isara"
+  "Close": "Isara",
+  "Pick Up Structures": "Kunin ang mga Structure",
+  "Structures to Pick Up": "Mga Structure na Kukunin",
+  "Auto Pick Up Structures": "Auto Kunin ang Structure",
+  "Anything you build shows up here too.": "Lalabas din dito lahat ng itatayo mo.",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "Babalik sa bag mo ang mga napiling structure kapag malapit ka. Gagana pa rin ang ibang tools mo.",
+  "Choose a structure in the list first.": "Pumili muna ng structure sa listahan.",
+  "Waiting for Universal Builder to finish.": "Hinihintay munang matapos ang Universal Builder.",
+  "Picking up. Done: {n}": "Kinukuha na. Tapos: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "Tapos: {n}. Lapitan mo ang {m} pa.",
+  "Done: {n}. None left here.": "Tapos: {n}. Wala nang natira dito.",
+  "None of them stand here right now.": "Wala rito ngayon ang mga pinili mo.",
+  "The game refused it. Trying again soon.": "Tinanggihan ng game. Susubukan ulit mamaya.",
+  "Gingerbread Log Wall": "Gingerbread na Dingding na Kahoy",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "Magte-teleport sa mga napiling structure, ilalagay sa bag mo, tapos ibabalik ka sa return position mo.",
+  "Picking up. Done: {n}, left: {m}": "Kinukuha na. Tapos: {n}, natitira: {m}",
+  "Done: {n}. Back at your return position.": "Tapos: {n}. Nakabalik ka na sa return position mo.",
+  "Done: {n}. The game refused {m}.": "Tapos: {n}. Tinanggihan ng game: {m}."
 }

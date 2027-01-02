@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "กำลังสร้างด้วยราก {number1} เส้น {number2} จาก {number3} ท่อน",
   "Bringing {number1} roots over, {number2} studs left": "กำลังพาราก {number1} เส้นมา เหลือ {number2} studs",
   "Please contact KixRBX on TikTok to use this script.": "ทัก KixRBX ใน TikTok ก่อนนะ ถึงจะใช้สคริปต์นี้ได้",
-  "Close": "ปิด"
+  "Close": "ปิด",
+  "Pick Up Structures": "เก็บสิ่งก่อสร้าง",
+  "Structures to Pick Up": "สิ่งก่อสร้างที่จะเก็บ",
+  "Auto Pick Up Structures": "เก็บสิ่งก่อสร้างอัตโนมัติ",
+  "Anything you build shows up here too.": "ทุกอย่างที่คุณสร้างจะขึ้นที่นี่ด้วย",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "เก็บสิ่งก่อสร้างที่เลือกกลับเข้ากระเป๋าเมื่อคุณอยู่ใกล้ เครื่องมืออื่นยังใช้ได้ปกติ",
+  "Choose a structure in the list first.": "เลือกสิ่งก่อสร้างในรายการก่อนนะ",
+  "Waiting for Universal Builder to finish.": "รอ Universal Builder สร้างเสร็จก่อน",
+  "Picking up. Done: {n}": "กำลังเก็บ เสร็จแล้ว: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "เสร็จแล้ว: {n} เดินเข้าใกล้อีก {m} อันที่เหลือ",
+  "Done: {n}. None left here.": "เสร็จแล้ว: {n} ตรงนี้หมดแล้ว",
+  "None of them stand here right now.": "ตอนนี้ไม่มีอันที่เลือกไว้ตรงนี้",
+  "The game refused it. Trying again soon.": "เกมไม่ยอมให้เก็บ เดี๋ยวลองใหม่",
+  "Gingerbread Log Wall": "กำแพงไม้ขนมปังขิง",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "เทเลพอร์ตไปยังสิ่งก่อสร้างที่เลือก เก็บเข้ากระเป๋า แล้วพากลับจุดกลับของคุณ",
+  "Picking up. Done: {n}, left: {m}": "กำลังเก็บ เสร็จแล้ว: {n} เหลือ: {m}",
+  "Done: {n}. Back at your return position.": "เสร็จแล้ว: {n} กลับมาที่จุดกลับแล้ว",
+  "Done: {n}. The game refused {m}.": "เสร็จแล้ว: {n} เกมไม่ยอมให้เก็บ: {m}"
 }

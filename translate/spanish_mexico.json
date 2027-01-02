@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "Construyendo con {number1} raíces, {number2} de {number3} vigas",
   "Bringing {number1} roots over, {number2} studs left": "Trayendo {number1} raíces, faltan {number2} studs",
   "Please contact KixRBX on TikTok to use this script.": "Contacta a KixRBX en TikTok para usar este script.",
-  "Close": "Cerrar"
+  "Close": "Cerrar",
+  "Pick Up Structures": "Recoger estructuras",
+  "Structures to Pick Up": "Estructuras para recoger",
+  "Auto Pick Up Structures": "Recoger estructuras (auto)",
+  "Anything you build shows up here too.": "Todo lo que construyas también sale aquí.",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "Regresa a tu mochila las estructuras que elegiste cuando estás cerca. Tus herramientas siguen jalando.",
+  "Choose a structure in the list first.": "Primero elige una estructura de la lista.",
+  "Waiting for Universal Builder to finish.": "Esperando a que acabe Universal Builder.",
+  "Picking up. Done: {n}": "Recogiendo. Listas: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "Listas: {n}. Acércate a las otras {m}.",
+  "Done: {n}. None left here.": "Listas: {n}. Ya no queda ninguna aquí.",
+  "None of them stand here right now.": "Ahorita no hay ninguna de ellas aquí.",
+  "The game refused it. Trying again soon.": "El juego no lo aceptó. Al rato se intenta otra vez.",
+  "Gingerbread Log Wall": "Muro de troncos de jengibre",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "Te teletransporta a las estructuras que elegiste, las guarda en tu mochila y te regresa a tu posición de regreso.",
+  "Picking up. Done: {n}, left: {m}": "Recogiendo. Listas: {n}, faltan: {m}",
+  "Done: {n}. Back at your return position.": "Listas: {n}. Ya andas en tu posición de regreso.",
+  "Done: {n}. The game refused {m}.": "Listas: {n}. El juego no aceptó: {m}."
 }

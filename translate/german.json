@@ -4914,5 +4914,22 @@
   "Building with {number1} roots, {number2} of {number3} beams": "Baut mit {number1} Wurzeln, {number2} von {number3} Balken",
   "Bringing {number1} roots over, {number2} studs left": "Holt {number1} Wurzeln her, noch {number2} Studs",
   "Please contact KixRBX on TikTok to use this script.": "Schreib KixRBX auf TikTok, um dieses Script zu nutzen.",
-  "Close": "Schließen"
+  "Close": "Schließen",
+  "Pick Up Structures": "Gebäude einsammeln",
+  "Structures to Pick Up": "Gebäude zum Einsammeln",
+  "Auto Pick Up Structures": "Gebäude automatisch einsammeln",
+  "Anything you build shows up here too.": "Alles, was du baust, taucht hier auch auf.",
+  "Puts the chosen structures back in your bag when you are near them. Your tools keep working.": "Packt die gewählten Gebäude zurück in die Tasche, wenn du in der Nähe bist. Deine Werkzeuge gehen weiter.",
+  "Choose a structure in the list first.": "Wähl zuerst ein Gebäude in der Liste.",
+  "Waiting for Universal Builder to finish.": "Warte, bis Universal Builder fertig ist.",
+  "Picking up. Done: {n}": "Sammle ein. Fertig: {n}",
+  "Done: {n}. Walk closer to the other {m}.": "Fertig: {n}. Geh näher an die anderen {m}.",
+  "Done: {n}. None left here.": "Fertig: {n}. Hier ist nichts mehr übrig.",
+  "None of them stand here right now.": "Gerade steht keins davon hier.",
+  "The game refused it. Trying again soon.": "Das Spiel hat abgelehnt. Gleich nochmal.",
+  "Gingerbread Log Wall": "Lebkuchen-Holzwand",
+  "Teleports to the chosen structures, puts them in your bag, then brings you back to your return position.": "Teleportiert dich zu den gewählten Gebäuden, packt sie in die Tasche und bringt dich zu deiner Rückkehrposition zurück.",
+  "Picking up. Done: {n}, left: {m}": "Sammle ein. Fertig: {n}, übrig: {m}",
+  "Done: {n}. Back at your return position.": "Fertig: {n}. Du bist wieder an deiner Rückkehrposition.",
+  "Done: {n}. The game refused {m}.": "Fertig: {n}. Vom Spiel abgelehnt: {m}."
 }
